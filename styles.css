@@ -2077,12 +2077,12 @@ section[id] {
 }
 
 .td-explore-bar {
-  grid-column: 2;
+  grid-column: 1 / -1;
   margin-top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
@@ -3983,7 +3983,9 @@ section[id] {
   .hero-grid,
   .flagship-body,
   .td-body-grid,
-  .journey-grid {
+  .journey-grid,
+  .beyond-showcase,
+  .beyond-operate-split {
     grid-template-columns: 1fr;
     gap: 32px;
   }
@@ -3999,8 +4001,12 @@ section[id] {
 
   .proof-grid,
   .td-kpi-bar,
-  .modal-kpi-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .modal-kpi-grid,
+  .milestone-metrics-strip,
+  .prod-metrics-strip-wide,
+  .beyond-pillars,
+  .beyond-foundation-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .work-grid,
@@ -4010,10 +4016,6 @@ section[id] {
   .td-metrics-strip,
   .td-also-grid {
     grid-template-columns: 1fr;
-  }
-
-  .td-explore-bar {
-    grid-column: 1;
   }
 
   .td-compact-grid--ordered .td-col {
@@ -4028,6 +4030,23 @@ section[id] {
 }
 
 @media (max-width: 760px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .nav-inner {
+    gap: 10px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
   .nav-links {
     display: none;
     position: absolute;
@@ -4055,7 +4074,9 @@ section[id] {
   .prod-reframe-strip,
   .prod-card-body,
   .milestones-grid,
-  .toolkit-grid {
+  .toolkit-grid,
+  .beyond-pillars,
+  .beyond-foundation-bar {
     grid-template-columns: 1fr;
   }
 
@@ -4064,7 +4085,16 @@ section[id] {
   .flagship-card,
   .teardown-panel,
   .contact-card {
-    padding: 24px 20px;
+    padding: 22px 18px;
+  }
+
+  .prod-card-head,
+  .milestone-head,
+  .work-head,
+  .case-head,
+  .flagship-head {
+    flex-wrap: wrap;
+    gap: 10px;
   }
 
   .flagship-metrics-box {
@@ -4079,6 +4109,44 @@ section[id] {
   .contact-strip-sep {
     display: none;
   }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .footer-links {
+    gap: 12px;
+  }
+
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-dialog {
+    max-height: 92vh;
+  }
+
+  .modal-header {
+    padding: 14px 16px;
+  }
+
+  .modal-body {
+    padding: 18px 16px 24px;
+    gap: 18px;
+  }
+
+  .modal-title {
+    font-size: 1.38rem;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    text-align: center;
+  }
 }
 
 @media (max-width: 640px) {
@@ -4086,5 +4154,59 @@ section[id] {
     width: 100%;
     justify-content: space-between;
     padding: 10px 14px;
+  }
+
+  .milestone-metrics-strip,
+  .prod-metrics-strip-wide,
+  .work-metrics,
+  .case-metrics,
+  .cert-stage-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn,
+  .contact-actions .btn,
+  .modal-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-brand {
+    font-size: 0.9rem;
+    gap: 8px;
+  }
+
+  .nav-actions .btn-sm {
+    padding: 7px 10px;
+    font-size: 0.78rem;
+  }
+
+  .proof-grid,
+  .td-kpi-bar,
+  .modal-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 1.95rem;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+  }
+
+  .contact-title {
+    font-size: 1.45rem;
+  }
+
+  .portrait-frame,
+  .portrait-card {
+    max-width: 100%;
   }
 }
