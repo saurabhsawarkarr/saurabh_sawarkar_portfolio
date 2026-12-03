@@ -1250,18 +1250,17 @@ const TEARDOWN_REPORTS = {
     },
     judgment: {
       eyebrow: '02 · Product Judgment',
-      title: 'The solution I prioritised',
-      lead: 'An in-app portfolio explainer instead of generic push alerts.',
-      desc: 'It appears when a user’s portfolio turns red, helping them understand market movements, accumulated SIP units and fund performance in context.',
-      decisionsLabel: 'Two important product decisions:',
+      title: 'The solution',
+      desc: 'An in-app portfolio explainer triggered when a user’s portfolio turns red, providing context on market movements, SIP unit accumulation and fund performance.',
+      decisionsLabel: 'Key product decisions',
       decisions: [
         {
-          title: 'Deterministic calculations + grounded AI',
-          detail: 'Backend code handles investment maths; AI explains contextual information using supporting financial sources.'
+          title: 'Deterministic maths, AI-powered explanations',
+          detail: 'Backend code handles investment calculations; grounded AI explains financial context.'
         },
         {
           title: 'No gamified SIP streaks',
-          detail: 'Avoided badges that could encourage users to continue investing even when they face genuine cash-flow difficulties.'
+          detail: 'Avoided mechanisms that could pressure users to continue investing during genuine cash-flow difficulties.'
         }
       ]
     },
@@ -1269,20 +1268,21 @@ const TEARDOWN_REPORTS = {
       eyebrow: '03 · MVP & Experience',
       title: 'How the MVP works',
       features: [
-        { title: 'Trigger:', desc: 'Portfolio turns red.' },
-        { title: 'Understand:', desc: 'See SIP units accumulated at lower NAVs.' },
-        { title: 'Explain:', desc: 'Understand market, sector and fund-level movements.' },
-        { title: 'Build confidence:', desc: 'View relevant fund and historical context.' }
+        { title: 'Trigger:', desc: 'Explainer appears when the portfolio turns red.' },
+        { title: 'Understand:', desc: 'See how lower NAVs affect accumulated SIP units.' },
+        { title: 'Explain:', desc: 'Explore market, sector and fund-level movements.' },
+        { title: 'Evaluate:', desc: 'Review relevant fund and historical performance context.' }
       ]
     },
     validation: {
-      eyebrow: '04 · Validation & Success Measurement',
-      usability: 'Three investors tested the MVP. Their feedback helped refine the explanation, unit accumulation flow and supporting context.',
-      northStar: '12-Month Active SIP Continuation Rate',
+      eyebrow: '04 · Validation & Success Metrics',
+      usabilityLabel: 'Usability tested:',
+      usability: '3 investors',
+      northStarLabel: 'North Star:',
+      northStar: '12-month Active SIP Continuation Rate',
       target: '40% → 58%',
-      targetNote: 'Target scenario (proposed improvement, not a measured result).',
-      leading: 'Explainer engagement, unit-flow completion and reduction in post-dip support queries.',
-      guardrails: 'Zero investment-advice violations, accurate ledger calculations and a circuit breaker during extreme market declines.'
+      targetNote: 'Proposed target, not measured impact',
+      guardrails: 'Accurate calculations · Zero advice violations'
     },
     explore: {
       eyebrow: '05 · Explore the Work',
@@ -1295,105 +1295,135 @@ const TEARDOWN_REPORTS = {
 
   myntra: {
     id: 'myntra',
-    category: 'Consumer Tech · E-Commerce',
-    freshness: '531,009 Reviews + 13 Surveys & 6+ Interviews · May–June 2025',
+    layout: 'editorial_5step',
+    category: 'Consumer Tech · E-Commerce · AI-assisted product concept',
     title: 'Myntra: Closing the Wishlist-to-Purchase Gap',
-    hook: 'Converting 83.6M high-intent wishlisted items by solving fit and fabric doubt directly on the wishlist—without margin-eroding discounts.',
+    hook: 'Turning wishlist hesitation from abandoned intent into confident purchase decisions.',
     primaryLinks: [
-      { label: 'Try Live Prototype ↗', url: 'https://myntra-prototype-28e14.web.app/', primary: true },
-      { label: 'Case Study PDF ↗', url: 'All Project Data/SSMyntra.pdf', primary: false }
+      { label: 'Live Prototype ↗', url: 'https://myntra-prototype-28e14.web.app/', primary: true },
+      { label: 'Full 10-page PDF ↗', url: 'All Project Data/SSMyntra.pdf', primary: false }
     ],
     kpis: [
-      { value: '531,009', label: 'Records Mined', note: '284,088 clean records', isMetric: false },
-      { value: '83.6M', label: 'Shortlisted Items', note: '8.6M festive shoppers', isMetric: false },
-      { value: '+10% Lift', label: '30-Day Conversion', note: 'Wishlist → Purchase goal', isMetric: true },
-      { value: '0% Spike', label: 'Return Guardrail', note: 'Zero-harm fit lock', isMetric: true }
+      { value: '531,009', label: 'Public records', note: 'Play Store, YouTube & Reddit', isMetric: false },
+      { value: '284,088', label: 'Clean records', note: 'Filtered wishlist & fashion signals', isMetric: false },
+      { value: '13', label: 'Survey responses', note: 'Shopper hesitation survey', isMetric: false },
+      { value: '6+', label: 'User interviews', note: 'Qualitative validation', isMetric: false }
     ],
-    problem: 'Wishlisting signals strong purchase intent, yet shoppers stall at checkout—forced to jump between size charts and 100+ unorganized reviews just to verify "Will this fit me?" and "Is the fabric sheer or thin?"',
-    bars: [
-      { label: 'Fit & Size Uncertainty ("Will this fit?" · Pursued ★)', value: '28%', pct: 28, cls: 'danger' },
-      { label: 'Waiting for Price / Discounts (Excluded ✕)', value: '24%', pct: 24, cls: '' },
-      { label: 'Fabric & Quality Doubts (What Buyers Say ★)', value: '18%', pct: 18, cls: 'good' },
-      { label: 'External Cross-Site Comparison', value: '15%', pct: 15, cls: '' }
-    ],
-    myAnalysis: 'Discounts (24%) only shift purchase timing while eroding gross margins. Embedding explainable Fit Recommendations and candid "What Buyers Say" fabric warnings directly on wishlist cards unlocks +10% conversion without discounting.',
-    decisions: [
-      {
-        title: 'Show Fit & Size badges on wishlist cards instead of forcing PDP clicks',
-        tradeoff: 'Adds compact card badges via 1-tap bottom sheets, eliminating 10+ page loads during comparison.'
-      },
-      {
-        title: 'Surface candid fabric negatives ("18% thinner material") + buyer photos',
-        tradeoff: 'May deter mismatched shoppers upfront—intentionally protecting reverse-logistics return margins.'
-      },
-      {
-        title: 'Exclude FOMO timers & wishlist promo coupons',
-        tradeoff: 'Skips artificial urgency spikes in favor of sustainable, low-return conversion.'
-      }
-    ],
-    files: [
-      { label: 'SSMyntra.pdf (Full Deck) ↗', url: 'All Project Data/SSMyntra.pdf', isFile: true },
-      { label: 'Live Wishlist Prototype ↗', url: 'https://myntra-prototype-28e14.web.app/', isFile: false },
-      { label: 'AI Review Engine ↗', url: 'https://myntra-review.web.app/', isFile: false },
-      { label: 'GitHub Prototype Repo ↗', url: 'https://github.com/saurabhsawarkarr/myntra_reviews_prototype', isFile: false },
-      { label: 'GitHub Scraper Repo ↗', url: 'https://github.com/saurabhsawarkarr/myntra_reviews', isFile: false }
-    ],
-    metricsStrip: {
-      northStar: '30-Day Wishlist → Purchase Conversion (+10% relative lift)',
-      leading: '≥25% confidence feature engagement & +5% wishlist-to-bag lift',
-      guardrail: '0% material return-rate spike & ≥90% AI review accuracy'
+    discovery: {
+      eyebrow: '01 · Discovery & Problem',
+      title: 'Problem statement',
+      intro: 'Shoppers add items to their Myntra wishlist with genuine intent to buy, yet many saved products go unpurchased. At the decision stage, users lack confidence in how an item will actually fit or feel compared to studio photos—so they stall or leave to search external reviews.',
+      opportunity: 'I prioritised sizing and fabric confidence over price discounts because discounts erode margins without solving the real decision-stage uncertainty.'
+    },
+    judgment: {
+      eyebrow: '02 · Product Judgment',
+      title: 'The solution',
+      desc: 'An in-wishlist confidence layer combining personalised fit recommendations with candid, buyer-sourced quality summaries directly on saved items.',
+      decisionsLabel: 'Key product decisions',
+      decisions: [
+        {
+          title: 'Confidence cues on wishlist cards, not buried on PDPs',
+          detail: 'Shoppers comparing 10+ saved items avoid opening every product page; surfacing fit and review signals in the wishlist removes navigation friction.'
+        },
+        {
+          title: 'Honest pros and cons over 5-star hype or FOMO',
+          detail: 'Showing candid caveats like thinner fabric alongside positive themes builds trust and avoids discount pop-ups that spike wrong-size returns.'
+        }
+      ]
+    },
+    mvp: {
+      eyebrow: '03 · MVP & Experience',
+      title: 'How the MVP works',
+      features: [
+        { title: 'Trigger:', desc: 'Shopper opens saved wishlist items to decide what to buy.' },
+        { title: 'Fit cue:', desc: 'Sees recommended size backed by past purchases and similar profiles.' },
+        { title: 'Social proof:', desc: 'Reads AI-summarised buyer pros, fabric caveats and customer photos.' },
+        { title: 'Convert:', desc: 'Moves confident items straight to bag without hunting across tabs.' }
+      ]
+    },
+    validation: {
+      eyebrow: '04 · Validation & Success Metrics',
+      usabilityLabel: 'Research & prototype:',
+      usability: '13 survey responses, 6+ interviews & live interactive simulator',
+      northStarLabel: 'North Star:',
+      northStar: '30-Day Wishlist → Purchase Conversion',
+      target: '+10% lift',
+      targetNote: 'Proposed experiment target, not measured impact',
+      guardrails: 'No rise in return rates · ≥90% review summary accuracy'
+    },
+    explore: {
+      eyebrow: '05 · Explore the Work',
+      demoLabel: 'Live Prototype ↗',
+      demoUrl: 'https://myntra-prototype-28e14.web.app/',
+      pdfLabel: 'Full Case Study PDF ↗',
+      pdfUrl: 'All Project Data/SSMyntra.pdf'
     }
   },
 
   google_photos: {
     id: 'google_photos',
-    category: 'AI & Multimodal Search',
-    freshness: '13,252 Reviews + 111 Journeys + 18 Studies · 2 Live Apps',
+    layout: 'editorial_5step',
+    category: 'Consumer AI · Multimodal Search · Product concept',
     title: 'Google Photos: Guided Memory Retrieval',
-    hook: 'Bridging the semantic gap between fragmented human memories and rigid keyword search across 370M+ monthly searchers.',
+    hook: 'Bridging how people remember life moments in clues and how keyword search currently handles them.',
     primaryLinks: [
-      { label: 'Try Live Prototype ↗', url: 'https://saurabhsawarkarr.github.io/google_photo_mvp/', primary: true },
-      { label: 'Case Study PDF ↗', url: 'All Project Data/SS_google.pdf', primary: false }
+      { label: 'Live Search MVP ↗', url: 'https://saurabhsawarkarr.github.io/google_photo_mvp/', primary: true },
+      { label: 'Full 10-page PDF ↗', url: 'All Project Data/SS_google.pdf', primary: false }
     ],
     kpis: [
-      { value: '370M+', label: 'Monthly Searchers', note: '1.5B+ MAUs · 9T+ photos', isMetric: false },
-      { value: '6.3%', label: 'Baseline Success', note: 'Only 7 of 111 journeys', isMetric: false },
-      { value: '15–25%', label: 'Target CRSR', note: 'Guided clue refinement', isMetric: true },
-      { value: '< 2 Sec', label: 'Latency Budget', note: '0.7 confidence fallback', isMetric: true }
+      { value: '13,252', label: 'Public reviews', note: 'Scraped across 5 channels', isMetric: false },
+      { value: '111', label: 'Search journeys', note: 'Mapped multi-clue failures', isMetric: false },
+      { value: '13', label: 'Survey responses', note: '10/13 struggled to find photos', isMetric: false },
+      { value: '5', label: 'Task interviews', note: 'Contextual search observation', isMetric: false }
     ],
-    problem: 'Humans recall memories via multiple clues (Who + Where + When + Activity), yet Google Photos drops extra clues or returns an empty dead-end screen—causing 94% of complex memory searches to fail.',
-    bars: [
-      { label: 'Dead-End Search Recovery (Zero hints on failed query)', value: '48.6%', pct: 49, cls: 'danger' },
-      { label: 'Search Understanding / Semantic Gap (Priority 1 ★)', value: '41.4%', pct: 41, cls: '' },
-      { label: 'Silent / Missing Photos (Indexing & sync gaps)', value: '32.4%', pct: 32, cls: '' }
-    ],
-    myAnalysis: '"Focus Over Magic": instead of a slow conversational chatbot, parsing queries into tap-adjustable chips grounded in existing EXIF, face, and location metadata solves both Semantic Gap and Dead-End walls in <30s.',
-    decisions: [
-      {
-        title: 'Interactive Visual Chips (Who/Where/What/Objects) over chatbot UI',
-        tradeoff: 'Less flashy than open-ended chat, but 3× faster on mobile and transparent to user control.'
-      },
-      {
-        title: 'Progressive Constraint Relaxation ("Showing 3 of 4 clues")',
-        tradeoff: 'Shows slightly broader near-matches on exact misses, eliminating the 48.6% dead-end cliff.'
-      },
-      {
-        title: 'Use existing metadata only + 0.7 confidence keyword fallback',
-        tradeoff: 'Bounded by indexed tags, keeping latency <2s without expensive library re-indexing.'
-      }
-    ],
-    files: [
-      { label: 'SS_google.pdf (Full Deck) ↗', url: 'All Project Data/SS_google.pdf', isFile: true },
-      { label: 'Live Search MVP ↗', url: 'https://saurabhsawarkarr.github.io/google_photo_mvp/', isFile: false },
-      { label: 'AI Discovery Engine ↗', url: 'https://photo-discovery-67630.web.app/', isFile: false },
-      { label: 'Prioritization Sheet ↗', url: 'https://docs.google.com/spreadsheets/d/1jv6OQweDnI3LGwbOjvARkSz2v8Be7r_s/edit?usp=sharing&ouid=112847875544814438226&rtpof=true&sd=true', isFile: false },
-      { label: 'PRD Next Iterations ↗', url: 'https://docs.google.com/document/d/1IMV5egnx7rmhs6UO7YZOpFNnHf4_qwrtOhjLl82btpg/edit?usp=sharing', isFile: false },
-      { label: 'GitHub MVP Repo ↗', url: 'https://github.com/saurabhsawarkarr/google_photo_mvp', isFile: false }
-    ],
-    metricsStrip: {
-      northStar: 'Contextual Retrieval Success Rate ≤60s (6.3% → 15–25%)',
-      leading: 'Refine search adoption & multi-clue retrieval success %',
-      guardrail: '−35% search abandonment & 0 drag on 1-word queries'
+    discovery: {
+      eyebrow: '01 · Discovery & Problem',
+      title: 'Problem statement',
+      intro: 'People remember photos through multiple clues at once—who was there, where it happened, what they were doing and when. When users type natural multi-clue queries into Google Photos, rigid keyword matching drops context or returns an empty dead-end screen with no way to recover.',
+      opportunity: 'I prioritised guided search refinement over an open-ended chatbot because users want fast, controllable visual filters grounded in photos already in their library.'
+    },
+    judgment: {
+      eyebrow: '02 · Product Judgment',
+      title: 'The solution',
+      desc: 'A guided refinement layer that parses natural queries into tap-adjustable chips—Who, Where, What and Objects—using existing library metadata.',
+      decisionsLabel: 'Key product decisions',
+      decisions: [
+        {
+          title: 'Interactive clue chips over a conversational chatbot',
+          detail: 'Visual filter chips show what the system understood and let users refine in one tap, avoiding slow back-and-forth typing.'
+        },
+        {
+          title: 'Progressive relaxation over zero-result dead ends',
+          detail: 'When exact multi-clue matches fail, the system drops the weakest constraint and shows near matches instead of an empty screen.'
+        }
+      ]
+    },
+    mvp: {
+      eyebrow: '03 · MVP & Experience',
+      title: 'How the MVP works',
+      features: [
+        { title: 'Search:', desc: 'User enters a vague memory query in natural language.' },
+        { title: 'Parse:', desc: 'System extracts clues into Who, Where, When and Object chips.' },
+        { title: 'Refine:', desc: 'User taps suggested people, places or trips from their own library.' },
+        { title: 'Recover:', desc: 'Partial-match relaxation prevents dead ends when clues are too strict.' }
+      ]
+    },
+    validation: {
+      eyebrow: '04 · Validation & Success Metrics',
+      usabilityLabel: 'Research & prototype:',
+      usability: '18 research participants & live Groq-powered MVP',
+      northStarLabel: 'North Star:',
+      northStar: 'Contextual Retrieval Success Rate (≤60s)',
+      target: '6.3% → 15–25%',
+      targetNote: 'Proposed target from 6.3% baseline (7/111 journeys), not measured impact',
+      guardrails: '<2s latency · No invented tags outside user metadata'
+    },
+    explore: {
+      eyebrow: '05 · Explore the Work',
+      demoLabel: 'Live Search MVP ↗',
+      demoUrl: 'https://saurabhsawarkarr.github.io/google_photo_mvp/',
+      pdfLabel: 'Full Case Study PDF ↗',
+      pdfUrl: 'All Project Data/SS_google.pdf'
     }
   }
 };
@@ -1479,66 +1509,68 @@ function initTeardownTabs() {
 
         <div class="td-kpi-bar">${kpisHtml}</div>
 
-        <div class="td-compact-grid td-compact-grid--rows">
-          <div class="td-sec-block" style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
-            <div>
-              <div class="td-sec-eyebrow">${td.discovery.eyebrow}</div>
-              <h4 class="td-sec-title">${td.discovery.title}</h4>
-              <p class="td-prose">${td.discovery.intro}</p>
-              ${discoveryListHtml}
-            </div>
-            <div class="analysis-callout">
-              <span class="analysis-badge">The opportunity</span>
-              <p>${td.discovery.opportunity}</p>
-            </div>
-          </div>
-
-          <div class="td-sec-block">
-            <div class="td-sec-eyebrow">${td.judgment.eyebrow}</div>
-            <h4 class="td-sec-title">${td.judgment.title}</h4>
-            <p class="td-sec-lead">${td.judgment.lead}</p>
-            <p class="td-prose">${td.judgment.desc}</p>
-            <div class="td-block-h" style="margin-top:12px;">${td.judgment.decisionsLabel}</div>
-            <div class="td-decisions-compact">${decisionsHtml}</div>
-            ${td.judgment.footnote ? `<p class="td-note-italic">${td.judgment.footnote}</p>` : ''}
-          </div>
-
-          <div class="td-sec-block">
-            <div class="td-sec-eyebrow">${td.mvp.eyebrow}</div>
-            <h4 class="td-sec-title">${td.mvp.title}</h4>
-            <div class="prod-steps-box" style="padding:12px 14px; background:var(--bg-surface);">
-              ${featuresHtml}
-            </div>
-          </div>
-
-          <div class="td-sec-block">
-            <div class="td-sec-eyebrow">${td.validation.eyebrow}</div>
-            <div class="td-val-stack">
-              <div class="td-val-row">
-                <strong>Usability testing:</strong> ${td.validation.usability}
+        <div class="td-compact-grid td-compact-grid--ordered">
+          <div class="td-col">
+            <div class="td-sec-block td-ord-1" style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
+              <div>
+                <div class="td-sec-eyebrow">${td.discovery.eyebrow}</div>
+                <h4 class="td-sec-title">${td.discovery.title}</h4>
+                <p class="td-prose">${td.discovery.intro}</p>
+                ${discoveryListHtml}
               </div>
-              <div class="td-val-row td-val-ns">
-                <div class="td-val-ns-head">
-                  <strong>North Star Metric · ${td.validation.northStar}</strong>
-                  <span class="td-val-target">${td.validation.target}</span>
+              <div class="analysis-callout">
+                <span class="analysis-badge">The opportunity</span>
+                <p>${td.discovery.opportunity}</p>
+              </div>
+            </div>
+
+            <div class="td-sec-block td-ord-2" style="flex:1;">
+              <div class="td-sec-eyebrow">${td.judgment.eyebrow}</div>
+              <h4 class="td-sec-title">${td.judgment.title}</h4>
+              ${td.judgment.lead ? `<p class="td-sec-lead">${td.judgment.lead}</p>` : ''}
+              <p class="td-prose">${td.judgment.desc}</p>
+              <div class="td-block-h" style="margin-top:12px;">${td.judgment.decisionsLabel}</div>
+              <div class="td-decisions-compact">${decisionsHtml}</div>
+              ${td.judgment.footnote ? `<p class="td-note-italic">${td.judgment.footnote}</p>` : ''}
+            </div>
+          </div>
+
+          <div class="td-col">
+            <div class="td-sec-block td-ord-3">
+              <div class="td-sec-eyebrow">${td.mvp.eyebrow}</div>
+              <h4 class="td-sec-title">${td.mvp.title}</h4>
+              <div class="prod-steps-box" style="padding:12px 14px; background:var(--bg-surface);">
+                ${featuresHtml}
+              </div>
+            </div>
+
+            <div class="td-sec-block td-ord-4">
+              <div class="td-sec-eyebrow">${td.validation.eyebrow}</div>
+              <div class="td-val-stack">
+                <div class="td-val-row">
+                  <strong>${td.validation.usabilityLabel || 'Usability testing:'}</strong> ${td.validation.usability}
                 </div>
-                <div style="font-size:0.78rem; color:var(--text-muted);">${td.validation.targetNote}</div>
-              </div>
-              <div class="td-val-row">
-                <strong>Leading indicators:</strong> ${td.validation.leading}
-              </div>
-              <div class="td-val-row">
-                <strong>Guardrails:</strong> ${td.validation.guardrails}
+                <div class="td-val-row td-val-ns">
+                  <div class="td-val-ns-head">
+                    <strong>${td.validation.northStarLabel || 'North Star Metric ·'} ${td.validation.northStar}</strong>
+                    <span class="td-val-target">${td.validation.target}</span>
+                  </div>
+                  <div style="font-size:0.78rem; color:var(--text-muted);">${td.validation.targetNote}</div>
+                </div>
+                ${td.validation.leading ? `<div class="td-val-row"><strong>Leading indicators:</strong> ${td.validation.leading}</div>` : ''}
+                <div class="td-val-row">
+                  <strong>Guardrails:</strong> ${td.validation.guardrails}
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="td-files-box td-explore-bar">
-            <div class="td-sec-eyebrow" style="margin:0;">${td.explore.eyebrow}</div>
-            <div class="td-files-list" style="gap:10px; justify-content:flex-end;">
-              <a href="${td.explore.demoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">${td.explore.demoLabel}</a>
-              <a href="${td.explore.pdfUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${td.explore.pdfLabel}</a>
-              ${artefactsHtml}
+            <div class="td-files-box td-ord-5">
+              <div class="td-sec-eyebrow">${td.explore.eyebrow}</div>
+              <div class="td-files-list" style="margin-top:10px; gap:10px;">
+                <a href="${td.explore.demoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">${td.explore.demoLabel}</a>
+                <a href="${td.explore.pdfUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${td.explore.pdfLabel}</a>
+                ${artefactsHtml}
+              </div>
             </div>
           </div>
         </div>
