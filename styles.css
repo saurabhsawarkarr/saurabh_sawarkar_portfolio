@@ -2077,12 +2077,12 @@ section[id] {
 }
 
 .td-explore-bar {
-  grid-column: 1 / -1;
+  grid-column: 2;
   margin-top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -4010,6 +4010,10 @@ section[id] {
   .td-metrics-strip,
   .td-also-grid {
     grid-template-columns: 1fr;
+  }
+
+  .td-explore-bar {
+    grid-column: 1;
   }
 
   .td-compact-grid--ordered .td-col {
