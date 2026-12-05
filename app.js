@@ -824,7 +824,7 @@ const PRODUCT_CASE_STUDIES = {
     ],
     links: [
       { label: 'Live MVP Prototype ↗', url: 'https://saurabhsawarkarr.github.io/groww_mvp/', primary: true },
-      { label: 'Download 10-page Case Study PDF ↗', url: 'All Project Data/SS_Groww.pdf', primary: false },
+      { label: 'Download 10-page Case Study PDF ↗', url: 'assets/docs/SS_Groww.pdf', primary: false },
       { label: 'AI Discovery Engine ↗', url: 'https://groww-ai-discovery.streamlit.app/', primary: false }
     ]
   },
@@ -894,7 +894,7 @@ const PRODUCT_CASE_STUDIES = {
     links: [
       { label: 'Try Live Prototype ↗', url: 'https://myntra-prototype-28e14.web.app/', primary: true },
       { label: 'Open AI Review Tool ↗', url: 'https://myntra-review.web.app/', primary: false },
-      { label: 'View Case Study PDF ↗', url: 'All Project Data/SSMyntra.pdf', primary: false }
+      { label: 'View Case Study PDF ↗', url: 'assets/docs/SSMyntra.pdf', primary: false }
     ]
   },
 
@@ -962,7 +962,7 @@ const PRODUCT_CASE_STUDIES = {
     links: [
       { label: 'Try Live Prototype ↗', url: 'https://saurabhsawarkarr.github.io/google_photo_mvp/', primary: true },
       { label: 'Open AI Discovery Engine ↗', url: 'https://photo-discovery-67630.web.app/', primary: false },
-      { label: 'View Case Study Deck ↗', url: 'All Project Data/SS_google.pdf', primary: false }
+      { label: 'View Case Study Deck ↗', url: 'assets/docs/SS_google.pdf', primary: false }
     ]
   },
 
@@ -1028,7 +1028,7 @@ const PRODUCT_CASE_STUDIES = {
       'Full 60-second RCA & guardrail deck archived in portfolio.'
     ],
     links: [
-      { label: 'View Assessment Deck (PPTX) ↗', url: 'All Project Data/Kushals_RCA_Assignment_Detailed.pptx', primary: true }
+      { label: 'View Assessment Deck (PPTX) ↗', url: 'assets/docs/Kushals_RCA_Assignment_Detailed.pptx', primary: true }
     ]
   },
 
@@ -1234,7 +1234,7 @@ const TEARDOWN_REPORTS = {
     hook: 'Turning a first market dip from a moment of panic into an opportunity to understand portfolio performance.',
     primaryLinks: [
       { label: 'Live MVP Prototype ↗', url: 'https://saurabhsawarkarr.github.io/groww_mvp/', primary: true },
-      { label: 'Full 10-page PDF ↗', url: 'All Project Data/SS_Groww.pdf', primary: false }
+      { label: 'Full 10-page PDF ↗', url: 'assets/docs/SS_Groww.pdf', primary: false }
     ],
     kpis: [
       { value: '32,547', label: 'Public records', note: 'Public corpus mined', isMetric: false },
@@ -1289,7 +1289,7 @@ const TEARDOWN_REPORTS = {
       demoLabel: 'Live MVP Prototype ↗',
       demoUrl: 'https://saurabhsawarkarr.github.io/groww_mvp/',
       pdfLabel: 'Full Case Study PDF ↗',
-      pdfUrl: 'All Project Data/SS_Groww.pdf'
+      pdfUrl: 'assets/docs/SS_Groww.pdf'
     }
   },
 
@@ -1298,36 +1298,36 @@ const TEARDOWN_REPORTS = {
     layout: 'editorial_5step',
     category: 'Consumer Tech · E-Commerce · AI-assisted product concept',
     title: 'Myntra: Closing the Wishlist-to-Purchase Gap',
-    hook: 'Turning wishlist hesitation from abandoned intent into confident purchase decisions.',
+    hook: 'Turning wishlist hesitation into confident purchase decisions.',
     primaryLinks: [
       { label: 'Live Prototype ↗', url: 'https://myntra-prototype-28e14.web.app/', primary: true },
-      { label: 'Full 10-page PDF ↗', url: 'All Project Data/SSMyntra.pdf', primary: false }
+      { label: 'Full 10-page PDF ↗', url: 'assets/docs/SSMyntra.pdf', primary: false }
     ],
     kpis: [
-      { value: '531,009', label: 'Public records', note: 'Play Store, YouTube & Reddit', isMetric: false },
-      { value: '284,088', label: 'Clean records', note: 'Filtered wishlist & fashion signals', isMetric: false },
+      { value: '531,009', label: 'Public records collected', note: 'Play Store, YouTube & Reddit', isMetric: false },
+      { value: '284,088', label: 'Records after cleaning', note: 'Filtered fashion & wishlist data', isMetric: false },
       { value: '13', label: 'Survey responses', note: 'Shopper hesitation survey', isMetric: false },
       { value: '6+', label: 'User interviews', note: 'Qualitative validation', isMetric: false }
     ],
     discovery: {
       eyebrow: '01 · Discovery & Problem',
       title: 'Problem statement',
-      intro: 'Shoppers add items to their Myntra wishlist with genuine intent to buy, yet many saved products go unpurchased. At the decision stage, users lack confidence in how an item will actually fit or feel compared to studio photos—so they stall or leave to search external reviews.',
-      opportunity: 'I prioritised sizing and fabric confidence over price discounts because discounts erode margins without solving the real decision-stage uncertainty.'
+      intro: 'Wishlisting signals that a shopper is interested in buying a product, but that interest doesn’t always turn into a purchase. Users often hesitate because they cannot confidently predict how a product will fit, feel or look in reality.',
+      opportunity: 'I prioritised fit and product-quality confidence over price incentives. The research suggested that discounts might influence purchase timing, but wouldn’t solve the underlying uncertainty about the product.'
     },
     judgment: {
       eyebrow: '02 · Product Judgment',
       title: 'The solution',
-      desc: 'An in-wishlist confidence layer combining personalised fit recommendations with candid, buyer-sourced quality summaries directly on saved items.',
+      desc: 'An in-wishlist confidence layer combining personalised fit recommendations with buyer review insights and customer photos.',
       decisionsLabel: 'Key product decisions',
       decisions: [
         {
-          title: 'Confidence cues on wishlist cards, not buried on PDPs',
-          detail: 'Shoppers comparing 10+ saved items avoid opening every product page; surfacing fit and review signals in the wishlist removes navigation friction.'
+          title: 'Surface confidence cues directly in the wishlist',
+          detail: 'Instead of making shoppers search across product pages, bring fit recommendations and buyer signals closer to the point where they compare saved products.'
         },
         {
-          title: 'Honest pros and cons over 5-star hype or FOMO',
-          detail: 'Showing candid caveats like thinner fabric alongside positive themes builds trust and avoids discount pop-ups that spike wrong-size returns.'
+          title: 'Show honest buyer experiences, not just positive ratings',
+          detail: 'Summarise both positive feedback and product caveats, such as thinner-than-expected fabric. The aim is to set realistic expectations, not simply persuade users to buy.'
         }
       ]
     },
@@ -1335,66 +1335,66 @@ const TEARDOWN_REPORTS = {
       eyebrow: '03 · MVP & Experience',
       title: 'How the MVP works',
       features: [
-        { title: 'Trigger:', desc: 'Shopper opens saved wishlist items to decide what to buy.' },
-        { title: 'Fit cue:', desc: 'Sees recommended size backed by past purchases and similar profiles.' },
-        { title: 'Social proof:', desc: 'Reads AI-summarised buyer pros, fabric caveats and customer photos.' },
-        { title: 'Convert:', desc: 'Moves confident items straight to bag without hunting across tabs.' }
+        { title: 'Trigger:', desc: 'Shopper revisits saved wishlist items.' },
+        { title: 'Fit guidance:', desc: 'Sees a recommended size based on past purchases and similar shoppers.' },
+        { title: 'Buyer evidence:', desc: 'Reviews AI-summarised feedback, product-quality insights and customer photos.' },
+        { title: 'Action:', desc: 'Uses the added context to decide whether to add the product to bag.' }
       ]
     },
     validation: {
       eyebrow: '04 · Validation & Success Metrics',
       usabilityLabel: 'Research & prototype:',
-      usability: '13 survey responses, 6+ interviews & live interactive simulator',
+      usability: '13 survey responses, 6+ user interviews and a live interactive prototype.',
       northStarLabel: 'North Star:',
-      northStar: '30-Day Wishlist → Purchase Conversion',
+      northStar: '30-Day Wishlist Purchase Conversion',
       target: '+10% lift',
-      targetNote: 'Proposed experiment target, not measured impact',
-      guardrails: 'No rise in return rates · ≥90% review summary accuracy'
+      targetNote: 'Target: +10% relative lift against the control group. Proposed experiment target, not measured impact.',
+      guardrails: 'No material increase in return or cancellation rates · At least 90% review-insight accuracy.'
     },
     explore: {
       eyebrow: '05 · Explore the Work',
       demoLabel: 'Live Prototype ↗',
       demoUrl: 'https://myntra-prototype-28e14.web.app/',
       pdfLabel: 'Full Case Study PDF ↗',
-      pdfUrl: 'All Project Data/SSMyntra.pdf'
+      pdfUrl: 'assets/docs/SSMyntra.pdf'
     }
   },
 
   google_photos: {
     id: 'google_photos',
     layout: 'editorial_5step',
-    category: 'Consumer AI · Multimodal Search · Product concept',
+    category: 'Consumer AI · Multimodal Search · Product Concept',
     title: 'Google Photos: Guided Memory Retrieval',
-    hook: 'Bridging how people remember life moments in clues and how keyword search currently handles them.',
+    hook: 'Bridging how people remember life moments through clues with how photo search retrieves them.',
     primaryLinks: [
       { label: 'Live Search MVP ↗', url: 'https://saurabhsawarkarr.github.io/google_photo_mvp/', primary: true },
-      { label: 'Full 10-page PDF ↗', url: 'All Project Data/SS_google.pdf', primary: false }
+      { label: 'Full 10-page PDF ↗', url: 'assets/docs/SS_google.pdf', primary: false }
     ],
     kpis: [
-      { value: '13,252', label: 'Public reviews', note: 'Scraped across 5 channels', isMetric: false },
-      { value: '111', label: 'Search journeys', note: 'Mapped multi-clue failures', isMetric: false },
-      { value: '13', label: 'Survey responses', note: '10/13 struggled to find photos', isMetric: false },
-      { value: '5', label: 'Task interviews', note: 'Contextual search observation', isMetric: false }
+      { value: '13,252', label: 'Public reviews', note: 'Collected across Google Play and App Store', isMetric: false },
+      { value: '111', label: 'Search journeys', note: 'Analysed to identify contextual retrieval failures', isMetric: false },
+      { value: '13', label: 'Survey responses', note: '10 out of 13 struggled to find photos they knew existed', isMetric: false },
+      { value: '5', label: 'Task interviews', note: 'Observed real photo-search behaviour', isMetric: false }
     ],
     discovery: {
       eyebrow: '01 · Discovery & Problem',
       title: 'Problem statement',
-      intro: 'People remember photos through multiple clues at once—who was there, where it happened, what they were doing and when. When users type natural multi-clue queries into Google Photos, rigid keyword matching drops context or returns an empty dead-end screen with no way to recover.',
-      opportunity: 'I prioritised guided search refinement over an open-ended chatbot because users want fast, controllable visual filters grounded in photos already in their library.'
+      intro: 'People remember photos through a combination of clues — who was there, where it happened, what they were doing and when. But Google Photos doesn’t always connect these details when users search. Even when users add more context, results can remain irrelevant, with little guidance on how to refine the search.',
+      opportunity: 'I prioritised guided search refinement over fully automated AI search. It gives users a way to add and combine clues from their own photo library while keeping them in control of the results.'
     },
     judgment: {
       eyebrow: '02 · Product Judgment',
       title: 'The solution',
-      desc: 'A guided refinement layer that parses natural queries into tap-adjustable chips—Who, Where, What and Objects—using existing library metadata.',
+      desc: 'A guided memory-retrieval layer that converts natural-language queries into adjustable filters — Who, Where, Date, Activity and Objects — using existing photo-library metadata.',
       decisionsLabel: 'Key product decisions',
       decisions: [
         {
-          title: 'Interactive clue chips over a conversational chatbot',
-          detail: 'Visual filter chips show what the system understood and let users refine in one tap, avoiding slow back-and-forth typing.'
+          title: 'User-controlled filters over a fully automated AI agent',
+          detail: 'AI suggests clues from existing library metadata, while users can review, select or change them. This keeps search transparent and avoids relying on unverified AI-generated tags.'
         },
         {
-          title: 'Progressive relaxation over zero-result dead ends',
-          detail: 'When exact multi-clue matches fail, the system drops the weakest constraint and shows near matches instead of an empty screen.'
+          title: 'Guided refinement over search dead ends',
+          detail: 'When results aren’t relevant, users can adjust or relax search filters instead of getting stuck with an empty screen.'
         }
       ]
     },
@@ -1402,28 +1402,28 @@ const TEARDOWN_REPORTS = {
       eyebrow: '03 · MVP & Experience',
       title: 'How the MVP works',
       features: [
-        { title: 'Search:', desc: 'User enters a vague memory query in natural language.' },
-        { title: 'Parse:', desc: 'System extracts clues into Who, Where, When and Object chips.' },
-        { title: 'Refine:', desc: 'User taps suggested people, places or trips from their own library.' },
-        { title: 'Recover:', desc: 'Partial-match relaxation prevents dead ends when clues are too strict.' }
+        { title: 'Search:', desc: 'User describes a memory in natural language.' },
+        { title: 'Understand:', desc: 'System extracts clues such as people, places, dates, activities and objects.' },
+        { title: 'Refine:', desc: 'User selects suggested filters from their own photo library.' },
+        { title: 'Retrieve:', desc: 'Results become more focused as the user combines or adjusts clues.' }
       ]
     },
     validation: {
       eyebrow: '04 · Validation & Success Metrics',
       usabilityLabel: 'Research & prototype:',
-      usability: '18 research participants & live Groq-powered MVP',
+      usability: '13 survey responses, 5 task interviews and a live interactive MVP.',
       northStarLabel: 'North Star:',
-      northStar: 'Contextual Retrieval Success Rate (≤60s)',
+      northStar: 'Contextual Retrieval Success Rate (CRSR)',
       target: '6.3% → 15–25%',
-      targetNote: 'Proposed target from 6.3% baseline (7/111 journeys), not measured impact',
-      guardrails: '<2s latency · No invented tags outside user metadata'
+      targetNote: 'Proposed MVP target, measured as successful retrieval of vaguely remembered photos within 60 seconds. Baseline: 7 of 111 analysed journeys.',
+      guardrails: 'Grounded suggestions from user metadata · Standard-search fallback when confidence is low · User-controlled filters · Under 2-second response-time budget.'
     },
     explore: {
       eyebrow: '05 · Explore the Work',
       demoLabel: 'Live Search MVP ↗',
       demoUrl: 'https://saurabhsawarkarr.github.io/google_photo_mvp/',
       pdfLabel: 'Full Case Study PDF ↗',
-      pdfUrl: 'All Project Data/SS_google.pdf'
+      pdfUrl: 'assets/docs/SS_google.pdf'
     }
   }
 };
