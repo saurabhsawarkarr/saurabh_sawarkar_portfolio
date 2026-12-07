@@ -39,7 +39,7 @@
           <li><a href="#products" class="nav-link">Products Built</a></li>
           <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
           <li><a href="#toolkit" class="nav-link">Skills</a></li>
-          <li><a href="#beyond" class="nav-link">More &amp; Certs</a></li>
+          <li><a href="#beyond" class="nav-link">Credibility</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -928,121 +928,28 @@
           </div>
         </div>
 
-        <!-- Rohan-Style Interactive Product Teardown Tabs -->
-        <div class="td-tabs" id="teardown-tabs" role="tablist" aria-label="Select product teardown">
-          <button type="button" class="td-tab active" data-td-tab="groww" role="tab" aria-selected="true">
-            <span>Groww</span>
-            <span class="td-tab-tag">FinTech · SIP Retention</span>
-          </button>
-          <button type="button" class="td-tab" data-td-tab="myntra" role="tab" aria-selected="false">
-            <span>Myntra</span>
-            <span class="td-tab-tag">E-Com · Wishlist</span>
-          </button>
-          <button type="button" class="td-tab" data-td-tab="google_photos" role="tab" aria-selected="false">
-            <span>Google Photos</span>
-            <span class="td-tab-tag">AI Search · Retrieval</span>
-          </button>
-        </div>
-
-        <!-- Active Teardown Panel (Hydrated dynamically by app.js) -->
-        <div class="teardown-panel" id="teardown-panel" role="tabpanel" aria-live="polite">
-          <!-- Populated dynamically by initTeardownTabs() in app.js -->
-        </div>
-
-        <!-- Also Analyzed: 4 Clickable Funnel RCAs & Take-Home Assessments -->
-        <div class="td-also-wrap">
-          <div class="td-also-head">
-            <div>
-              <span class="td-also-label">Also analyzed · Funnel RCAs &amp; Product PRDs</span>
-              <p class="td-also-sub">Click any card for hypotheses, trade-offs, and metrics — or open the archived decks
-                directly.</p>
-            </div>
-            <a href="assets/docs/ALL_PRODUCTS_SUMMARY.pdf" target="_blank" rel="noopener noreferrer"
-              class="btn btn-outline btn-sm">
-              16-Project Archive PDF ↗
-            </a>
+        <!-- Side Tabs + Interactive Product Teardown Reader -->
+        <div class="td-shell">
+          <div class="td-tabs" id="teardown-tabs" role="tablist" aria-label="Select product teardown" aria-orientation="vertical">
+            <button type="button" class="td-tab active" data-td-tab="groww" role="tab" aria-selected="true">
+              <span class="td-tab-name">Groww</span>
+              <span class="td-tab-tag">FinTech · SIP Retention</span>
+            </button>
+            <button type="button" class="td-tab" data-td-tab="myntra" role="tab" aria-selected="false">
+              <span class="td-tab-name">Myntra</span>
+              <span class="td-tab-tag">E-Com · Wishlist</span>
+            </button>
+            <button type="button" class="td-tab" data-td-tab="google_photos" role="tab" aria-selected="false">
+              <span class="td-tab-name">Google Photos</span>
+              <span class="td-tab-tag">AI Search · Retrieval</span>
+            </button>
           </div>
 
-          <div class="td-also-grid">
-            <article class="td-also-card" data-open-case="kushals" tabindex="0" role="button"
-              aria-label="Read Kushal's Fashion Jewellery Checkout Funnel RCA">
-              <div>
-                <div class="td-also-top">
-                  <span class="pill pill-accent pill-xs">D2C E-Commerce · Funnel RCA</span>
-                  <span class="td-also-metric">53.42% ATC Drop-off</span>
-                </div>
-                <h4>Kushal’s Jewellery: Checkout Funnel RCA</h4>
-                <p>
-                  Diagnosed 46,470 Add-to-Cart users to find 24,825 dropping before Begin Checkout, disproved a mobile
-                  defect (1.32 pp gap vs. desktop), and designed a dual-CTA checkout test.
-                </p>
-              </div>
-              <div class="td-also-foot">
-                <span class="case-open">Read RCA &amp; hypotheses →</span>
-                <a href="assets/docs/Kushals_RCA_Assignment_Detailed.pptx" target="_blank"
-                  rel="noopener noreferrer" class="case-tag-live" data-stop-prop>Deck PPTX ↗</a>
-              </div>
-            </article>
-
-            <article class="td-also-card" data-open-case="travclan" tabindex="0" role="button"
-              aria-label="Read TravClan B2B Hotel Booking Funnel RCA">
-              <div>
-                <div class="td-also-top">
-                  <span class="pill pill-accent pill-xs">B2B TravelTech · Funnel RCA</span>
-                  <span class="td-also-metric">−24.6 pp Mobile Gap</span>
-                </div>
-                <h4>TravClan: B2B Hotel Booking Funnel RCA</h4>
-                <p>
-                  Audited 100,000 hotel searches (6.2% overall conversion), isolating a 46.15% List-to-Detail leak and a
-                  severe Mobile Web drop (42.9% vs. 67.5% Desktop) plus 2.6× premium dwell time.
-                </p>
-              </div>
-              <div class="td-also-foot">
-                <span class="case-open">Read RCA &amp; roadmap →</span>
-                <span class="prod-footer-meta">100K Searches</span>
-              </div>
-            </article>
-
-            <article class="td-also-card" data-open-case="composio" tabindex="0" role="button"
-              aria-label="Read Composio AI OAuth Integration Assistant PRD">
-              <div>
-                <div class="td-also-top">
-                  <span class="pill pill-accent pill-xs">DevEx &amp; AI Tooling · PRD</span>
-                  <span class="td-also-metric">&lt; 5 Min TTFA</span>
-                </div>
-                <h4>Composio: AI OAuth Integration Assistant</h4>
-                <p>
-                  Architected a dual-engine OAuth assistant pairing a 100-app pre-indexed guide library with autonomous
-                  doc research and a 4-tier evidence model to cut setup from days to minutes.
-                </p>
-              </div>
-              <div class="td-also-foot">
-                <span class="case-open">Read DevEx PRD →</span>
-                <span class="prod-footer-meta">4-Tier Evidence</span>
-              </div>
-            </article>
-
-            <article class="td-also-card" data-open-case="zomato" tabindex="0" role="button"
-              aria-label="Read Zomato Scheduled Auto Meal Order & AI Recs case study">
-              <div>
-                <div class="td-also-top">
-                  <span class="pill pill-accent pill-xs">FoodTech · Growth &amp; 28p AI PRD</span>
-                  <span class="td-also-metric">+20% Order Frequency</span>
-                </div>
-                <h4>Zomato: Scheduled Auto-Meals &amp; AI Recs</h4>
-                <p>
-                  Designed recurring meal automation with T-2hr Skip/Pause autonomy and 90-min inventory checks, paired
-                  with a 28-page AI restaurant recommendation architecture (FastAPI + Groq LLaMA 3.3).
-                </p>
-              </div>
-              <div class="td-also-foot">
-                <span class="case-open">Read case study &amp; PRD →</span>
-                <span class="prod-footer-meta">+15% D60 Retention</span>
-              </div>
-            </article>
+          <!-- Active Teardown Panel (Hydrated dynamically by app.js) -->
+          <div class="teardown-panel" id="teardown-panel" role="tabpanel" aria-live="polite">
+            <!-- Populated dynamically by initTeardownTabs() in app.js -->
           </div>
         </div>
-
       </div>
     </section>
 
@@ -1221,202 +1128,117 @@
       </div>
     </section>
 
-    <!-- 8. Beyond the Roadmap: More Than Just a PM & What Else? -->
+    <!-- 8. Credibility & Recognition: 50/50 Institutional & Dual-Certificate Showcase -->
     <section class="section" id="beyond">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">Beyond the Roadmap · More Than Just a PM</span>
-            <h2 class="section-title">What Else? Credentials, Endorsements &amp; Builder Edge</h2>
+            <span class="eyebrow">Credibility &amp; Recognition</span>
+            <h2 class="section-title">Institutional Trust, Campus Leadership &amp; Verified Certificates</h2>
             <p class="section-desc">
-              Verified honors, leadership endorsements, physical manufacturing, and public product writing outside the
-              standard PRD checklist.
+              Key recognitions, partnerships, and leadership experiences that reflect my product thinking, execution, and
+              impact.
             </p>
           </div>
         </div>
 
-        <!-- Top Showcase: Elevated Certificate Stage + Interactive Endorsement Switcher -->
-        <div class="beyond-showcase">
-          <!-- Left: Museum-Framed NextLeap Top Fellow Certificate -->
-          <div class="cert-stage-card">
-            <div class="cert-visual-stage" data-open-cert="nextleap_top_fellow" tabindex="0" role="button"
-              aria-label="Inspect full NextLeap Top Fellow certificate">
-              <img src="assets/images/nextleap_top_fellow.jpg"
-                alt="Saurabh Sawarkar, NextLeap Product Manager Fellowship Top Fellow Certificate" loading="lazy">
-              <span class="cert-zoom-hint">Click to enlarge ↗</span>
-            </div>
-
-            <div class="cert-stage-body">
-              <div class="cert-stage-meta">
-                <span class="pill pill-live pill-xs">Verified Honor · May 2026</span>
-                <span class="beyond-meta">ID: nlcertk8w6r0lent88sbvl</span>
+        <div class="cred-vault-split">
+          <!-- Left Half: Institutional Deal & Campus Leadership (No Logos) -->
+          <div class="cred-split-left">
+            <!-- BSE Institute Co-Certification MOU -->
+            <article class="cred-left-card cred-left-blue">
+              <div class="cred-left-head">
+                <span class="cred-card-kicker cred-kicker-blue">Institutional Partnership · Mar 2025</span>
+                <span class="pill pill-live pill-xs">~200% Sales Lift</span>
               </div>
-              <h3 class="cert-stage-title">NextLeap Product Manager Fellowship: Top Fellow</h3>
-              <p class="cert-stage-desc">
-                Awarded <strong>Top Fellow</strong> for systems thinking, KPI trees, user segmentation, and live
-                prototyping (including the ChatGPT Voice India case study).
+              <h3 class="cred-left-title">BSE Institute Co-Certification MOU</h3>
+              <p class="cred-left-desc">
+                Structured the co-certification partnership, including syllabus alignment, revenue-share modeling, and
+                MOU signing with BSE Institute Ltd. at Dalal Street.
               </p>
-              <div class="cert-stage-actions">
+              <div class="cred-left-footer">
+                <button type="button" class="case-open" data-open-case="bse_institute">
+                  Read Deal Breakdown →
+                </button>
+              </div>
+            </article>
+
+            <!-- KITS Ramtek College Forum -->
+            <article class="cred-left-card cred-left-amber">
+              <div class="cred-left-head">
+                <span class="cred-card-kicker cred-kicker-amber">Campus Leadership · KITS Ramtek</span>
+                <span class="pill pill-xs">2017 – 2021</span>
+              </div>
+              <h3 class="cred-left-title">College Forum &amp; Student Community</h3>
+              <p class="cred-left-desc cred-placeholder-note">
+                [NEEDS YOUR INPUT — share your forum name, actual role, and key activities/highlights at KITS Ramtek.]
+              </p>
+              <div class="cred-left-tags">
+                <span class="pill">[Forum Name]</span>
+                <span class="pill">[Actual Role]</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right Half: Dark Certificate Gallery (Equal-Size Twin Cards) -->
+          <div class="cred-split-right">
+            <!-- Certificate 01: NextLeap Top Fellow -->
+            <article class="cred-right-cert">
+              <div class="cred-right-well" data-open-cert="nextleap_top_fellow" tabindex="0" role="button"
+                aria-label="Inspect full NextLeap Top Fellow certificate">
+                <img src="assets/images/nextleap_top_fellow.jpg"
+                  alt="Saurabh Sawarkar, NextLeap Product Manager Fellowship Top Fellow Certificate" loading="lazy">
+              </div>
+
+              <div class="cred-right-body">
+                <span class="cred-card-kicker cred-kicker-blue-light">Verified Honor · May 2026</span>
+                <h3 class="cred-right-title">NextLeap Top Fellow</h3>
+                <p class="cred-right-desc">
+                  Recognized for systems thinking, KPI trees, user segmentation, and the ChatGPT Voice India case study.
+                </p>
+              </div>
+
+              <div class="cred-right-actions">
                 <a href="https://nextleap.app/certificates/verify/nlcertk8w6r0lent88sbvl" target="_blank"
                   rel="noopener noreferrer" class="btn btn-accent btn-sm">
                   Verify Credential ↗
                 </a>
-                <button type="button" class="btn btn-outline btn-sm" data-open-cert="nextleap_top_fellow">
-                  View Full Badge
+                <button type="button" class="btn cred-btn-dark btn-sm" data-open-cert="nextleap_top_fellow">
+                  Enlarge
                 </button>
               </div>
-            </div>
-          </div>
+            </article>
 
-          <!-- Right: Interactive LinkedIn Recommendations Card -->
-          <div class="endorse-card">
-            <div class="endorse-top">
-              <span class="eyebrow" style="margin:0;">LinkedIn Recommendations</span>
-              <div class="endorse-tabs" role="tablist" aria-label="Switch recommendation">
-                <button type="button" class="endorse-tab active" data-endorse-tab="namaskar" role="tab"
-                  aria-selected="true">CEO · FinnovationZ</button>
-                <button type="button" class="endorse-tab" data-endorse-tab="aristotelis" role="tab"
-                  aria-selected="false">Marketing Lead</button>
-              </div>
-            </div>
-
-            <div class="endorse-panel active" data-endorse-panel="namaskar">
-              <div class="endorse-quote-mark" aria-hidden="true">“</div>
-              <p class="endorse-text">
-                Recognized for data-driven decision-making, curiosity, and initiative, improving learner experience
-                from onboarding through engagement while collaborating effectively across cross-functional teams at
-                FinnovationZ.
-              </p>
-              <div class="endorse-author">
-                <div class="endorse-avatar">NP</div>
-                <div>
-                  <div class="endorse-name">Namaskar Prasad</div>
-                  <div class="endorse-role">CEO, FinnovationZ · Recommended July 2026</div>
+            <!-- Certificate 02: FinnovationZ Appreciation -->
+            <article class="cred-right-cert">
+              <div class="cred-right-well" data-open-cert="finnovationz_appreciation" tabindex="0" role="button"
+                aria-label="Inspect FinnovationZ Certificate of Appreciation">
+                <img src="assets/images/finnovationz_certificate.jpg"
+                  alt="Saurabh Sawarkar, FinnovationZ Certificate of Appreciation — Fundamental Analysis 2.0"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="cert-upload-fallback" style="display:none;">
+                  <span class="cert-fallback-badge">Certificate Image</span>
+                  <span class="cert-fallback-name">finnovationz_certificate.jpg</span>
+                  <span class="cert-fallback-hint">Add to assets/images/</span>
                 </div>
               </div>
-            </div>
 
-            <div class="endorse-panel" data-endorse-panel="aristotelis">
-              <div class="endorse-quote-mark" aria-hidden="true">“</div>
-              <p class="endorse-text">
-                Commended for strong analytical thinking, SEO craft, and an eye for spotting high-leverage growth
-                opportunities across digital acquisition and web performance initiatives.
-              </p>
-              <div class="endorse-author">
-                <div class="endorse-avatar endorse-avatar-alt">AD</div>
-                <div>
-                  <div class="endorse-name">Aristotelis Dimou</div>
-                  <div class="endorse-role">Brand &amp; Digital Marketing Specialist · May 2025</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Middle Row: 3 High-Contrast Editorial Proof Pillars -->
-        <div class="beyond-pillars">
-          <article class="beyond-pillar">
-            <div class="beyond-pillar-head">
-              <span class="beyond-pillar-num">01</span>
-              <span class="beyond-pillar-kicker">Recognition · Aug 2024</span>
-            </div>
-            <h3 class="beyond-pillar-title">Special Project: Fundamental Analysis 2.0</h3>
-            <p class="beyond-pillar-desc">
-              Awarded Certificate of Appreciation by FinnovationZ (Ikashi Fintech Pvt. Ltd.) for applied analytical
-              problem-solving and real-world Special Project execution.
-            </p>
-          </article>
-
-          <article class="beyond-pillar">
-            <div class="beyond-pillar-head">
-              <span class="beyond-pillar-num">02</span>
-              <span class="beyond-pillar-kicker">7,343 Followers · LinkedIn</span>
-            </div>
-            <h3 class="beyond-pillar-title">Product Thinking in Public</h3>
-            <p class="beyond-pillar-desc">
-              Writing product &amp; UX teardowns on real-world friction: Rapido mid-ride navigation UX, WhatsApp call
-              scheduling, Blinkit at airport gates, and AI trust guardrails.
-            </p>
-          </article>
-
-          <article class="beyond-pillar">
-            <div class="beyond-pillar-head">
-              <span class="beyond-pillar-num">03</span>
-              <span class="beyond-pillar-kicker">3,000+ Units · Live Apps</span>
-            </div>
-            <h3 class="beyond-pillar-title">Physical Ops &amp; After-Hours Code</h3>
-            <p class="beyond-pillar-desc">
-              Managed print vendors and 100 GSM twin-loop prototypes for the physical Investor Diary alongside live side
-              builds like the NSE F&amp;O scanner (Dhan API) and $0/mo News AI.
-            </p>
-          </article>
-        </div>
-
-        <!-- Compact Foundation Strip -->
-        <div class="beyond-foundation-bar">
-          <div class="bf-item">
-            <span class="bf-lbl">Education</span>
-            <span class="bf-val">B.E. Information Technology · KITS Ramtek (2017–2021)</span>
-          </div>
-          <div class="bf-item">
-            <span class="bf-lbl">Partnership Deal</span>
-            <span class="bf-val">BSE Institute Co-Certification MOU (~200% sales lift)</span>
-          </div>
-          <div class="bf-item">
-            <span class="bf-lbl">Discovery Volume</span>
-            <span class="bf-val">70+ 1-on-1 user interviews &amp; 560K+ reviews analyzed</span>
-          </div>
-        </div>
-
-        <!-- Bottom Split: How I Operate Interactive Accordion -->
-        <div class="beyond-operate-split">
-          <div class="beyond-operate-intro">
-            <span class="eyebrow">How I Operate</span>
-            <h3 class="beyond-operate-title">Short, honest answers on how I work.</h3>
-            <p class="beyond-operate-sub">
-              No buzzword manifesto, just how I think about prototypes, teams, and solving real user problems.
-            </p>
-          </div>
-
-          <div class="beyond-accordion" id="beyond-accordion">
-            <div class="acc-item open">
-              <button type="button" class="acc-trigger" aria-expanded="true">
-                <span>Why build live apps when most PMs stop at PRDs?</span>
-                <span class="acc-icon" aria-hidden="true">−</span>
-              </button>
-              <div class="acc-body">
-                <p>
-                  Putting a working link in a user’s hand surfaces real friction in 30 seconds that a 20-page spec
-                  hides for 3 weeks.
+              <div class="cred-right-body">
+                <span class="cred-card-kicker cred-kicker-amber-light">Workplace Honor · Aug 2024</span>
+                <h3 class="cred-right-title">FinnovationZ Appreciation</h3>
+                <p class="cred-right-desc">
+                  Recognized by Ikashi Fintech leadership for analytical execution on Special Project: Fundamental
+                  Analysis 2.0.
                 </p>
               </div>
-            </div>
 
-            <div class="acc-item">
-              <button type="button" class="acc-trigger" aria-expanded="false">
-                <span>Software only, or whatever medium solves the problem?</span>
-                <span class="acc-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="acc-body">
-                <p>
-                  Whatever fits the user. From twin-loop physical Investor Diaries to FastAPI + RAG course assistants,
-                  the medium always follows the problem.
-                </p>
+              <div class="cred-right-actions">
+                <button type="button" class="btn cred-btn-dark btn-sm" data-open-cert="finnovationz_appreciation">
+                  Enlarge
+                </button>
               </div>
-            </div>
-
-            <div class="acc-item">
-              <button type="button" class="acc-trigger" aria-expanded="false">
-                <span>What kind of teams do you do your best work with?</span>
-                <span class="acc-icon" aria-hidden="true">+</span>
-              </button>
-              <div class="acc-body">
-                <p>
-                  High-ownership, low-ego teams that care about retention, fast shipping loops, and honest user metrics
-                  over endless status meetings.
-                </p>
-              </div>
-            </div>
+            </article>
           </div>
         </div>
       </div>
