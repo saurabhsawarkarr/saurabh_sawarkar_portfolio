@@ -319,63 +319,6 @@ const SHIPPED_CASES = {
     ]
   },
 
-  stock_news_ai: {
-    category: 'Product 04 · Financial NLP Pipeline',
-    title: 'Market News Intelligence (AI Agent)',
-    subtitle: 'Ingests 9 Indian finance feeds, removes duplicates locally, and tags stock sentiment at $0/month.',
-    role: 'Product & Technical Builder',
-    company: 'Open-Source Live Pipeline',
-    timeline: 'Live Codebase (Phases 0–9 Complete)',
-    assumed: 'Tracking real-time Indian stock news with AI requires paid news APIs and cloud GPU servers.',
-    real: 'Over 50% of feed items are duplicate press releases or crypto noise; cleaning upstream lets the full stack run at $0/month.',
-    kpis: [
-      { value: '9 Feeds', label: 'Indian finance portals' },
-      { value: '< 1 Sec', label: 'Groq AI tagging latency' },
-      { value: '$0 / mo', label: 'Total hosting cost' },
-      { value: '9 Phases', label: 'Automated end-to-end' }
-    ],
-    problemHeading: 'The Real Problem',
-    problem: 'Indian stock market news is fragmented across portals like Economic Times, Moneycontrol, Livemint, and Business Standard—packed with duplicate headlines, crypto/forex clutter, and no fast way to filter by stock ticker or net sentiment.',
-    discoveryIntro: 'Auditing raw RSS feeds showed why naive LLM pipelines waste money:',
-    discovery: [
-      'Over half of incoming articles repeated the exact same RBI or company earnings press release across multiple publications.',
-      'Filtering non-equity noise and clustering duplicates locally before calling an LLM keeps the feed clean and avoids blowing through token quotas.'
-    ],
-    decisionsHeading: 'What I Built',
-    decisions: [
-      {
-        title: 'Filter noise and deduplicate locally before calling the LLM',
-        why: 'Drops crypto/forex clutter via keyword rules, then clusters matching headlines using RapidFuzz + SentenceTransformers embeddings so the LLM processes each unique event once.',
-        tradeoff: 'Adds a local preprocessing step to each hourly run, but cuts redundant LLM calls and keeps inference inside free-tier limits.'
-      },
-      {
-        title: 'Architected the entire 9-stage stack to run at $0/month on free tiers',
-        why: 'Paired GitHub Actions (hourly cron), Supabase PostgreSQL, FastAPI on Render, Groq LLaMA 3.1 8B Instant, and a React + Vite dashboard on Vercel.',
-        tradeoff: 'Free Render instances take a few seconds to cold-start when idle, an intentional trade-off for a zero-cost side product.'
-      },
-      {
-        title: 'Enforced structured JSON output: NSE ticker, sector, and −1.0 to +1.0 mood',
-        why: 'Free-text summaries are hard to scan during market hours; structured tags let users filter by stock or sector immediately.',
-        tradeoff: 'Required strict JSON schema validation and fallback handling on model responses, making the dashboard far more actionable.'
-      }
-    ],
-    extraNote: {
-      heading: 'Why Upstream Cleaning Matters',
-      text: 'Clean data before AI beats bigger models. Local deduplication with RapidFuzz and embeddings turned an expensive news-LLM loop into a $0/month pipeline.'
-    },
-    outcomes: [
-      'Completed all 9 implementation phases end-to-end: hourly ingestion, noise filtering, semantic deduplication, Groq sentiment tagging, FastAPI API, and React UI.',
-      'Runs automatically at $0/month total hosting and inference cost.'
-    ],
-    learned: [
-      'System architecture is a product decision. Choosing local embeddings for deduplication directly enabled a sustainable $0/month operating budget.',
-      'Structured outputs (-1 to +1 sentiment, ticker, sector) make AI useful for scanning under time pressure.'
-    ],
-    links: [
-      { label: 'View GitHub Repo ↗', url: 'https://github.com/saurabhsawarkarr/News-Intelligence', primary: true }
-    ]
-  },
-
   bse_institute: {
     category: 'Business Partnership · FinnovationZ',
     title: 'BSE Institute Official Certificate Partnership',

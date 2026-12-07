@@ -2822,6 +2822,108 @@ section[id] {
   color: var(--text-muted);
 }
 
+/* Modular Flagship Product Grid & Inline KPIs (Pillar 02) */
+.prod-flagship-hook {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  max-width: 860px;
+  margin: 0 0 16px 0;
+}
+
+.prod-mod-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.prod-mod-box {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.prod-mod-num {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.prod-mod-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.28;
+}
+
+.prod-mod-desc {
+  font-size: 0.80rem;
+  color: var(--text-muted);
+  line-height: 1.44;
+  margin: 0;
+}
+
+.prod-kpis-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.prod-kpi-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.prod-kpi-val {
+  font-family: var(--font-mono);
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--metric);
+}
+
+.prod-kpi-lbl {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.prod-reframe-mini {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-xs);
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.prod-reframe-mini s {
+  color: var(--text-subtle);
+  margin-right: 4px;
+}
+
+.prod-reframe-mini strong {
+  color: var(--text-primary);
+}
+
+.prod-compact-copy {
+  font-size: 0.88rem;
+  line-height: 1.54;
+  color: var(--text-secondary);
+  margin: 0 0 14px 0;
+}
+
 .case-card-footer {
   display: flex;
   justify-content: space-between;
@@ -3290,19 +3392,8 @@ section[id] {
   flex: 1;
 }
 
-.cred-placeholder-note {
-  color: var(--text-muted);
-  font-style: italic;
-}
-
 .cred-left-footer {
   padding-top: 4px;
-}
-
-.cred-left-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 
 /* Right Half: Dark Certificate Gallery */
@@ -3828,7 +3919,8 @@ section[id] {
 
   .proof-grid,
   .td-kpi-bar,
-  .modal-kpi-grid {
+  .modal-kpi-grid,
+  .prod-mod-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -3951,5 +4043,9 @@ section[id] {
     flex-direction: row;
     justify-content: space-between;
     padding: 10px 14px;
+  }
+
+  .prod-mod-grid {
+    grid-template-columns: 1fr;
   }
 }
