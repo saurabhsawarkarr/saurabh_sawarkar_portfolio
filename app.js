@@ -80,48 +80,120 @@ const SHIPPED_CASES = {
     links: []
   },
 
+  konvyo: {
+    category: 'Product 01 · Flagship 0→1 Multi-Tenant SaaS',
+    title: 'Konvyo: Multi-Tenant Omni-Channel Messaging & Voice SaaS',
+    subtitle: 'Unifying WhatsApp, DLT SMS, RCS, and Voice with prepaid rupee wallets, reseller white-labeling, and 23-node automation.',
+    role: 'Product & Systems Architect',
+    company: 'Konvyo · Omni-Channel B2B & Reseller SaaS',
+    timeline: '0→1 Full Architecture & Build',
+    assumed: 'Agencies and SMBs just need a simple WhatsApp broadcast panel with a flat wallet.',
+    real: 'Businesses juggle 4 separate channel vendors, while resellers need strict client privacy, sub-paisa billing precision, and white-label domains.',
+    kpis: [
+      { value: '4 Channels', label: 'WhatsApp · SMS · RCS · Voice' },
+      { value: '₹0.0001', label: 'Integer ledger precision' },
+      { value: '107 Tables', label: 'Multi-tenant Convex schema' },
+      { value: '23 Nodes', label: 'No-code flow builder' }
+    ],
+    problemHeading: 'The Real Problem',
+    problem: 'Indian businesses pay separately for a WhatsApp broadcast tool, a support inbox, a chatbot builder, a DLT SMS vendor, and a voice panel. Meanwhile, marketing agencies reselling messaging cannot safely manage sub-resellers and clients without leaking client chat data or losing margin to floating-point billing drift.',
+    discoveryIntro: 'Designing for both direct businesses and unlimited-depth resellers surfaced three hard requirements:',
+    discovery: [
+      'Meta India rates (₹0.8631 Marketing, ₹0.1150 Utility/Auth) plus 18% GST drift under floating-point math, requiring ₹0.0001 integer units.',
+      'Resellers need to load client wallets and earn margins, but must be strictly blocked from viewing client contacts, chats, templates, or call recordings.',
+      'Indian support teams write in English, Hindi, and Marathi and work across unstable networks where offline double-sends could drain prepaid wallets.'
+    ],
+    decisionsHeading: 'What I Built',
+    decisions: [
+      {
+        title: 'Integer money engine (₹0.0001 units) with 4 channel wallets & append-only ledger',
+        why: 'Every account maintains separate WhatsApp, SMS, RCS, and Voice wallets updated inside atomic Convex mutations, preventing negative balances and concurrent send race conditions.',
+        tradeoff: 'Requires unit conversion at UI and Razorpay paise boundaries, but guarantees zero rounding drift across custom rates and GST splits.'
+      },
+      {
+        title: 'Unlimited-depth reseller tree with strict commercial vs. business data isolation',
+        why: 'Pre-computed ancestor IDs enable instant subtree checks, while a 6-step server gate blocks resellers from reading client messages or contacts. Direct-seller-only commission rules and Razorpay Route protect platform margin at any tree depth.',
+        tradeoff: 'Parent resellers cannot inspect sub-reseller client chats for support without an audited Superadmin override, prioritizing tenant trust.'
+      },
+      {
+        title: 'Cloudflare for SaaS white-label domains + 23-node flows + BYO-key RAG & Voice',
+        why: 'Cloudflare Workers serve unlimited agency custom domains with per-domain PWA manifests without Firebase’s 20-domain cap. Added a 23-node visual chatbot builder, BYO-key vector RAG, WebRTC WhatsApp calling, and TRAI TCCCPR-compliant PSTN voice.',
+        tradeoff: 'Demands strict webhook verification (HMAC-SHA256, AES-256-GCM token encryption, SSRF blocks), but removes multi-vendor fragmentation for clients.'
+      },
+      {
+        title: 'EN / HI / MR multilingual PWA with AI4Bharat IndicXlit & offline spend guard',
+        why: 'Built a React 19 + Vite PWA with English, Hindi, and Marathi UI, Roman-to-Devanagari typing suggestions via Cloud Run, and IndexedDB draft persistence that blocks offline sends so prepaid funds are never spent without live balance checks.',
+        tradeoff: 'Teams cannot queue paid campaigns while offline, preventing accidental wallet overdrafts or compliance failures.'
+      }
+    ],
+    extraNote: {
+      heading: 'Why Precision & Isolation Matter',
+      text: 'In billing and multi-tenant messaging, trust breaks if a rupee drifts or a reseller sees a client’s customer list. Integer ledger math and server-enforced scope boundaries protect both.'
+    },
+    outcomes: [
+      'Architected a 107-table Convex backend + React 19 PWA spanning WhatsApp Cloud API v27, DLT SMS, RCS, and WebRTC/PSTN Voice.',
+      'Unified single send gateway and Workpool campaign pipeline (50-message batches) designed for 10,000+ recipient campaigns with automatic failed-message refunds.',
+      'Delivered developer REST API (/api/v1/*) with idempotency keys, Martech webhook presets (CleverTap, MoEngage, WebEngage), and automated security sweeps.'
+    ],
+    learned: [
+      'Multi-tenant SaaS fails when access control and billing are bolted on later. Separating commercial vs. business scopes and locking ledger math to integer units from day one prevents structural rewrites.',
+      'Adapting to local reality—DLT templates, TRAI 140/1600-series voice rules, Razorpay Route splits, and Hindi/Marathi typing—is what makes B2B software usable for Indian agencies.'
+    ],
+    links: []
+  },
+
   queueflow: {
-    category: '0→1 B2B SaaS MVP',
-    title: 'QueueFlow: Scan-to-Join Queue Tool',
-    subtitle: 'Changing a mobile-app idea into a 3-tap QR web flow shipped in 10 weeks.',
+    category: 'Product 02 · 0→1 B2B SaaS MVP',
+    title: 'QueueFlow: Scan-to-Join QR Queue Tool',
+    subtitle: 'Turning a mobile-app idea into a 3-tap QR web check-in shipped in 10 weeks across 2 pilot shops.',
     role: 'Freelance Product Consultant (Research → MVP Launch)',
     company: 'Walk-in Local Business SaaS',
     timeline: 'June 2025 – Sept 2025 (10 Weeks)',
-    assumed: 'Clinics, salons, and gyms need a full mobile app for queue booking and loyalty points.',
-    real: 'One-time walk-in visitors refuse to download an app just to wait, and busy front-desk staff won’t use complicated software.',
+    assumed: 'Clinics, salons, and gyms need a native mobile app with booking slots and loyalty points.',
+    real: 'One-time walk-in visitors refuse app downloads, and busy front desks abandon complex software on day one.',
     kpis: [
-      { value: '200+', label: 'Daily check-ins in 2 pilots' },
+      { value: '200+', label: 'Daily pilot check-ins' },
       { value: '+38%', label: 'Faster queue handling' },
       { value: '−28%', label: 'Walk-in drop-offs' },
-      { value: '5–10 min', label: 'Shop setup time' }
+      { value: '5–10 min', label: 'Shop onboarding time' }
     ],
-    problem: 'Local walk-in businesses like clinics, salons, and gyms had crowded waiting areas and frustrated customers who left early. The first plan was to build a mobile app for booking slots.',
+    problemHeading: 'The Real Problem',
+    problem: 'Local walk-in businesses like clinics, salons, and gyms had crowded waiting areas and frustrated visitors leaving early. The initial assumption was to build a native mobile app for booking slots and loyalty.',
+    discoveryIntro: '40+ in-person interviews at waiting rooms uncovered the real friction:',
     discovery: [
-      'Interviewed 40+ walk-in visitors and front-desk staff to watch how queues actually worked.',
-      'Learned that people visiting a clinic or salon once don’t want to download an app, create an account, and wait for an OTP just to get a token.',
-      'Spotted real desk problems we had to handle: customers not showing up when called, duplicate scans, and staff manually adding older walk-ins.'
+      'Walk-in visitors visiting a clinic or salon once refused to download an app, create an account, and wait for an OTP just to take a token.',
+      'Front-desk staff abandoned complex tools during rush hours and needed quick handling for no-shows, duplicate QR scans, and manually adding older walk-in customers.'
     ],
+    decisionsHeading: 'What I Built',
     decisions: [
       {
-        title: 'Dropped the mobile app and built a 3-tap QR web check-in (Scan → Join → Wait)',
-        why: 'Removing app downloads cleared the biggest barrier for walk-in customers and made shop setup take just 5–10 minutes.',
-        tradeoff: 'We gave up native app-store notifications, but getting customers into the queue in 10 seconds mattered far more for one-time visits.'
+        title: 'Killed the mobile app and built a 3-tap QR web check-in (Scan → Join → Wait)',
+        why: 'Removing app downloads cleared the biggest adoption barrier for one-time visitors and kept shop setup to 5–10 minutes.',
+        tradeoff: 'Gave up native push notifications, but getting a visitor into the queue in 10 seconds mattered far more than app-store features.'
       },
       {
-        title: 'Built a simple 3-step staff screen focused on real waiting-room edge cases',
-        why: 'Created separate simple views for Shop Owners, Staff, and Customers, focusing on skipping no-shows, blocking duplicate entries, and manual walk-in entry.',
-        tradeoff: 'We left out loyalty points, custom themes, and big dashboards so receptionists could use it on day one with zero training.'
+        title: 'Built a zero-training receptionist screen around real desk edge cases',
+        why: 'Created focused role views for Shop Owners, Staff, and Customers covering no-show skips, duplicate scan blocks, and manual walk-in entry.',
+        tradeoff: 'Deliberately cut loyalty points, custom themes, and analytics bloat so staff could run it on day one with zero training.'
       },
       {
-        title: 'Tested live in 2 real shops before building more features',
-        why: 'Launching into real waiting rooms in 10 weeks showed us real bottlenecks right away instead of guessing in a meeting room.',
-        tradeoff: 'Started small with 2 pilot locations, which gave us real numbers (+38% faster queues, −28% drop-offs) before spending more on engineering.'
+        title: 'Piloted live in 2 real shops inside 10 weeks before adding features',
+        why: 'Testing in active waiting rooms surfaced real queue bottlenecks immediately instead of guessing in meetings.',
+        tradeoff: 'Started narrow across 2 pilot locations, validating real metrics (+38% faster queues, −28% drop-offs) before expanding scope.'
       }
     ],
+    extraNote: {
+      heading: 'Why Removing Steps Won',
+      text: 'For one-time walk-in visitors, a 10-second browser check-in always beats a feature-rich app. Removing steps drove adoption on both sides of the counter.'
+    },
     outcomes: [
-      'Took the product from user interviews to a working SaaS MVP in 10 weeks.',
+      'Took QueueFlow from 40+ user interviews to a working SaaS MVP in 10 weeks.',
       'Reached 200+ daily check-ins during live pilot testing across 2 business locations.',
-      'Improved queue speed by 38% and cut walk-in customer drop-offs by 28% with 5–10 minute shop onboarding.'
+      'Improved queue handling speed by 38% and cut walk-in customer drop-offs by 28% with 5–10 minute shop onboarding.'
+    ],
+    learned: [
+      'Users know the friction even when they cannot name the solution. Watching waiting rooms disproved the native app assumption immediately.',
+      'Scoping out loyalty and customization kept the front-desk workflow simple enough to survive real rush-hour pressure.'
     ],
     links: []
   },
@@ -190,46 +262,56 @@ const SHIPPED_CASES = {
   },
 
   fno_trading: {
-    category: 'Live Web App · FinTech Side Build',
-    title: 'FnO Trading Intelligence App',
-    subtitle: 'Live NSE options scanner with a simple 0–100 Trade Score and strategy backtester.',
+    category: 'Product 03 · Live FinTech Web App',
+    title: 'FnO Trading Intelligence Platform',
+    subtitle: 'Live NSE options scanner ranking 200+ stocks with a 0–100 Trade Quality Score and BTST backtester.',
     role: 'Product Builder & Developer',
-    company: 'Independent Live App',
+    company: 'Independent Live Web App',
     timeline: 'Live in Production',
-    assumed: 'Active options traders want giant raw data tables for 200+ stocks.',
-    real: 'Checking 200+ stocks manually before market close is impossible; traders need setups ranked clearly from best to worst.',
+    assumed: 'Active options traders want giant raw data tables and more chart indicators.',
+    real: 'Checking 200+ stocks manually before the 3:30 PM close causes cognitive overload; traders need setups ranked #1–#200 in one view.',
     kpis: [
       { value: '200+ NSE', label: 'Live stocks tracked' },
       { value: '0–100', label: 'Trade Quality Score' },
-      { value: 'Backtester', label: 'Excel (.xlsx) export' },
+      { value: 'BTST + .xlsx', label: 'Backtester & export' },
       { value: 'Live App', label: 'fno-app-amol.web.app' }
     ],
-    problem: 'Checking option volume, price swings, and support/resistance levels across 200+ NSE stocks during the busy 3:00–3:30 PM market-close window is overwhelming for retail traders.',
+    problemHeading: 'The Real Problem',
+    problem: 'Checking option volume buildup, volatility, and support/resistance across 200+ NSE F&O stocks during the 3:00–3:30 PM pre-close window overwhelms retail traders.',
+    discoveryIntro: 'Observing active F&O traders surfaced the core workflow gap:',
     discovery: [
-      'Watched active traders jump between 5+ browser tabs (broker app, charts, NSE tables, Excel) and still rush into trades without checking risk levels.',
-      'Found that combining strong option-volume buildup with healthy daily price movement narrows 200+ stocks down to a handful of clear setups.'
+      'Traders jumped across 5+ browser tabs (broker app, charts, NSE option chains, Excel) and still rushed into trades without checking risk levels.',
+      'Combining ATM option-volume buildup with healthy 14-day ATR (~2.5% sweet spot) and dynamic S1/R1 pivot proximity narrows 200+ stocks down to a clear ranked shortlist.'
     ],
+    decisionsHeading: 'What I Built',
     decisions: [
       {
-        title: 'Combined 4 trading signals into one simple 0–100 Trade Quality Score',
-        why: 'Blends trend direction, daily price movement (~2.5% sweet spot), distance to key price levels, and option buildup so traders immediately see ranked #1–#200 setups.',
-        tradeoff: 'A single score can feel like a black box, so clicking any stock immediately shows the full option chain and raw numbers behind the score.'
+        title: 'Combined 4 trading signals into one transparent 0–100 Trade Quality Score',
+        why: 'Blends trend direction, 14-day ATR volatility, distance to S1/R1 key levels, and ATM option OI buildup so traders see ranked #1–#200 setups immediately.',
+        tradeoff: 'A single score can feel like a black box, so clicking any stock opens the full two-sided option chain, PCR, and underlying factor numbers.'
       },
       {
-        title: 'Added an overnight strategy backtester with 1-click Excel export',
-        why: 'Lets traders test a Buy-Today-Sell-Tomorrow rule on past market data (win rate, max loss, profit factor) before risking real money.',
-        tradeoff: 'Took extra backend work in Firebase to store and run past candle data, but proving results with past data builds real trader trust.'
+        title: 'Built a BTST overnight strategy backtester with 1-click Excel (.xlsx) export',
+        why: 'Lets traders test 3:30 PM entry / 9:15 AM exit rules on historical candles (win rate, profit factor, max drawdown) before risking capital.',
+        tradeoff: 'Added Firebase backend work to store and run historical candle checks, but verifiable past results build trader trust.'
       },
       {
-        title: 'Shipped as a fast mobile-friendly web app (React + Firebase + Dhan API)',
-        why: 'Traders can install it on their phone home screen and I can push updates daily without waiting for app-store approvals.',
-        tradeoff: 'Uses browser login instead of native Face ID, accepted so I could build and iterate fast.'
+        title: 'Shipped as a mobile-ready PWA (React 19 + Firebase + Dhan Market API)',
+        why: 'Traders can install it directly on their phone home screen and updates ship daily without app-store review delays.',
+        tradeoff: 'Uses browser auth instead of native Face ID, accepted for rapid iteration.'
       }
     ],
+    extraNote: {
+      heading: 'Why Score Transparency Matters',
+      text: 'Traders never trust a black-box number with real capital. Showing the raw option chain and factor math one click underneath the score makes the ranking usable.'
+    },
     outcomes: [
-      'Live web app tracking 200+ NSE F&O stocks in real time using Dhan market APIs.',
-      'Includes 5 working tools: Live Scanner, 0–100 Rankings, Volatility & Key Levels, Interactive Option Chain, and Backtester with Excel export.',
-      'Shows hands-on technical PM ability, going from a user pain point to a live deployed product.'
+      'Live production web app tracking 200+ NSE F&O stocks in real time via Dhan Market APIs.',
+      'Ships 5 integrated modules: Live Radar Scanner, 0–100 Rankings, Volatility & Key Levels, Two-Sided Option Chain, and BTST Backtester with .xlsx export.'
+    ],
+    learned: [
+      'Ranking and filtering beat raw data density under time pressure. One ordered shortlist saved traders from five-tab switching.',
+      'In quantitative tools, explainability drives adoption—surfacing the raw option chain behind the score removed black-box skepticism.'
     ],
     links: [
       { label: 'Open Live App ↗', url: 'https://fno-app-amol.web.app/', primary: true },
@@ -238,95 +320,60 @@ const SHIPPED_CASES = {
   },
 
   stock_news_ai: {
-    category: 'Live AI Tool · Financial News',
-    title: 'AI Stock Market News Tool',
-    subtitle: 'Collects news from 9 Indian finance sites, removes duplicates, and tags stock mood at $0/month.',
+    category: 'Product 04 · Financial NLP Pipeline',
+    title: 'Market News Intelligence (AI Agent)',
+    subtitle: 'Ingests 9 Indian finance feeds, removes duplicates locally, and tags stock sentiment at $0/month.',
     role: 'Product & Technical Builder',
-    company: 'Open-Source Side Build',
-    timeline: 'Live Codebase',
-    assumed: 'Building a live AI stock-news tracker requires expensive paid APIs and cloud servers.',
-    real: 'Most finance news feeds are full of repeat press releases and non-stock clutter. Cleaning duplicates first lets the whole system run free.',
+    company: 'Open-Source Live Pipeline',
+    timeline: 'Live Codebase (Phases 0–9 Complete)',
+    assumed: 'Tracking real-time Indian stock news with AI requires paid news APIs and cloud GPU servers.',
+    real: 'Over 50% of feed items are duplicate press releases or crypto noise; cleaning upstream lets the full stack run at $0/month.',
     kpis: [
-      { value: '9 Sites', label: 'Indian finance sources' },
-      { value: '< 1 Sec', label: 'AI tagging speed (Groq)' },
+      { value: '9 Feeds', label: 'Indian finance portals' },
+      { value: '< 1 Sec', label: 'Groq AI tagging latency' },
       { value: '$0 / mo', label: 'Total hosting cost' },
-      { value: 'Auto-Clean', label: 'Removes repeat stories' }
+      { value: '9 Phases', label: 'Automated end-to-end' }
     ],
-    problem: 'Indian stock market news is spread across dozens of websites (Economic Times, Moneycontrol, Livemint, Business Standard) packed with duplicate headlines, crypto/forex clutter, and no quick way to see which stock is affected.',
+    problemHeading: 'The Real Problem',
+    problem: 'Indian stock market news is fragmented across portals like Economic Times, Moneycontrol, Livemint, and Business Standard—packed with duplicate headlines, crypto/forex clutter, and no fast way to filter by stock ticker or net sentiment.',
+    discoveryIntro: 'Auditing raw RSS feeds showed why naive LLM pipelines waste money:',
     discovery: [
-      'Checked raw news feeds and saw over half the articles repeated the exact same RBI or company earnings update across different sites.',
-      'Removing repeat stories before sending headlines to the AI kept the feed clean and slashed AI usage.'
+      'Over half of incoming articles repeated the exact same RBI or company earnings press release across multiple publications.',
+      'Filtering non-equity noise and clustering duplicates locally before calling an LLM keeps the feed clean and avoids blowing through token quotas.'
     ],
+    decisionsHeading: 'What I Built',
     decisions: [
       {
-        title: 'Filter clutter and merge duplicate headlines before calling the AI',
-        why: 'First drops non-stock topics (crypto/forex), then groups matching headlines together so the AI only reads each unique news story once.',
-        tradeoff: 'Adds a short cleaning step to each hourly run, but keeps the feed readable and stays comfortably inside free AI limits.'
+        title: 'Filter noise and deduplicate locally before calling the LLM',
+        why: 'Drops crypto/forex clutter via keyword rules, then clusters matching headlines using RapidFuzz + SentenceTransformers embeddings so the LLM processes each unique event once.',
+        tradeoff: 'Adds a local preprocessing step to each hourly run, but cuts redundant LLM calls and keeps inference inside free-tier limits.'
       },
       {
-        title: 'Built the entire system to run at $0/month on reliable free tiers',
-        why: 'Used GitHub Actions (hourly schedule), Supabase (database), FastAPI on Render (backend), Groq Llama 3.1 (fast AI), and React on Vercel (frontend).',
-        tradeoff: 'Free backend servers take a few seconds to wake up after being idle, a smart trade-off for a zero-cost side product.'
+        title: 'Architected the entire 9-stage stack to run at $0/month on free tiers',
+        why: 'Paired GitHub Actions (hourly cron), Supabase PostgreSQL, FastAPI on Render, Groq LLaMA 3.1 8B Instant, and a React + Vite dashboard on Vercel.',
+        tradeoff: 'Free Render instances take a few seconds to cold-start when idle, an intentional trade-off for a zero-cost side product.'
       },
       {
-        title: 'Made the AI return clean tags: stock name, sector, and mood score (−1 to +1)',
-        why: 'Plain text summaries are hard to filter; structured tags let users search by specific stock or sector in seconds.',
-        tradeoff: 'Required stricter prompt checks and backup handling if the AI slips up, but made the dashboard far more useful.'
+        title: 'Enforced structured JSON output: NSE ticker, sector, and −1.0 to +1.0 mood',
+        why: 'Free-text summaries are hard to scan during market hours; structured tags let users filter by stock or sector immediately.',
+        tradeoff: 'Required strict JSON schema validation and fallback handling on model responses, making the dashboard far more actionable.'
       }
     ],
+    extraNote: {
+      heading: 'Why Upstream Cleaning Matters',
+      text: 'Clean data before AI beats bigger models. Local deduplication with RapidFuzz and embeddings turned an expensive news-LLM loop into a $0/month pipeline.'
+    },
     outcomes: [
-      'Built all 9 stages end-to-end: automatic hourly news fetch, duplicate removal, sub-second AI sentiment tagging, FastAPI backend, and React dashboard.',
-      'Runs automatically at $0/month infrastructure cost.'
+      'Completed all 9 implementation phases end-to-end: hourly ingestion, noise filtering, semantic deduplication, Groq sentiment tagging, FastAPI API, and React UI.',
+      'Runs automatically at $0/month total hosting and inference cost.'
+    ],
+    learned: [
+      'System architecture is a product decision. Choosing local embeddings for deduplication directly enabled a sustainable $0/month operating budget.',
+      'Structured outputs (-1 to +1 sentiment, ticker, sector) make AI useful for scanning under time pressure.'
     ],
     links: [
       { label: 'View GitHub Repo ↗', url: 'https://github.com/saurabhsawarkarr/News-Intelligence', primary: true }
     ]
-  },
-
-  hospital_automation: {
-    category: 'Healthcare AI · Clinical Ops System',
-    title: 'Cancer Hospital Automation & Clinical Triage System',
-    subtitle: 'Cutting oncology patient intake and risk stratification from hours to minutes.',
-    role: 'Product & Systems Architect',
-    company: 'ATF Healthcare / Oncology Screening',
-    timeline: '2024 · Clinical Project',
-    assumed: 'Clinics need complex electronic medical record (EMR) software to manage incoming cancer patient inquiries.',
-    real: 'Anxious patients and overburdened non-specialist staff need an instant, low-friction intake channel with explainable triage risk scoring.',
-    kpis: [
-      { value: '< 2 Min', label: 'Patient intake evaluation speed' },
-      { value: '100%', label: 'Inquiry capture across WhatsApp & Web' },
-      { value: 'Zero Drop', label: 'Standardized oncology referral audit' },
-      { value: 'High Sensitivity', label: 'Minimized false-negative triage' }
-    ],
-    problem: 'Late-stage cancer detection drastically reduces survival rates. Primary care clinics and non-specialist clinicians faced manual screening bottlenecks, diagnostic uncertainty, and severe inquiry delays for patients seeking oncology consultations.',
-    discovery: [
-      'Observed that patients and caregivers experienced extreme anxiety navigating multi-step phone trees and hospital reception desks.',
-      'Clinical reviews revealed early-stage risk flags and micro-anomalies were frequently overlooked during unstandardized intake checkups.',
-      'Physicians required high-sensitivity risk stratification with transparent biomarker citations, rejecting opaque “black box” AI scores.'
-    ],
-    decisions: [
-      {
-        title: 'Built automated WhatsApp and web intake with instant conversational triage',
-        why: 'Met patients on the messaging channel they already use daily, capturing critical symptom history without complex app installs or logins.',
-        tradeoff: 'WhatsApp messages require strict data sanitization and privacy guardrails, essential for HIPAA/clinical compliance.'
-      },
-      {
-        title: 'Prioritized high diagnostic sensitivity with strict explainability citations',
-        why: 'In oncology screening, missing a high-risk case (false negative) is catastrophic. Formulated multi-marker risk scoring that cites specific clinical guidelines for every recommendation.',
-        tradeoff: 'Results in slightly higher physician review volume for borderline cases, which clinicians strongly preferred over automated dismissals.'
-      },
-      {
-        title: 'Automated direct doctor schedule coordination and urgent referral routing',
-        why: 'Connected risk-stratified patient intakes directly to on-call oncology calendars, slashing appointment latency loops.',
-        tradeoff: 'Required real-time sync across clinician shifts, preventing high-risk patients from falling through communication gaps.'
-      }
-    ],
-    outcomes: [
-      'Cut diagnostic intake evaluation from hours to under 2 minutes.',
-      'Established standardized multi-marker screening protocols for high-risk patient cohorts.',
-      'Enabled non-specialist clinicians to accurately prioritize and route urgent oncology referrals with complete clinical audit trails.'
-    ],
-    links: []
   },
 
   bse_institute: {
@@ -706,13 +753,13 @@ function initCaseStudyModal() {
     nextleap_top_fellow: {
       category: 'Verified Honor · NextLeap',
       title: 'NextLeap Product Manager Fellowship: Top Fellow',
-      desc: 'Recognized as a Top Fellow in NextLeap’s Product Manager Fellowship for product discovery, teardown rigor, and interactive prototyping.',
+      desc: 'Awarded Top Fellow in NextLeap’s Product Manager Fellowship for systems thinking, user research, KPI trees, MVP prototyping, and building RAG & AI-powered products.',
       img: 'assets/images/nextleap_top_fellow.jpg'
     },
     finnovationz_appreciation: {
       category: 'Certificate of Appreciation · FinnovationZ',
       title: 'Special Project: Fundamental Analysis 2.0',
-      desc: 'Awarded Certificate of Appreciation by FinnovationZ (Ikashi Fintech Pvt. Ltd., Aug 2024) for applied analytical problem-solving and Special Project execution.',
+      desc: 'Awarded Certificate of Appreciation by FinnovationZ (Ikashi Fintech Pvt. Ltd.) for outstanding performance on the Special Project: Fundamental Analysis 2.0 (25 July – 25 August 2024).',
       img: 'assets/images/finnovationz_certificate.jpg'
     }
   };

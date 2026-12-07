@@ -529,20 +529,22 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">Pillar 02 · 0→1 Technical &amp; Builder Projects</span>
+            <span class="eyebrow">Pillar 02 · 0→1 Products &amp; Live Systems</span>
             <h2 class="section-title">Independent Products Built</h2>
             <p class="section-desc">
-              I don’t just write PRDs. I build, deploy, and validate live software. Four hands-on builder products
-              spanning B2B SaaS, algorithmic FinTech, NLP agents, and healthcare operations.
+              I don’t just write PRDs. I scope, architect, and ship working products from scratch. Five hands-on builds
+              spanning multi-tenant B2B SaaS, QR queue operations, algorithmic FinTech, financial NLP, and clinical
+              triage.
             </p>
           </div>
         </div>
 
         <div class="products-stack">
 
-          <!-- Product 1: QueueFlow -->
-          <article class="prod-card-wide" data-open-case="queueflow" tabindex="0" role="button"
-            aria-label="Read QueueFlow product breakdown">
+          <!-- Product 01: Konvyo (Flagship Multi-Tenant SaaS) -->
+          <article class="prod-card-wide" data-open-case="konvyo" tabindex="0" role="button"
+            aria-label="Read Konvyo multi-tenant omni-channel SaaS case study"
+            style="border-top: 3px solid var(--accent);">
             <span class="corner c1" aria-hidden="true"></span>
             <span class="corner c2" aria-hidden="true"></span>
             <span class="corner c3" aria-hidden="true"></span>
@@ -550,66 +552,185 @@
 
             <div class="prod-card-header">
               <div class="prod-card-title-wrap">
-                <span class="pill pill-accent pill-xs">0→1 B2B SaaS MVP</span>
-                <h3 class="prod-card-title">QueueFlow: Scan-to-Join QR Queue Tool</h3>
+                <span class="pill pill-accent pill-xs">Product 01 · Flagship 0→1 SaaS Build</span>
+                <span class="pill pill-live pill-xs">WhatsApp · SMS · RCS · Voice</span>
               </div>
-              <span class="prod-card-meta">10 Weeks · 200+ Daily Check-ins</span>
+              <span class="prod-card-meta">Multi-Tenant B2B &amp; Reseller SaaS · Convex + React 19 PWA</span>
             </div>
+
+            <h3 class="prod-card-title">
+              Konvyo: Multi-Tenant Omni-Channel Messaging &amp; Voice SaaS
+            </h3>
 
             <div class="prod-reframe-strip">
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What We First Thought</span>
-                <p class="prod-reframe-assumed">Clinics, salons, and gyms need a native mobile app for queue booking
-                  &amp; slots</p>
+                <p class="prod-reframe-assumed">Agencies and SMBs just need a simple WhatsApp broadcast panel with a
+                  flat wallet</p>
               </div>
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What Was Actually Happening</span>
-                <p class="prod-reframe-real">Walk-in visitors refuse app downloads; front desk needs a zero-training
-                  check-in flow</p>
+                <p class="prod-reframe-real">Businesses juggle 4 channel vendors, while resellers need strict client
+                  privacy, sub-paisa billing accuracy, and white-label domains</p>
               </div>
             </div>
 
             <div class="prod-card-body">
               <div class="prod-card-narrative">
                 <p class="prod-narrative-item">
-                  <strong>What I found:</strong> 40+ user interviews proved walk-in visitors refuse app downloads &amp;
-                  OTPs for a 1-time visit, while front desk faced chaos handling no-shows.
+                  <span class="prod-narrative-title">The Real Problem</span>
+                  Indian SMBs pay separately for WhatsApp tools, DLT SMS vendors, chatbot builders, and voice panels.
+                  Meanwhile, agencies reselling messaging cannot safely manage sub-resellers and clients without leaking
+                  client chats or losing margin to billing rounding drift.
                 </p>
                 <p class="prod-narrative-item">
-                  <strong>What I built:</strong> Shipped a zero-download <strong>3-tap QR web check-in MVP</strong>
-                  (Scan → Join → Wait) with simplified 3-step receptionist triage and 5–10 min shop onboarding.
+                  <span class="prod-narrative-title">The Product Bets</span>
+                  Built one unified control panel across WhatsApp Cloud API (v27), DLT SMS, RCS, and WebRTC/PSTN Voice,
+                  backed by 4 separate prepaid rupee wallets and an append-only ledger. Added an unlimited-depth
+                  white-label reseller tree via Cloudflare for SaaS, a 23-node visual chatbot builder, and a BYO-key
+                  vector RAG assistant.
                 </p>
-                <p class="prod-narrative-item">
-                  <strong>Key PM rule:</strong> Instant 10-second web check-in beats native app features for one-time
-                  walk-in visits.
-                </p>
+                <div class="prod-narrative-item prod-narrative-callout">
+                  <span class="prod-narrative-title">Why Precision &amp; Isolation Matter</span>
+                  Floating-point math drifts on ₹0.8631 Meta rates, and resellers must never read client chats. Stored
+                  money in ₹0.0001 integer units with atomic single-transaction debits and separated billing from chat
+                  data at the server gate.
+                </div>
               </div>
 
               <div class="prod-card-right">
                 <div class="prod-steps-box">
-                  <span class="prod-steps-title">How I Fixed It (3 Steps)</span>
+                  <span class="prod-steps-title">Architecture &amp; Execution</span>
                   <div class="prod-step-row">
                     <span class="prod-step-num">1</span>
-                    <span>Interviewed 40+ walk-ins; killed mobile app requirement</span>
+                    <span>Designed 107-table Convex backend with 6-step RBAC access gate</span>
                   </div>
                   <div class="prod-step-row">
                     <span class="prod-step-num">2</span>
-                    <span>Engineered 3-tap QR web check-in &amp; receptionist triage</span>
+                    <span>Built ₹0.0001 integer ledger, 4 wallets &amp; Razorpay Route splits</span>
+                  </div>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">3</span>
+                    <span>Shipped 23-node flow builder, vector RAG &amp; TRAI-compliant voice</span>
                   </div>
                   <div class="prod-step-row highlight">
+                    <span class="prod-step-num">4</span>
+                    <span>Enabled Cloudflare white-label domains &amp; EN/HI/MR Indic PWA</span>
+                  </div>
+                </div>
+
+                <div class="prod-metrics-strip-wide">
+                  <div>
+                    <div class="pmw-val">4 Channels</div>
+                    <div class="pmw-lbl">WhatsApp · SMS · RCS · Voice</div>
+                  </div>
+                  <div>
+                    <div class="pmw-val">₹0.0001</div>
+                    <div class="pmw-lbl">Integer ledger precision</div>
+                  </div>
+                  <div>
+                    <div class="pmw-val">107 Tables</div>
+                    <div class="pmw-lbl">Multi-tenant Convex schema</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="prod-card-footer">
+              <span class="prod-footer-meta">React 19 PWA + Convex + Cloudflare Workers + Razorpay Route + Meta Cloud
+                API</span>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <button type="button" class="case-open" data-open-case="konvyo">
+                  Read Decisions &amp; Architecture →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 02: QueueFlow -->
+          <article class="prod-card-wide" data-open-case="queueflow" tabindex="0" role="button"
+            aria-label="Read QueueFlow product decisions and trade-offs">
+            <span class="corner c1" aria-hidden="true"></span>
+            <span class="corner c2" aria-hidden="true"></span>
+            <span class="corner c3" aria-hidden="true"></span>
+            <span class="corner c4" aria-hidden="true"></span>
+
+            <div class="prod-card-header">
+              <div class="prod-card-title-wrap">
+                <span class="pill pill-accent pill-xs">Product 02 · 0→1 B2B SaaS MVP</span>
+                <span class="pill pill-live pill-xs">2 Pilot Locations</span>
+              </div>
+              <span class="prod-card-meta">June 2025 – Sept 2025 · 10 Weeks · Product Consultant</span>
+            </div>
+
+            <h3 class="prod-card-title">
+              QueueFlow: Scan-to-Join QR Queue Tool
+            </h3>
+
+            <div class="prod-reframe-strip">
+              <div class="prod-reframe-col">
+                <span class="prod-reframe-lbl">What We First Thought</span>
+                <p class="prod-reframe-assumed">Clinics, salons, and gyms need a native mobile app with booking slots
+                  and loyalty points</p>
+              </div>
+              <div class="prod-reframe-col">
+                <span class="prod-reframe-lbl">What Was Actually Happening</span>
+                <p class="prod-reframe-real">One-time walk-in visitors refuse app downloads, and busy front desks
+                  abandon complex software on day one</p>
+              </div>
+            </div>
+
+            <div class="prod-card-body">
+              <div class="prod-card-narrative">
+                <p class="prod-narrative-item">
+                  <span class="prod-narrative-title">The Real Problem</span>
+                  40+ in-person interviews at clinics, salons, and gyms showed walk-in visitors refused to download an
+                  app
+                  and verify OTPs just to wait once. Front-desk staff also struggled with no-shows, duplicate scans, and
+                  manually adding older walk-in customers.
+                </p>
+                <p class="prod-narrative-item">
+                  <span class="prod-narrative-title">The Product Bets</span>
+                  Killed the native app requirement and shipped a zero-download 3-tap QR web check-in (Scan → Join →
+                  Wait) in 10 weeks. Built focused views for owners, staff, and visitors, cut loyalty and theme bloat,
+                  and kept shop onboarding to 5–10 minutes.
+                </p>
+                <div class="prod-narrative-item prod-narrative-callout">
+                  <span class="prod-narrative-title">Why Removing Steps Won</span>
+                  For a one-time walk-in visit, a 10-second browser check-in always beats a feature-rich app. Choosing
+                  reach and zero-training desk triage over extra features drove immediate pilot adoption.
+                </div>
+              </div>
+
+              <div class="prod-card-right">
+                <div class="prod-steps-box">
+                  <span class="prod-steps-title">My Role &amp; Execution</span>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">1</span>
+                    <span>Interviewed 40+ walk-in visitors and front-desk staff</span>
+                  </div>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">2</span>
+                    <span>Replaced app scope with 3-tap QR web check-in</span>
+                  </div>
+                  <div class="prod-step-row">
                     <span class="prod-step-num">3</span>
-                    <span>Piloted in 2 shops (+38% queue speed, −28% drop-offs)</span>
+                    <span>Handled no-shows, duplicate scans &amp; manual walk-in entry</span>
+                  </div>
+                  <div class="prod-step-row highlight">
+                    <span class="prod-step-num">4</span>
+                    <span>Piloted live across 2 local shops in 10 weeks</span>
                   </div>
                 </div>
 
                 <div class="prod-metrics-strip-wide">
                   <div>
                     <div class="pmw-val">+38%</div>
-                    <div class="pmw-lbl">Queue wait cut</div>
+                    <div class="pmw-lbl">Faster queue handling</div>
                   </div>
                   <div>
                     <div class="pmw-val">200+</div>
-                    <div class="pmw-lbl">Daily check-ins</div>
+                    <div class="pmw-lbl">Daily pilot check-ins</div>
                   </div>
                   <div>
                     <div class="pmw-val">−28%</div>
@@ -620,19 +741,18 @@
             </div>
 
             <div class="prod-card-footer">
-              <span class="prod-footer-meta">10-Week MVP · 2 Pilot Locations · Full PRD &amp; Decisions</span>
+              <span class="prod-footer-meta">40+ User Interviews · 10-Week MVP · 5–10 Min Shop Onboarding</span>
               <div style="display:flex; align-items:center; gap:10px;">
                 <button type="button" class="case-open" data-open-case="queueflow">
-                  Read Breakdown →
+                  Read Decisions &amp; Trade-offs →
                 </button>
-                <span class="case-tag-live">MVP Pilot ↗</span>
               </div>
             </div>
           </article>
 
-          <!-- Product 2: FnO Trading Intelligence Platform -->
+          <!-- Product 03: FnO Trading Intelligence Platform -->
           <article class="prod-card-wide" data-open-case="fno_trading" tabindex="0" role="button"
-            aria-label="Read FnO Trading Platform breakdown">
+            aria-label="Read FnO Trading Intelligence Platform decisions and trade-offs">
             <span class="corner c1" aria-hidden="true"></span>
             <span class="corner c2" aria-hidden="true"></span>
             <span class="corner c3" aria-hidden="true"></span>
@@ -640,55 +760,68 @@
 
             <div class="prod-card-header">
               <div class="prod-card-title-wrap">
-                <span class="pill pill-accent pill-xs">Live Web App · FinTech</span>
-                <h3 class="prod-card-title">FnO Trading Intelligence Platform</h3>
+                <span class="pill pill-accent pill-xs">Product 03 · Live FinTech Web App</span>
+                <span class="pill pill-live pill-xs">Live in Production</span>
               </div>
-              <span class="prod-card-meta">200+ NSE Stocks · Dhan Market API</span>
+              <span class="prod-card-meta">200+ NSE F&amp;O Stocks · Dhan Market API + Firebase</span>
             </div>
+
+            <h3 class="prod-card-title">
+              FnO Trading Intelligence Platform
+            </h3>
 
             <div class="prod-reframe-strip">
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What We First Thought</span>
-                <p class="prod-reframe-assumed">Active options traders want giant raw data tables &amp; multi-screen
-                  terminals for 200+ stocks</p>
+                <p class="prod-reframe-assumed">Active options traders want giant raw data tables and more chart
+                  indicators</p>
               </div>
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What Was Actually Happening</span>
-                <p class="prod-reframe-real">Checking 200+ stocks before 3:30 PM close causes cognitive overload;
-                  traders need #1–#200 setups</p>
+                <p class="prod-reframe-real">Checking 200+ stocks before the 3:30 PM close causes overload; traders need
+                  setups ranked #1–#200 in one view</p>
               </div>
             </div>
 
             <div class="prod-card-body">
               <div class="prod-card-narrative">
                 <p class="prod-narrative-item">
-                  <strong>What I found:</strong> Retail traders jump across 5+ tabs (broker, NSE tables, charts, Excel)
-                  and rush into trades without checking risk or volume buildup.
+                  <span class="prod-narrative-title">The Real Problem</span>
+                  Shadowing active F&amp;O traders showed them jumping across 5+ tabs (broker terminal, NSE option
+                  chains, charts, Excel) while racing the 3:30 PM close. Most rushed into trades without checking volume
+                  buildup or proximity to support and resistance levels.
                 </p>
                 <p class="prod-narrative-item">
-                  <strong>What I built:</strong> Deployed live scanner blending volume buildup and price action into a
-                  <strong>0–100 Trade Quality Score</strong> with overnight backtester and Excel export.
+                  <span class="prod-narrative-title">The Product Bets</span>
+                  Built a live scanner tracking 200+ NSE stocks via Dhan Market APIs that blends trend strength, 14-day
+                  ATR (~2.5% sweet spot), dynamic S1/R1 pivots, and ATM option OI buildup into a 0–100 Trade Quality
+                  Score. Added an interactive option chain and BTST overnight backtester with 1-click `.xlsx` export.
                 </p>
-                <p class="prod-narrative-item">
-                  <strong>Key PM rule:</strong> Clicking any scored stock reveals raw option chain data and transparent
-                  formulas to eliminate black-box distrust.
-                </p>
+                <div class="prod-narrative-item prod-narrative-callout">
+                  <span class="prod-narrative-title">Why Score Transparency Matters</span>
+                  Traders distrust black-box scores. Clicking any ranked stock opens its raw option chain, Put-Call
+                  Ratio, and exact factor breakdown so traders verify every signal before risking capital.
+                </div>
               </div>
 
               <div class="prod-card-right">
                 <div class="prod-steps-box">
-                  <span class="prod-steps-title">How I Fixed It (3 Steps)</span>
+                  <span class="prod-steps-title">My Role &amp; Execution</span>
                   <div class="prod-step-row">
                     <span class="prod-step-num">1</span>
-                    <span>Audited active trader tab-fatigue during 3:00–3:30 PM close</span>
+                    <span>Diagnosed trader tab-fatigue in the 3:00–3:30 PM close window</span>
                   </div>
                   <div class="prod-step-row">
                     <span class="prod-step-num">2</span>
-                    <span>Built 4-factor 0–100 Trade Quality Score ranking algorithm</span>
+                    <span>Designed 4-factor 0–100 Trade Quality Score ranking model</span>
+                  </div>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">3</span>
+                    <span>Built interactive option chain, ATR levels &amp; BTST backtester</span>
                   </div>
                   <div class="prod-step-row highlight">
-                    <span class="prod-step-num">3</span>
-                    <span>Shipped Dhan market API scanner, Firebase backtester &amp; React app</span>
+                    <span class="prod-step-num">4</span>
+                    <span>Shipped live React 19 + Firebase PWA on Dhan Market APIs</span>
                   </div>
                 </div>
 
@@ -702,30 +835,34 @@
                     <div class="pmw-lbl">Trade Quality Score</div>
                   </div>
                   <div>
-                    <div class="pmw-val">&lt; 1 Sec</div>
-                    <div class="pmw-lbl">Real-time ranking</div>
+                    <div class="pmw-val">BTST + .xlsx</div>
+                    <div class="pmw-lbl">Backtest &amp; export</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="prod-card-footer">
-              <span class="prod-footer-meta">React + Firebase + Dhan API · Live Production Tool</span>
-              <div style="display:flex; align-items:center; gap:10px;">
+              <span class="prod-footer-meta">React 19 + Vite + Firebase + Dhan Market APIs</span>
+              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
                 <button type="button" class="case-open" data-open-case="fno_trading">
-                  Read Breakdown →
+                  Read Decisions &amp; Trade-offs →
                 </button>
                 <a href="https://fno-app-amol.web.app/" target="_blank" rel="noopener noreferrer" class="case-tag-live"
                   data-stop-prop>
                   Live Web App ↗
                 </a>
+                <a href="https://github.com/saurabhsawarkarr/fno_ai" target="_blank" rel="noopener noreferrer"
+                  class="case-tag-live" data-stop-prop>
+                  GitHub ↗
+                </a>
               </div>
             </div>
           </article>
 
-          <!-- Product 3: Market News Intelligence AI Agent -->
+          <!-- Product 04: Market News Intelligence (AI Agent) -->
           <article class="prod-card-wide" data-open-case="stock_news_ai" tabindex="0" role="button"
-            aria-label="Read Market News Intelligence AI breakdown">
+            aria-label="Read Market News Intelligence AI Agent decisions and trade-offs">
             <span class="corner c1" aria-hidden="true"></span>
             <span class="corner c2" aria-hidden="true"></span>
             <span class="corner c3" aria-hidden="true"></span>
@@ -733,66 +870,80 @@
 
             <div class="prod-card-header">
               <div class="prod-card-title-wrap">
-                <span class="pill pill-accent pill-xs">Live AI Agent · FinTech NLP</span>
-                <h3 class="prod-card-title">Market News Intelligence (AI Agent)</h3>
+                <span class="pill pill-accent pill-xs">Product 04 · Financial NLP Pipeline</span>
+                <span class="pill pill-live pill-xs">$0 / Mo Serverless</span>
               </div>
-              <span class="prod-card-meta">Groq Llama 3.1 · $0/Mo Serverless</span>
+              <span class="prod-card-meta">9 Indian Finance Feeds · Groq LLaMA 3.1 + FastAPI</span>
             </div>
+
+            <h3 class="prod-card-title">
+              Market News Intelligence (AI Agent)
+            </h3>
 
             <div class="prod-reframe-strip">
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What We First Thought</span>
-                <p class="prod-reframe-assumed">Tracking stock news requires expensive paid news APIs &amp; dedicated
-                  GPU cloud servers</p>
+                <p class="prod-reframe-assumed">Tracking Indian stock news with AI requires paid news APIs and cloud
+                  GPU servers</p>
               </div>
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What Was Actually Happening</span>
-                <p class="prod-reframe-real">9 portals republish identical releases; deduplicating feeds first lets the
-                  pipeline run at $0/month</p>
+                <p class="prod-reframe-real">Over 50% of feed items are duplicate releases or crypto clutter; cleaning
+                  upstream lets the full stack run at $0/month</p>
               </div>
             </div>
 
             <div class="prod-card-body">
               <div class="prod-card-narrative">
                 <p class="prod-narrative-item">
-                  <strong>What I found:</strong> Analyzed feeds and found >50% of articles were duplicate releases or
-                  crypto clutter that diluted signals and spiked LLM costs.
+                  <span class="prod-narrative-title">The Real Problem</span>
+                  Indian equity news is spread across portals like Economic Times, Moneycontrol, Livemint, and Business
+                  Standard—packed with identical earnings/RBI press releases and crypto/forex noise, with no fast way to
+                  filter by stock ticker or net sentiment.
                 </p>
                 <p class="prod-narrative-item">
-                  <strong>What I built:</strong> Engineered automated pipeline: hourly scraping across 9 portals,
-                  semantic duplicate removal, sentiment scoring via <strong>Groq Llama 3.1</strong>, and React UI.
+                  <span class="prod-narrative-title">The Product Bets</span>
+                  Built an automated 9-stage pipeline: hourly GitHub Actions ingestion across 9 RSS feeds, keyword noise
+                  filtering, local lexical + semantic deduplication (RapidFuzz + SentenceTransformers), and Groq LLaMA
+                  3.1 JSON extraction (NSE ticker, sector, −1 to +1 mood) served via FastAPI and React.
                 </p>
-                <p class="prod-narrative-item">
-                  <strong>Key PM rule:</strong> Clean data upstream before invoking LLMs. Deduplication cut token usage
-                  >60% and enabled permanent $0/mo stack.
-                </p>
+                <div class="prod-narrative-item prod-narrative-callout">
+                  <span class="prod-narrative-title">Why Upstream Cleaning Matters</span>
+                  Sending raw RSS feeds straight to an LLM wastes tokens and floods the dashboard. Deduplicating
+                  locally before inference cut redundant AI calls and kept the entire deployed stack permanently at
+                  $0/month.
+                </div>
               </div>
 
               <div class="prod-card-right">
                 <div class="prod-steps-box">
-                  <span class="prod-steps-title">How I Fixed It (3 Steps)</span>
+                  <span class="prod-steps-title">My Role &amp; Execution</span>
                   <div class="prod-step-row">
                     <span class="prod-step-num">1</span>
-                    <span>Mapped news duplication &amp; noise across 9 major financial portals</span>
+                    <span>Audited duplication &amp; noise across 9 Indian finance feeds</span>
                   </div>
                   <div class="prod-step-row">
                     <span class="prod-step-num">2</span>
-                    <span>Engineered text deduplication &amp; entity extraction pipeline</span>
+                    <span>Built local RapidFuzz + SentenceTransformers deduplicator</span>
+                  </div>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">3</span>
+                    <span>Added Groq LLaMA 3.1 ticker, sector &amp; sentiment extraction</span>
                   </div>
                   <div class="prod-step-row highlight">
-                    <span class="prod-step-num">3</span>
-                    <span>Integrated Groq Llama 3.1 inference running on $0/month serverless stack</span>
+                    <span class="prod-step-num">4</span>
+                    <span>Deployed $0/mo stack (Actions, Supabase, Render, Vercel)</span>
                   </div>
                 </div>
 
                 <div class="prod-metrics-strip-wide">
                   <div>
                     <div class="pmw-val">9 Feeds</div>
-                    <div class="pmw-lbl">Portals ingested</div>
+                    <div class="pmw-lbl">Finance portals ingested</div>
                   </div>
                   <div>
                     <div class="pmw-val">&lt; 1 Sec</div>
-                    <div class="pmw-lbl">AI latency (Groq)</div>
+                    <div class="pmw-lbl">Groq AI tagging latency</div>
                   </div>
                   <div>
                     <div class="pmw-val">$0 / mo</div>
@@ -803,10 +954,11 @@
             </div>
 
             <div class="prod-card-footer">
-              <span class="prod-footer-meta">GitHub Actions + Supabase + FastAPI + Groq + Vercel</span>
-              <div style="display:flex; align-items:center; gap:10px;">
+              <span class="prod-footer-meta">GitHub Actions + Python + RapidFuzz + Groq + FastAPI + Supabase +
+                Vercel</span>
+              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
                 <button type="button" class="case-open" data-open-case="stock_news_ai">
-                  Read Breakdown →
+                  Read Decisions &amp; Trade-offs →
                 </button>
                 <a href="https://github.com/saurabhsawarkarr/News-Intelligence" target="_blank"
                   rel="noopener noreferrer" class="case-tag-live" data-stop-prop>
@@ -816,9 +968,9 @@
             </div>
           </article>
 
-          <!-- Product 4: Healthcare & Cancer Hospital Automation -->
+          <!-- Product 05: Cancer Hospital Automation & Clinical Triage -->
           <article class="prod-card-wide" data-open-case="hospital_automation" tabindex="0" role="button"
-            aria-label="Read Cancer Hospital Automation System breakdown">
+            aria-label="Read Cancer Hospital Automation and Clinical Triage decisions and trade-offs">
             <span class="corner c1" aria-hidden="true"></span>
             <span class="corner c2" aria-hidden="true"></span>
             <span class="corner c3" aria-hidden="true"></span>
@@ -826,83 +978,96 @@
 
             <div class="prod-card-header">
               <div class="prod-card-title-wrap">
-                <span class="pill pill-accent pill-xs">Healthcare AI · Clinical Ops</span>
-                <h3 class="prod-card-title">Cancer Hospital Automation &amp; Clinical Triage</h3>
+                <span class="pill pill-accent pill-xs">Product 05 · Healthcare AI · Clinical Ops</span>
+                <span class="pill pill-live pill-xs">Clinical Triage MVP</span>
               </div>
-              <span class="prod-card-meta">Clinical MVP · Oncology Screening</span>
+              <span class="prod-card-meta">ATF Healthcare · Oncology Screening &amp; Intake</span>
             </div>
+
+            <h3 class="prod-card-title">
+              Cancer Hospital Automation &amp; Clinical Triage
+            </h3>
 
             <div class="prod-reframe-strip">
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What We First Thought</span>
-                <p class="prod-reframe-assumed">Clinics need complex enterprise electronic medical record (EMR) software
-                  for incoming inquiries</p>
+                <p class="prod-reframe-assumed">Oncology clinics need a heavy enterprise EMR system to manage incoming
+                  patient inquiries</p>
               </div>
               <div class="prod-reframe-col">
                 <span class="prod-reframe-lbl">What Was Actually Happening</span>
-                <p class="prod-reframe-real">Anxious patients and non-specialist intake staff need instant,
-                  zero-friction WhatsApp screening with explainable risk scoring</p>
+                <p class="prod-reframe-real">Anxious patients waited hours in phone queues while non-specialist staff
+                  missed early micro-anomalies during manual intake</p>
               </div>
             </div>
 
             <div class="prod-card-body">
               <div class="prod-card-narrative">
                 <p class="prod-narrative-item">
-                  <strong>What I found:</strong> Patients faced severe diagnostic anxiety and hours of phone delay,
-                  while clinical checkups frequently overlooked early micro-anomalies during unstandardized intake.
+                  <span class="prod-narrative-title">The Real Problem</span>
+                  Late-stage cancer detection severely reduces survival outcomes. Patients and caregivers faced extreme
+                  anxiety across multi-step phone trees, while primary intake desks lacked standardized oncology triage
+                  and often overlooked early-stage risk signals.
                 </p>
                 <p class="prod-narrative-item">
-                  <strong>What I built:</strong> Architected automated <strong>WhatsApp &amp; web patient intake
-                    bot</strong> linking inquiry screening with multi-marker risk scoring, cutting evaluation to
-                  minutes.
+                  <span class="prod-narrative-title">The Product Bets</span>
+                  Architected a zero-app WhatsApp and web conversational intake system paired with multi-marker risk
+                  stratification and direct routing to on-call oncology calendars—compressing intake evaluation from
+                  hours to under 2 minutes.
                 </p>
-                <p class="prod-narrative-item">
-                  <strong>Key PM rule:</strong> In healthcare AI, explainability is non-negotiable. Replaced black-box
-                  scores with transparent clinical biomarker citations to earn physician trust.
-                </p>
+                <div class="prod-narrative-item prod-narrative-callout">
+                  <span class="prod-narrative-title">Why Explainability Is Non-Negotiable</span>
+                  In oncology screening, a false negative is catastrophic and a black-box risk score is unacceptable to
+                  doctors. Every risk flag prioritizes high sensitivity and cites specific clinical biomarkers and
+                  guidelines.
+                </div>
               </div>
 
               <div class="prod-card-right">
                 <div class="prod-steps-box">
-                  <span class="prod-steps-title">How I Fixed It (3 Steps)</span>
+                  <span class="prod-steps-title">My Role &amp; Execution</span>
                   <div class="prod-step-row">
                     <span class="prod-step-num">1</span>
-                    <span>Shadowed oncology intake desks; diagnosed patient anxiety drop-offs</span>
+                    <span>Mapped patient anxiety drop-offs at oncology intake desks</span>
                   </div>
                   <div class="prod-step-row">
                     <span class="prod-step-num">2</span>
-                    <span>Built conversational WhatsApp/web triage requiring zero app downloads</span>
+                    <span>Built zero-app WhatsApp &amp; web conversational triage</span>
+                  </div>
+                  <div class="prod-step-row">
+                    <span class="prod-step-num">3</span>
+                    <span>Designed multi-marker risk scoring with biomarker citations</span>
                   </div>
                   <div class="prod-step-row highlight">
-                    <span class="prod-step-num">3</span>
-                    <span>Formulated explainable biomarker risk scoring with 100% audit tracking</span>
+                    <span class="prod-step-num">4</span>
+                    <span>Connected high-risk triage to on-call oncology routing</span>
                   </div>
                 </div>
 
                 <div class="prod-metrics-strip-wide">
                   <div>
                     <div class="pmw-val">&lt; 2 Min</div>
-                    <div class="pmw-lbl">Intake speed</div>
+                    <div class="pmw-lbl">Patient intake triage</div>
                   </div>
                   <div>
                     <div class="pmw-val">100%</div>
-                    <div class="pmw-lbl">Inquiry capture</div>
+                    <div class="pmw-lbl">WhatsApp &amp; web capture</div>
                   </div>
                   <div>
                     <div class="pmw-val">Zero Drop</div>
-                    <div class="pmw-lbl">Referral audit</div>
+                    <div class="pmw-lbl">Referral audit trail</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="prod-card-footer">
-              <span class="prod-footer-meta">WhatsApp Business API + Python Clinical Triage Engine</span>
+              <span class="prod-footer-meta">WhatsApp Business API + Web Intake + Explainable Clinical Risk
+                Scoring</span>
               <div style="display:flex; align-items:center; gap:10px;">
                 <button type="button" class="case-open" data-open-case="hospital_automation">
-                  Read Breakdown →
+                  Read Decisions &amp; Trade-offs →
                 </button>
-                <span class="case-tag-live">Clinical MVP ↗</span>
               </div>
             </div>
           </article>
@@ -930,7 +1095,8 @@
 
         <!-- Side Tabs + Interactive Product Teardown Reader -->
         <div class="td-shell">
-          <div class="td-tabs" id="teardown-tabs" role="tablist" aria-label="Select product teardown" aria-orientation="vertical">
+          <div class="td-tabs" id="teardown-tabs" role="tablist" aria-label="Select product teardown"
+            aria-orientation="vertical">
             <button type="button" class="td-tab active" data-td-tab="groww" role="tab" aria-selected="true">
               <span class="td-tab-name">Groww</span>
               <span class="td-tab-tag">FinTech · SIP Retention</span>
@@ -1136,7 +1302,8 @@
             <span class="eyebrow">Credibility &amp; Recognition</span>
             <h2 class="section-title">Institutional Trust, Campus Leadership &amp; Verified Certificates</h2>
             <p class="section-desc">
-              Key recognitions, partnerships, and leadership experiences that reflect my product thinking, execution, and
+              Key recognitions, partnerships, and leadership experiences that reflect my product thinking, execution,
+              and
               impact.
             </p>
           </div>
@@ -1153,8 +1320,9 @@
               </div>
               <h3 class="cred-left-title">BSE Institute Co-Certification MOU</h3>
               <p class="cred-left-desc">
-                Structured the co-certification partnership, including syllabus alignment, revenue-share modeling, and
-                MOU signing with BSE Institute Ltd. at Dalal Street.
+                Employer trust was blocking course conversions. Led syllabus co-design, revenue-share modeling, and MOU
+                negotiation with BSE Institute Ltd., resulting in India's first BSE co-certified value investing program
+                and ~200% enrollment growth.
               </p>
               <div class="cred-left-footer">
                 <button type="button" class="case-open" data-open-case="bse_institute">
@@ -1163,19 +1331,21 @@
               </div>
             </article>
 
-            <!-- KITS Ramtek College Forum -->
+            <!-- KITS Ramtek Infoquest Forum -->
             <article class="cred-left-card cred-left-amber">
               <div class="cred-left-head">
                 <span class="cred-card-kicker cred-kicker-amber">Campus Leadership · KITS Ramtek</span>
-                <span class="pill pill-xs">2017 – 2021</span>
+                <span class="pill pill-xs">B.E. IT · 2017–2021</span>
               </div>
-              <h3 class="cred-left-title">College Forum &amp; Student Community</h3>
-              <p class="cred-left-desc cred-placeholder-note">
-                [NEEDS YOUR INPUT — share your forum name, actual role, and key activities/highlights at KITS Ramtek.]
+              <h3 class="cred-left-title">Infoquest Forum · Student Community</h3>
+              <p class="cred-left-desc">
+                Led the IT Department student forum at KITS Ramtek, organizing peer learning sessions, inter-department
+                tech events, and campus initiatives. First experience coordinating teams toward a shared outcome without
+                formal authority.
               </p>
               <div class="cred-left-tags">
-                <span class="pill">[Forum Name]</span>
-                <span class="pill">[Actual Role]</span>
+                <span class="pill">Infoquest Forum</span>
+                <span class="pill">IT Dept · KITS Ramtek</span>
               </div>
             </article>
           </div>
@@ -1194,7 +1364,8 @@
                 <span class="cred-card-kicker cred-kicker-blue-light">Verified Honor · May 2026</span>
                 <h3 class="cred-right-title">NextLeap Top Fellow</h3>
                 <p class="cred-right-desc">
-                  Recognized for systems thinking, KPI trees, user segmentation, and the ChatGPT Voice India case study.
+                  Awarded Top Fellow in NextLeap’s Product Manager Fellowship for systems thinking, user research, KPI
+                  trees, MVP prototyping, and building RAG &amp; AI-powered products.
                 </p>
               </div>
 
@@ -1215,8 +1386,7 @@
                 aria-label="Inspect FinnovationZ Certificate of Appreciation">
                 <img src="assets/images/finnovationz_certificate.jpg"
                   alt="Saurabh Sawarkar, FinnovationZ Certificate of Appreciation — Fundamental Analysis 2.0"
-                  loading="lazy"
-                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                  loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                 <div class="cert-upload-fallback" style="display:none;">
                   <span class="cert-fallback-badge">Certificate Image</span>
                   <span class="cert-fallback-name">finnovationz_certificate.jpg</span>
@@ -1228,8 +1398,8 @@
                 <span class="cred-card-kicker cred-kicker-amber-light">Workplace Honor · Aug 2024</span>
                 <h3 class="cred-right-title">FinnovationZ Appreciation</h3>
                 <p class="cred-right-desc">
-                  Recognized by Ikashi Fintech leadership for analytical execution on Special Project: Fundamental
-                  Analysis 2.0.
+                  Awarded Certificate of Appreciation by FinnovationZ (Ikashi Fintech Pvt. Ltd.) for applied analytical
+                  problem-solving and executing Special Project: Fundamental Analysis 2.0.
                 </p>
               </div>
 
@@ -1325,7 +1495,7 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=4.2"></script>
+  <script src="app.js?v=4.3"></script>
 </body>
 
 </html>
