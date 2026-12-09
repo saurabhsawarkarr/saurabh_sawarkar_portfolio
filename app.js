@@ -24,7 +24,7 @@ const SHIPPED_CASES = {
     company: 'FinnovationZ · Hyderabad',
     timeline: 'Nov 2023 – Present',
     assumed: 'More ads and mentor hours will push past 300 students',
-    real: 'Students were dropping off at lesson 4, not at the start of the course',
+    real: 'Students were dropping off at module 3, not at the start of the course',
     kpis: [
       { value: '5×', label: '300 → 1,500+ learners' },
       { value: '~200%', label: 'Sales growth via BSE' },
@@ -35,7 +35,7 @@ const SHIPPED_CASES = {
     problem: 'FinnovationZ\'s Value Investing program was capped at 300 students per batch. Live-only delivery overloaded instructors and students quit when valuation assignments got complex.',
     discoveryIntro: 'Three signals confirmed the real bottleneck:',
     discovery: [
-      'Drop-off data pinpointed lesson 4 as the exact exit point, not the start of the course',
+      'Drop-off data pinpointed module 3 as the exact exit point, not the start of the course',
       'Support chat audits showed 80% of mentor queries were already answered inside course videos',
       'Buyer interviews revealed private certificates were not recognised by employers'
     ],
@@ -69,7 +69,7 @@ const SHIPPED_CASES = {
     outcomes: [
       'Scaled active learners 5×, growing cohorts from 300 to 1,500+ students.',
       'Closed the BSE Institute Ltd co-certification MOU, fixing the employer-trust gap and unlocking ~200% sales growth.',
-      'Cut weekly learner drop-offs by 15% with hybrid batches and Lesson 4 weekly milestones.',
+      'Cut weekly learner drop-offs by 15% with hybrid batches and Module 3 weekly milestones.',
       'Built the course-only RAG AI assistant targeting a 30% reduction in repeat mentor doubts.'
     ],
     learned: [
