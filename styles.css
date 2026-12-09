@@ -1814,11 +1814,88 @@ section[id] {
 /* ===================================================================
    5. Product Teardowns & Case Studies (Rohan Tabbed Reader + Also Analyzed)
    =================================================================== */
+.td-section-head {
+  align-items: flex-start;
+}
+
+.td-layout-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  margin-top: 22px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-xs);
+  flex-shrink: 0;
+}
+
+.td-layout-btn {
+  padding: 7px 14px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--t-fast);
+}
+
+.td-layout-btn:hover,
+.td-layout-btn:focus-visible {
+  color: var(--text-primary);
+  outline: none;
+}
+
+.td-layout-btn.active {
+  background-color: var(--text-primary);
+  color: var(--bg-page);
+  box-shadow: var(--shadow-xs);
+}
+
 .td-shell {
   display: grid;
   grid-template-columns: 224px minmax(0, 1fr);
   gap: 20px;
   align-items: start;
+}
+
+/* Version 1: Horizontal Top Tabs above the Teardown Panel */
+.td-shell.td-shell--top {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.td-shell.td-shell--top .td-tabs {
+  position: static;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.td-shell.td-shell--top .td-tab {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: auto;
+  padding: 10px 18px;
+  font-size: 0.94rem;
+}
+
+.td-shell.td-shell--top .td-tab:hover,
+.td-shell.td-shell--top .td-tab:focus-visible {
+  transform: translateY(-1px);
+}
+
+.td-shell.td-shell--top .td-tab.active {
+  border-left-width: 1px;
+  border-left-color: var(--text-primary);
 }
 
 .td-tabs {
@@ -4095,6 +4172,10 @@ section[id] {
 
   .td-shell {
     gap: 16px;
+  }
+
+  .td-layout-switch {
+    display: none;
   }
 
   .td-tabs {

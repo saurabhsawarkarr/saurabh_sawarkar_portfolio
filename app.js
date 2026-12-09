@@ -1741,6 +1741,27 @@ function initTeardownTabs() {
     }
   }
 
+  const layoutButtons = document.querySelectorAll('[data-td-layout]');
+  const shell = document.getElementById('teardown-shell');
+  const tabList = document.getElementById('teardown-tabs');
+  if (layoutButtons.length && shell) {
+    layoutButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-td-layout');
+        const isTop = mode === 'top';
+        shell.classList.toggle('td-shell--top', isTop);
+        if (tabList) {
+          tabList.setAttribute('aria-orientation', isTop ? 'horizontal' : 'vertical');
+        }
+        layoutButtons.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      });
+    });
+  }
+
   tabButtons.forEach(btn => {
     btn.addEventListener('click', () => {
       const target = btn.getAttribute('data-td-tab');
