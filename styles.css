@@ -3126,13 +3126,6 @@ section[id] {
   margin-bottom: 0;
 }
 
-.jv8-sub {
-  max-width: 470px;
-  font-size: 0.96rem;
-  line-height: 1.55;
-  color: var(--text-muted);
-}
-
 .jv8-split {
   display: grid;
   grid-template-columns: 0.94fr 1.06fr;
