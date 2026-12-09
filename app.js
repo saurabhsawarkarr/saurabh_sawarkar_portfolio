@@ -285,7 +285,7 @@ const SHIPPED_CASES = {
   fno_trading: {
     category: 'Product 03 · Live FinTech Web App',
     title: 'FnO Trading Intelligence Platform',
-    subtitle: 'Live NSE options scanner ranking 200+ stocks with a 0–100 Trade Quality Score and BTST backtester.',
+    subtitle: 'Live NSE options scanner ranking 200+ stocks with a 0–100 Trade Quality Score and strategy backtesting.',
     role: 'Product Builder & Developer',
     company: 'Independent Live Web App',
     timeline: 'Live in Production',
@@ -294,7 +294,7 @@ const SHIPPED_CASES = {
     kpis: [
       { value: '200+ NSE', label: 'Live stocks tracked' },
       { value: '0–100', label: 'Trade Quality Score' },
-      { value: 'BTST + .xlsx', label: 'Backtester & export' },
+      { value: 'Backtesting', label: 'Strategy testing & Excel export' },
       { value: 'Live App', label: 'fno-app-amol.web.app' }
     ],
     problemHeading: 'The Real Problem',
@@ -312,8 +312,8 @@ const SHIPPED_CASES = {
         tradeoff: 'A single score can feel like a black box, so clicking any stock opens the full two-sided option chain, PCR, and underlying factor numbers.'
       },
       {
-        title: 'Built a BTST overnight strategy backtester with 1-click Excel (.xlsx) export',
-        why: 'Lets traders test 3:30 PM entry / 9:15 AM exit rules on historical candles (win rate, profit factor, max drawdown) before risking capital.',
+        title: 'Added strategy backtesting with one-click Excel (.xlsx) export',
+        why: 'Lets traders test trading rules on historical market data (win rate, profit factor, max drawdown) before risking real capital.',
         tradeoff: 'Added Firebase backend work to store and run historical candle checks, but verifiable past results build trader trust.'
       },
       {
@@ -328,7 +328,7 @@ const SHIPPED_CASES = {
     },
     outcomes: [
       'Live production web app tracking 200+ NSE F&O stocks in real time via Dhan Market APIs.',
-      'Ships 5 integrated modules: Live Radar Scanner, 0–100 Rankings, Volatility & Key Levels, Two-Sided Option Chain, and BTST Backtester with .xlsx export.'
+      'Ships 5 integrated modules: Live Radar Scanner, 0–100 Rankings, Volatility & Key Levels, Two-Sided Option Chain, and Strategy Backtester with .xlsx export.'
     ],
     learned: [
       'Ranking and filtering beat raw data density under time pressure. One ordered shortlist saved traders from five-tab switching.',
