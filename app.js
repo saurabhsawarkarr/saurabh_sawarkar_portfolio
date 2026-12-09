@@ -509,7 +509,7 @@ function initCaseStudyModal() {
       <div class="modal-kpi">
         <div class="modal-kpi-val">${k.value}</div>
         <div class="modal-kpi-lbl">${k.label}</div>
-        ${k.note ? `<div class="td-kpi-note" style="font-size:0.78rem; color:var(--text-muted); margin-top:3px;">${k.note}</div>` : ''}
+        ${k.note ? `<div class="td-kpi-note">${k.note}</div>` : ''}
       </div>
     `).join('');
 
@@ -534,7 +534,7 @@ function initCaseStudyModal() {
     // Funnel / Drop-off Breakdown Bars if present
     const breakdownHtml = c.breakdown && c.breakdown.length ? `
       <div style="margin-top:14px; margin-bottom:14px;">
-        <div class="modal-section-h" style="font-size:0.78rem; margin-bottom:8px;">Quantitative Drop-Off Signals</div>
+        <div class="modal-section-h" style="margin-bottom:8px;">Quantitative Drop-Off Signals</div>
         <div class="funnel-bars">
           ${c.breakdown.map(b => `
             <div class="funnel-row">
@@ -565,7 +565,7 @@ function initCaseStudyModal() {
     // Responsibilities / Contributions if available
     const contributionsHtml = (c.contributions && c.contributions.length) ? `
       <div style="margin-top:10px;">
-        <div class="modal-section-h" style="font-size:0.78rem; margin-bottom:6px;">Key Responsibilities &amp; PM Approach</div>
+        <div class="modal-section-h" style="margin-bottom:6px;">Key Responsibilities &amp; PM Approach</div>
         <ul class="modal-bullets">
           ${c.contributions.map(ct => `<li>${ct}</li>`).join('')}
         </ul>
@@ -1617,7 +1617,7 @@ function initTeardownTabs() {
                     <strong>${td.validation.northStarLabel || 'North Star Metric ·'} ${td.validation.northStar}</strong>
                     <span class="td-val-target">${td.validation.target}</span>
                   </div>
-                  <div style="font-size:0.78rem; color:var(--text-muted);">${td.validation.targetNote}</div>
+                  <div style="font-size:var(--text-xs); color:var(--text-muted);">${td.validation.targetNote}</div>
                 </div>
                 ${td.validation.leading ? `<div class="td-val-row"><strong>Leading indicators:</strong> ${td.validation.leading}</div>` : ''}
                 <div class="td-val-row">

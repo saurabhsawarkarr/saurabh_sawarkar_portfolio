@@ -11,6 +11,9 @@ Static personal portfolio website showcasing 0→1 products, growth initiatives,
 ├── app.js                      # Interactive teardowns, modals, theme toggle
 ├── assets/
 │   └── images/                 # Portfolio images and certificates
+├── .github/
+│   └── workflows/
+│       └── deploy.yml          # GitHub Pages auto-deploy workflow
 ├── .gitignore                  # Excludes scratch scripts, previews, and raw docs
 └── .nojekyll                   # Disables Jekyll processing on GitHub Pages
 ```
@@ -27,13 +30,14 @@ Then open `http://localhost:8000` in your browser.
 
 ## Deploying to GitHub Pages
 
-1. Push `main` to `https://github.com/saurabhsawarkarr/saurabh_sawarkar_portfolio.git`:
+1. Create a new repository on GitHub (e.g. `portfolio` or `<username>.github.io`).
+2. Connect this local repository to GitHub and push `main`:
 
    ```powershell
-   git remote add origin https://github.com/saurabhsawarkarr/saurabh_sawarkar_portfolio.git
+   git remote add origin https://github.com/<your-username>/<your-repo>.git
    git branch -M main
    git push -u origin main
    ```
 
-2. In your GitHub repository, go to **Settings → Pages → Build and deployment → Source** and select **Deploy from a branch**, then choose **`main`** and **`/ (root)`**, and click **Save**.
-3. Your portfolio will be live at `https://saurabhsawarkarr.github.io/saurabh_sawarkar_portfolio/`.
+3. In your GitHub repository, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+4. Every push to `main` will automatically deploy the site via `.github/workflows/deploy.yml`.
