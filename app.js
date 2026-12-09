@@ -81,65 +81,86 @@ const SHIPPED_CASES = {
   },
 
   konvyo: {
-    category: 'Product 01 · Flagship 0→1 Multi-Tenant SaaS',
-    title: 'Konvyo: Multi-Tenant Omni-Channel Messaging & Voice SaaS',
-    subtitle: 'Unifying WhatsApp, DLT SMS, RCS, and Voice with prepaid rupee wallets, reseller white-labeling, and 23-node automation.',
+    category: 'Product 01 · 0→1 SaaS Product · Pre-Launch MVP',
+    title: 'Konvyo — One Platform to Manage Business Communication',
+    subtitle: 'Helping Indian businesses and marketing agencies manage customer messages, marketing campaigns, chatbots, voice calls, and WhatsApp orders from one place—with prepaid wallets and white-label reseller accounts.',
     role: 'Product & Systems Architect',
-    company: 'Konvyo · Omni-Channel B2B & Reseller SaaS',
-    timeline: '0→1 Full Architecture & Build',
-    assumed: 'Agencies and SMBs just need a simple WhatsApp broadcast panel with a flat wallet.',
-    real: 'Businesses juggle 4 separate channel vendors, while resellers need strict client privacy, sub-paisa billing precision, and white-label domains.',
+    company: 'Multi-Tenant B2B SaaS · Omni-Channel & Reseller Platform',
+    timeline: 'Pre-Launch MVP (Workflows & Architecture Complete)',
+    assumed: 'Indian businesses and agencies just need a simple WhatsApp broadcast tool with one flat wallet.',
+    real: 'Businesses lose customer context across 5 disconnected tools—while agencies need to resell under their own brand without risking client chat privacy or messy billing math.',
     kpis: [
-      { value: '4 Channels', label: 'WhatsApp · SMS · RCS · Voice' },
-      { value: '₹0.0001', label: 'Integer ledger precision' },
-      { value: '107 Tables', label: 'Multi-tenant Convex schema' },
-      { value: '23 Nodes', label: 'No-code flow builder' }
+      { value: '4', label: 'Communication Channels' },
+      { value: '4', label: 'Prepaid Wallets' },
+      { value: '23', label: 'Automation Steps' },
+      { value: 'Pre-Launch', label: 'MVP Workflows Built' }
     ],
-    problemHeading: 'The Real Problem',
-    problem: 'Indian businesses pay separately for a WhatsApp broadcast tool, a support inbox, a chatbot builder, a DLT SMS vendor, and a voice panel. Meanwhile, marketing agencies reselling messaging cannot safely manage sub-resellers and clients without leaking client chat data or losing margin to floating-point billing drift.',
-    discoveryIntro: 'Designing for both direct businesses and unlimited-depth resellers surfaced three hard requirements:',
+    problemHeading: '01 · The Business Problem',
+    problem: 'Indian small businesses and marketing agencies typically stitch together separate tools for WhatsApp campaigns, SMS/RCS alerts, chatbots, voice calls, and billing. Customer context gets lost between tools, orders drop between replies and payment links, and agencies cannot resell communication under their own brand without risking client privacy or billing disputes.',
+    discoveryIntro: 'Looking at how both Indian SMBs and marketing agencies actually work surfaced three core needs:',
     discovery: [
-      'Meta India rates (₹0.8631 Marketing, ₹0.1150 Utility/Auth) plus 18% GST drift under floating-point math, requiring ₹0.0001 integer units.',
-      'Resellers need to load client wallets and earn margins, but must be strictly blocked from viewing client contacts, chats, templates, or call recordings.',
-      'Indian support teams write in English, Hindi, and Marathi and work across unstable networks where offline double-sends could drain prepaid wallets.'
+      'Teams needed WhatsApp, SMS, RCS, voice, chatbots, and chat-to-order payments in one shared inbox instead of juggling five dashboards.',
+      'Agencies wanted to offer the tool under their own domain and manage client wallets, but clients would never trust an agency that could read their private customer conversations.',
+      'Per-message pricing runs in fractions of a rupee across channels, so billing had to be exact down to tiny micro-units and refund failed sends automatically.'
     ],
-    decisionsHeading: 'What I Built',
+    capabilitiesHeading: '02 · Core Product Capabilities',
+    capabilities: [
+      {
+        title: 'All Customer Messages in One Place',
+        desc: 'Manage WhatsApp, SMS, RCS, and voice conversations through one shared team inbox where staff can assign chats, track status, and reply with full history.'
+      },
+      {
+        title: 'Chatbots & Workflow Automation',
+        desc: 'Build 23-step customer journeys visually, connect AI answers grounded in business docs, support Indian languages, and hand off to humans whenever automation stalls.'
+      },
+      {
+        title: 'In-Chat Shopping & Orders',
+        desc: 'Let customers browse product catalogs, place WhatsApp orders, confirm delivery details, and complete payment links without leaving the chat.'
+      },
+      {
+        title: 'Prepaid Wallets & Agency Reselling',
+        desc: 'Track spend across four separate channel wallets with automatic failed-send refunds, while agencies run white-label accounts for their clients.'
+      }
+    ],
+    decisionsHeading: '03 · Product Decisions & Trade-Offs',
     decisions: [
       {
-        title: 'Integer money engine (₹0.0001 units) with 4 channel wallets & append-only ledger',
-        why: 'Every account maintains separate WhatsApp, SMS, RCS, and Voice wallets updated inside atomic Convex mutations, preventing negative balances and concurrent send race conditions.',
-        tradeoff: 'Requires unit conversion at UI and Razorpay paise boundaries, but guarantees zero rounding drift across custom rates and GST splits.'
+        title: 'Keep four separate prepaid wallets instead of one shared balance, using exact micro-rupee math',
+        why: 'Rates across WhatsApp, SMS, RCS, and Voice differ widely and often include fractions of a rupee plus tax. Standard decimal math creates tiny rounding errors that add up over thousands of messages—either costing margin or overcharging clients. Separate wallets also let businesses control spend per channel and receive automatic refunds when messages fail.',
+        tradeoff: 'Businesses have to manage or move funds across four balances instead of one simple pool—trading a bit of wallet setup for clear channel-wise spend control and zero billing drift.'
       },
       {
-        title: 'Unlimited-depth reseller tree with strict commercial vs. business data isolation',
-        why: 'Pre-computed ancestor IDs enable instant subtree checks, while a 6-step server gate blocks resellers from reading client messages or contacts. Direct-seller-only commission rules and Razorpay Route protect platform margin at any tree depth.',
-        tradeoff: 'Parent resellers cannot inspect sub-reseller client chats for support without an audited Superadmin override, prioritizing tenant trust.'
+        title: 'Let agencies manage client billing and branding, while blocking access to private client chats',
+        why: 'Agencies want to run the platform under their own domain, onboard sub-resellers, and top up client wallets. At the same time, businesses will not adopt an agency-branded tool if the agency can read their customer chats, leads, or phone lists. Separating billing controls from conversation data makes white-labeling safe for both sides.',
+        tradeoff: 'When a client hits a messaging issue, the agency cannot open that client’s inbox screen to troubleshoot it directly—accepting extra support friction to protect customer privacy.'
       },
       {
-        title: 'Cloudflare for SaaS white-label domains + 23-node flows + BYO-key RAG & Voice',
-        why: 'Cloudflare Workers serve unlimited agency custom domains with per-domain PWA manifests without Firebase’s 20-domain cap. Added a 23-node visual chatbot builder, BYO-key vector RAG, WebRTC WhatsApp calling, and TRAI TCCCPR-compliant PSTN voice.',
-        tradeoff: 'Demands strict webhook verification (HMAC-SHA256, AES-256-GCM token encryption, SSRF blocks), but removes multi-vendor fragmentation for clients.'
+        title: 'Save unfinished replies offline, but block sending until back online',
+        why: 'Small business staff often reply from mobile phones on patchy networks. Saving drafts keeps them from losing work, while blocking offline sends ensures the platform checks live wallet funds and customer opt-out rules before spending money.',
+        tradeoff: 'Teams cannot queue paid campaigns while offline and walk away, choosing spend safety and compliance over offline sending convenience.'
       },
       {
-        title: 'EN / HI / MR multilingual PWA with AI4Bharat IndicXlit & offline spend guard',
-        why: 'Built a React 19 + Vite PWA with English, Hindi, and Marathi UI, Roman-to-Devanagari typing suggestions via Cloud Run, and IndexedDB draft persistence that blocks offline sends so prepaid funds are never spent without live balance checks.',
-        tradeoff: 'Teams cannot queue paid campaigns while offline, preventing accidental wallet overdrafts or compliance failures.'
+        title: 'Let businesses connect their own AI key and work in English, Hindi, or Marathi',
+        why: 'Adding an extra markup on AI replies makes monthly software bills unpredictable for small businesses, and many local teams work faster in Hindi or Marathi than English. Plugging in their own AI key keeps pricing predictable while multilingual screens remove daily friction.',
+        tradeoff: 'Businesses must set up and paste their own AI key during onboarding instead of getting instant plug-and-play AI out of the box.'
       }
     ],
     extraNote: {
-      heading: 'Why Precision & Isolation Matter',
-      text: 'In billing and multi-tenant messaging, trust breaks if a rupee drifts or a reseller sees a client’s customer list. Integer ledger math and server-enforced scope boundaries protect both.'
+      heading: 'Why Trust & Exact Billing Come First',
+      text: 'Businesses leave communication tools when money disappears unexpectedly or customer data feels exposed. Every wallet rule and permission boundary in Konvyo was designed to protect client trust before adding more features.'
     },
+    outcomesHeading: '04 · Product Status (Pre-Launch MVP)',
     outcomes: [
-      'Architected a 107-table Convex backend + React 19 PWA spanning WhatsApp Cloud API v27, DLT SMS, RCS, and WebRTC/PSTN Voice.',
-      'Unified single send gateway and Workpool campaign pipeline (50-message batches) designed for 10,000+ recipient campaigns with automatic failed-message refunds.',
-      'Delivered developer REST API (/api/v1/*) with idempotency keys, Martech webhook presets (CleverTap, MoEngage, WebEngage), and automated security sweeps.'
+      'Completed end-to-end product workflows for omni-channel messaging, shared team inbox, 23-step automation, in-chat commerce, prepaid wallets, subscription plans, and white-label reseller accounts.',
+      'Prepared as a pre-launch MVP ready for agency and SMB onboarding at app.konvyo.in.'
     ],
     learned: [
-      'Multi-tenant SaaS fails when access control and billing are bolted on later. Separating commercial vs. business scopes and locking ledger math to integer units from day one prevents structural rewrites.',
-      'Adapting to local reality—DLT templates, TRAI 140/1600-series voice rules, Razorpay Route splits, and Hindi/Marathi typing—is what makes B2B software usable for Indian agencies.'
+      'In multi-tenant SaaS, permissions and billing rules cannot be bolted on later. Deciding upfront who can see what—and how every fraction of a rupee is tracked—prevents painful redesigns.',
+      'Solving real local workflows (separate channel budgets, Indian languages, and agency-client trust) matters far more to adoption than packing in extra settings.'
     ],
-    links: []
+    links: [
+      { label: 'Explore Konvyo ↗', url: 'https://app.konvyo.in/', primary: true }
+    ]
   },
 
   queueflow: {
@@ -573,6 +594,51 @@ function initCaseStudyModal() {
       </div>
     ` : '';
 
+    // Capabilities grid (optional)
+    const capabilitiesHtml = (c.capabilities && c.capabilities.length) ? `
+      <div>
+        <div class="modal-section-h">${c.capabilitiesHeading || 'Core Product Capabilities'}</div>
+        <div class="modal-cap-grid">
+          ${c.capabilities.map(cap => `
+            <div class="modal-cap-card">
+              <div class="modal-cap-title">${cap.title}</div>
+              <p class="modal-cap-desc">${cap.desc}</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : '';
+
+    // Differentiators grid (optional)
+    const differentiatorsHtml = (c.differentiators && c.differentiators.length) ? `
+      <div>
+        <div class="modal-section-h">${c.differentiatorsHeading || 'Product Differentiators'}</div>
+        <div class="modal-cap-grid">
+          ${c.differentiators.map(diff => `
+            <div class="modal-cap-card">
+              <div class="modal-cap-title">${diff.title}</div>
+              <p class="modal-cap-desc">${diff.desc}</p>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : '';
+
+    // Tech stack spec grid (optional)
+    const techStackHtml = (c.techStack && c.techStack.length) ? `
+      <div>
+        <div class="modal-section-h">${c.techStackHeading || 'Technology &amp; Architecture'}</div>
+        <div class="modal-spec-grid">
+          ${c.techStack.map(item => `
+            <div class="modal-spec-row">
+              <span class="modal-spec-lbl">${item.label}</span>
+              <span class="modal-spec-val">${item.value}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : '';
+
     // Execution & Collaborators
     const executionHtml = c.execution ? `
       <div>
@@ -639,17 +705,23 @@ function initCaseStudyModal() {
 
       ${visionHtml}
 
+      ${capabilitiesHtml}
+
       <div>
         <div class="modal-section-h">${c.decisionsHeading || 'Key Decisions &amp; Trade-Offs'}</div>
         <div class="decision-list">${decisionsHtml}</div>
       </div>
+
+      ${differentiatorsHtml}
+
+      ${techStackHtml}
 
       ${extraNoteHtml}
 
       ${executionHtml}
 
       <div>
-        <div class="modal-section-h">Results &amp; Impact</div>
+        <div class="modal-section-h">${c.outcomesHeading || 'Results &amp; Impact'}</div>
         <ul class="modal-bullets">${outcomesHtml}</ul>
       </div>
 

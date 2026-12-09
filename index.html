@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css?v=3.5">
+  <link rel="stylesheet" href="styles.css?v=3.9">
 </head>
 
 <body>
@@ -532,8 +532,8 @@
             <span class="eyebrow">Pillar 02 · 0→1 Products &amp; Live Systems</span>
             <h2 class="section-title">Independent Products Built</h2>
             <p class="section-desc">
-              Three 0→1 software products I scoped, architected, and shipped—from multi-tenant B2B SaaS to
-              field-tested MVPs and live FinTech tools.
+              Three 0→1 products I took from user friction to working software—spanning a pre-launch multi-tenant SaaS,
+              a field-piloted QR queue MVP, and a live FinTech app.
             </p>
           </div>
         </div>
@@ -549,62 +549,73 @@
 
           <div class="prod-card-header">
             <div class="prod-card-title-wrap">
-              <span class="pill pill-accent pill-xs">Product 01 · Flagship 0→1 SaaS</span>
-              <span class="pill pill-live pill-xs">WhatsApp · SMS · RCS · Voice</span>
+              <span class="pill pill-accent pill-xs">Product 01 · 0→1 SaaS Product</span>
+              <span class="pill pill-live pill-xs">Pre-Launch MVP</span>
             </div>
-            <span class="prod-card-meta">Convex + React 19 PWA + Cloudflare + Razorpay Route</span>
+            <span class="prod-card-meta">Multi-Tenant B2B SaaS · Omni-Channel &amp; Reseller Platform</span>
           </div>
 
           <h3 class="prod-card-title">
-            Konvyo: Multi-Tenant Omni-Channel Messaging &amp; Voice SaaS
+            Konvyo — One Platform to Manage Business Communication
           </h3>
 
           <p class="prod-flagship-hook">
-            Unified 4 messaging channels, prepaid rupee wallets, and unlimited-depth white-label reseller accounts so
-            Indian agencies and SMBs don’t stitch together 4 separate vendors.
+            Helps Indian businesses and marketing agencies manage customer messages, marketing campaigns, chatbots,
+            voice calls and WhatsApp orders from one place. It also supports prepaid messaging balances and agencies
+            that want to offer the platform under their own brand.
           </p>
 
           <div class="prod-mod-grid">
             <div class="prod-mod-box">
-              <span class="prod-mod-num">01 · Gateway</span>
-              <div class="prod-mod-title">4-Channel Send Engine</div>
-              <p class="prod-mod-desc">WhatsApp v27, DLT SMS, RCS &amp; WebRTC/PSTN Voice with auto-refund Workpools.</p>
+              <span class="prod-mod-num">01 · Inbox &amp; Commerce</span>
+              <div class="prod-mod-title">All Customer Messages in One Place</div>
+              <p class="prod-mod-desc">Manage WhatsApp, SMS, RCS and voice conversations, and handle product orders
+                through chat.</p>
             </div>
             <div class="prod-mod-box">
-              <span class="prod-mod-num">02 · Money Engine</span>
-              <div class="prod-mod-title">₹0.0001 Integer Ledger</div>
-              <p class="prod-mod-desc">4 isolated channel wallets, atomic debits &amp; Razorpay Route margin splits.</p>
+              <span class="prod-mod-num">02 · Automation &amp; AI</span>
+              <div class="prod-mod-title">Chatbots &amp; Workflow Automation</div>
+              <p class="prod-mod-desc">Build automated customer journeys with AI, multiple languages and human support
+                when needed.</p>
             </div>
             <div class="prod-mod-box">
-              <span class="prod-mod-num">03 · Tenancy</span>
-              <div class="prod-mod-title">White-Label Reseller Tree</div>
-              <p class="prod-mod-desc">Cloudflare custom domains &amp; 6-step RBAC blocking resellers from client chats.</p>
+              <span class="prod-mod-num">03 · Billing &amp; Plans</span>
+              <div class="prod-mod-title">Prepaid Wallets &amp; Message Plans</div>
+              <p class="prod-mod-desc">Manage channel-wise balances, track message usage and handle eligible
+                refunds.</p>
             </div>
             <div class="prod-mod-box">
-              <span class="prod-mod-num">04 · Automation</span>
-              <div class="prod-mod-title">23-Node Flows &amp; RAG</div>
-              <p class="prod-mod-desc">Visual bot builder, BYO-key vector RAG &amp; EN/HI/MR IndicXlit PWA.</p>
+              <span class="prod-mod-num">04 · Reseller Platform</span>
+              <div class="prod-mod-title">Your Brand, Your Clients</div>
+              <p class="prod-mod-desc">Let agencies manage client accounts under their own brand, with separate wallets
+                and data.</p>
             </div>
           </div>
 
           <div class="prod-card-footer">
             <div class="prod-kpis-inline">
               <div class="prod-kpi-chip">
-                <span class="prod-kpi-val">4 Channels</span>
-                <span class="prod-kpi-lbl">Unified gateway</span>
+                <span class="prod-kpi-val">4</span>
+                <span class="prod-kpi-lbl">Communication Channels</span>
               </div>
               <div class="prod-kpi-chip">
-                <span class="prod-kpi-val">₹0.0001</span>
-                <span class="prod-kpi-lbl">Ledger precision</span>
+                <span class="prod-kpi-val">4</span>
+                <span class="prod-kpi-lbl">Prepaid Wallets</span>
               </div>
               <div class="prod-kpi-chip">
-                <span class="prod-kpi-val">107 Tables</span>
-                <span class="prod-kpi-lbl">Multi-tenant schema</span>
+                <span class="prod-kpi-val">23</span>
+                <span class="prod-kpi-lbl">Automation Steps</span>
               </div>
             </div>
-            <button type="button" class="case-open" data-open-case="konvyo">
-              Read Decisions &amp; Architecture →
-            </button>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <a href="https://app.konvyo.in/" target="_blank" rel="noopener noreferrer" class="case-tag-live"
+                data-stop-prop>
+                Explore Konvyo ↗
+              </a>
+              <button type="button" class="case-open" data-open-case="konvyo">
+                Product Decisions &amp; Trade-offs →
+              </button>
+            </div>
           </div>
         </article>
 
@@ -631,8 +642,8 @@
                 visitors refuse downloads.
               </div>
               <p class="prod-compact-copy">
-                Shipped in 10 weeks with zero-training receptionist triage for no-shows, duplicate scans, and manual
-                walk-ins—keeping shop onboarding under 10 minutes.
+                Built in 10 weeks with zero-training desk triage for no-shows, duplicate scans, and manual walk-ins.
+                Deliberately cut loyalty points and heavy dashboards so shops onboard in under 10 minutes.
               </p>
             </div>
 
@@ -677,12 +688,13 @@
                 FnO Trading Intelligence Platform
               </h4>
               <div class="prod-reframe-mini">
-                <s>Giant raw option tables</s> → <strong>0–100 Trade Quality Score</strong> ranking 200+ NSE stocks
-                before 3:30 PM close.
+                <s>Raw option-chain data</s> → <strong>0–100 Trade Quality Score</strong>, ranking 200+ NSE stocks to
+                help traders evaluate opportunities before market close.
               </div>
               <p class="prod-compact-copy">
-                Blends trend, 14-day ATR, S1/R1 pivots, and ATM option OI buildup with click-through raw option chains
-                and a BTST overnight backtester with .xlsx export.
+                Traders often distrust signals they cannot verify. So each stock includes its option-chain data,
+                scoring breakdown and a BTST backtester, with one-click Excel export to review the strategy before
+                taking a trade.
               </p>
             </div>
 
@@ -690,15 +702,15 @@
               <div class="milestone-metrics-strip">
                 <div>
                   <div class="milestone-metric-val">200+ NSE</div>
-                  <div class="milestone-metric-lbl">Stocks live</div>
+                  <div class="milestone-metric-lbl">Stocks tracked</div>
                 </div>
                 <div>
                   <div class="milestone-metric-val">0–100</div>
-                  <div class="milestone-metric-lbl">Quality score</div>
+                  <div class="milestone-metric-lbl">Trade quality score</div>
                 </div>
                 <div>
-                  <div class="milestone-metric-val">BTST + .xlsx</div>
-                  <div class="milestone-metric-lbl">Backtester</div>
+                  <div class="milestone-metric-val">BTST Backtester</div>
+                  <div class="milestone-metric-lbl">Strategy testing &amp; Excel export</div>
                 </div>
               </div>
               <div class="case-card-footer" style="flex-wrap:wrap;">
@@ -834,106 +846,115 @@
       </div>
     </section>
 
-    <!-- 8. Full-Bleed Dark Band: My Journey & How I Work -->
-    <section class="dark-band" id="journey">
+    <!-- 8. My Journey & How I Work (Side-by-Side) -->
+    <section class="section journey-v8-section" id="journey" aria-label="My Journey & How I Work">
       <div class="container">
-        <div class="section-head">
+        <div class="jv8-topbar">
           <div>
-            <span class="eyebrow">Experience &amp; Principles</span>
-            <h2 class="section-title">My Journey &amp; How I Work</h2>
-            <p class="section-desc">
-              I started in SEO and growth marketing, where I learned to read user data closely and realized the best
-              way to grow a business is to fix the product itself.
-            </p>
+            <span class="eyebrow">Experience &amp; Operating Playbook</span>
+            <h2 class="section-title jv8-title">My Journey &amp; How I Work</h2>
           </div>
+          <p class="jv8-sub">
+            From college community lead and funnel analytics to owning 0→1 products, partnerships, and AI guardrails.
+          </p>
         </div>
 
-        <div class="journey-grid">
-          <!-- Left: Career Journey Timeline -->
-          <div>
-            <div class="timeline">
-              <div class="timeline-item current">
-                <span class="timeline-dot"></span>
-                <div class="timeline-period">Nov 2023 – Present</div>
-                <div class="timeline-role">Product Growth Specialist (Product Management &amp; Growth)</div>
-                <div class="timeline-org">FinnovationZ · Hyderabad</div>
-                <p class="timeline-summary">
-                  Scaled the Value Investing Program <strong>5× (300 → 1,500+ learners)</strong> with an <strong>80%
-                    completion rate</strong> and <strong>40% drop-off reduction</strong>. Launched the
-                  <strong>Investor Diary (3,000+ units)</strong> from 30+ interviews. Built in-house Typeform
-                  replacement
-                  and currently developing RAG AI Course Assistant.
-                </p>
-              </div>
-
-              <div class="timeline-item">
-                <span class="timeline-dot"></span>
-                <div class="timeline-period">June 2025 – Sept 2025</div>
-                <div class="timeline-role">Freelance Product Consultant</div>
-                <div class="timeline-org">QueueFlow · Walk-in Shop Queue SaaS</div>
-                <p class="timeline-summary">
-                  Led user interviews (40+ people) and shipped a <strong>working SaaS MVP in 10 weeks</strong> across 2
-                  pilot shops. Replaced a mobile app idea with quick QR check-in, reaching <strong>200+ daily
-                    users</strong>, <strong>+38% faster queues</strong>, and <strong>−28% walk-in drop-offs</strong>.
-                </p>
-              </div>
-
-              <div class="timeline-item">
-                <span class="timeline-dot"></span>
-                <div class="timeline-period">July 2021 – Nov 2023</div>
-                <div class="timeline-role">SEO Specialist</div>
-                <div class="timeline-org">NME Digital Agency · Nagpur</div>
-                <p class="timeline-summary">
-                  Led data-driven SEO and performance optimization initiatives, increasing organic traffic by
-                  <strong>30–40%</strong> across multiple websites. Collaborated cross-functionally with engineering and
-                  design to improve site speed by <strong>20%+</strong> and managed paid acquisition (~<strong>₹10L
-                    budget</strong>).
-                </p>
-              </div>
+        <div class="jv8-split">
+          <!-- Left: My Journey (3-Stage Chronological Bridge) -->
+          <div class="jv8-journey-card">
+            <div class="jv8-pane-head">
+              <span class="jv8-pane-kicker">My Journey · 2017 → Present</span>
+              <span class="jv8-pane-meta">3 Stages</span>
             </div>
 
-            <div class="education-strip">
-              <strong>Education:</strong> B.E. in Information Technology, Kavikulguru Institute of Technology and
-              Science (KITS), 2017 – 2021
+            <div class="jv8-timeline">
+              <div class="jv8-stage jv8-stage--current">
+                <div class="jv8-stage-top">
+                  <div>
+                    <span class="jv8-period jv8-period--current">● NOV 2023 – PRESENT</span>
+                    <h3 class="jv8-role">Product Growth · FinnovationZ</h3>
+                  </div>
+                  <span class="jv8-badge jv8-badge--metric">5× Scale · ~200% BSE</span>
+                </div>
+                <p class="jv8-desc">
+                  Scaled flagship program 5× by fixing Lesson 4 drop-offs and closing the BSE Institute MOU. Shipped
+                  Investor Diary (3,000+ units), eliminated Typeform costs entirely, and built a RAG AI course
+                  assistant.
+                </p>
+              </div>
+
+              <div class="jv8-stage">
+                <div class="jv8-stage-top">
+                  <div>
+                    <span class="jv8-period">JUL 2021 – NOV 2023</span>
+                    <h3 class="jv8-role">SEO Specialist · NME Digital</h3>
+                  </div>
+                  <span class="jv8-badge jv8-badge--blue">+40% SEO · +20% Speed</span>
+                </div>
+                <p class="jv8-desc">
+                  Diagnosed 3s+ page latency as the driver of 65%+ mobile bounce. Collaborated with eng and design to
+                  cut load times by 20%+, increasing organic traffic by 30–40%. Managed ~₹10L paid acquisition budget.
+                </p>
+              </div>
+
+              <div class="jv8-stage">
+                <div class="jv8-stage-top">
+                  <div>
+                    <span class="jv8-period">2017 – 2021 · COLLEGE</span>
+                    <h3 class="jv8-role">B.E. IT · KITS Ramtek</h3>
+                  </div>
+                  <span class="jv8-badge jv8-badge--neutral">Infoquest Lead</span>
+                </div>
+                <p class="jv8-desc">
+                  IT systems foundation. Led the student tech forum across departments without formal authority.
+                </p>
+              </div>
             </div>
           </div>
 
-          <!-- Right: 4 Clear PM Principles -->
-          <div class="principles-grid">
-            <div class="principle-card">
-              <div class="principle-num">01 · FIND THE REAL CAUSE</div>
-              <div class="principle-title">Look behind the surface numbers</div>
-              <p class="principle-desc">
-                Whether checking 46,470 shopping carts or 32,547 app reviews, I find the real reason users leave before
-                designing a single screen.
-              </p>
+          <!-- Right: How I Work (4 Concrete PM Playbook Pillars) -->
+          <div class="jv8-playbook-card">
+            <div class="jv8-pane-head jv8-pane-head--dark">
+              <span class="jv8-pane-kicker jv8-pane-kicker--em">How I Work · PM Operating Playbook</span>
+              <span class="jv8-pane-meta jv8-pane-meta--dark">Signal → Trade-off → Proof</span>
             </div>
 
-            <div class="principle-card">
-              <div class="principle-num">02 · KEEP IT SIMPLE</div>
-              <div class="principle-title">Removing steps beats adding features</div>
-              <p class="principle-desc">
-                Dropping a mobile app for a 3-tap QR code made QueueFlow work. Cutting extra form features let us
-                replace Typeform fast. Fewer steps win.
-              </p>
-            </div>
+            <div class="jv8-pb-grid">
+              <div class="jv8-pb-cell">
+                <div class="jv8-pb-num">01 · DISCOVERY</div>
+                <h3 class="jv8-pb-title">Three signals before a PRD</h3>
+                <p class="jv8-pb-desc">
+                  Triangulate drop-offs, support logs and buyer calls first — pinpointing Lesson 4 exits, 80% repeat
+                  doubts and 560K+ review patterns.
+                </p>
+              </div>
 
-            <div class="principle-card">
-              <div class="principle-num">03 · HONEST AI</div>
-              <div class="principle-title">“I don’t know” builds user trust</div>
-              <p class="principle-desc">
-                When an AI guesses wrong in finance or coding, users stop trusting the whole product. I use exact code
-                for math and make the AI admit when it isn’t sure.
-              </p>
-            </div>
+              <div class="jv8-pb-cell">
+                <div class="jv8-pb-num jv8-pb-num--blue">02 · SCOPING</div>
+                <h3 class="jv8-pb-title">Scope to what's essential, test the rest</h3>
+                <p class="jv8-pb-desc">
+                  Scoped the internal form tool to 4 question types, cutting 100% of Typeform costs. A/B tested 3
+                  student support models before scaling cohorts 5×.
+                </p>
+              </div>
 
-            <div class="principle-card">
-              <div class="principle-num">04 · TEST EARLY</div>
-              <div class="principle-title">Real prototypes beat long slide decks</div>
-              <p class="principle-desc">
-                From 3 paper versions of Investor Diary to live web prototypes, putting something real in front of users
-                gives better answers than guessing in meetings.
-              </p>
+              <div class="jv8-pb-cell">
+                <div class="jv8-pb-num jv8-pb-num--blue">03 · EXECUTION</div>
+                <h3 class="jv8-pb-title">Remove blockers across eng and partners</h3>
+                <p class="jv8-pb-desc">
+                  Worked directly with engineers on page latency, with BSE on syllabus alignment, and with print vendors
+                  on the Investor Diary — shipping across three different execution contexts.
+                </p>
+              </div>
+
+              <div class="jv8-pb-cell">
+                <div class="jv8-pb-num">04 · GUARDRAILS</div>
+                <h3 class="jv8-pb-title">Low-cost validation, honest AI guardrails</h3>
+                <p class="jv8-pb-desc">
+                  3 paper prototypes across 20+ investor tests before 3,000+ units. RAG AI says &quot;I don't know&quot;
+                  when the answer isn't in the course. FnO platform exposes raw calculation logic.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -1137,7 +1158,7 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=4.4"></script>
+  <script src="app.js?v=5.2"></script>
 </body>
 
 </html>

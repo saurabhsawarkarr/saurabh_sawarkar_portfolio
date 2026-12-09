@@ -3104,144 +3104,226 @@ section[id] {
 }
 
 /* ===================================================================
-   6. Full-Bleed Dark Contrast Band: My Journey & How I Work (Sravan Style)
+   6. Side-by-Side Journey & PM Operating Playbook
    =================================================================== */
-.dark-band {
-  background-color: var(--bg-dark-band);
-  color: #CBD5E1;
-  padding: 80px 0;
-  border-top: 1px solid #1E293B;
-  border-bottom: 1px solid #1E293B;
+.journey-v8-section {
+  background-color: var(--bg-page);
+  padding: 64px 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.dark-band .eyebrow {
-  color: #60A5FA;
+.jv8-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
 }
 
-.dark-band .section-title {
-  color: #F8FAFC;
+.jv8-title {
+  margin-bottom: 0;
 }
 
-.dark-band .section-desc {
-  color: #94A3B8;
+.jv8-sub {
+  max-width: 470px;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--text-muted);
 }
 
-.journey-grid {
+.jv8-split {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 44px;
-  align-items: start;
+  grid-template-columns: 0.94fr 1.06fr;
+  gap: 24px;
+  align-items: stretch;
 }
 
-/* Vertical Timeline (Akshita + Editorial Precision) */
-.timeline {
-  position: relative;
-  padding-left: 24px;
-  border-left: 1px solid #2A3854;
+.jv8-journey-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 26px;
 }
 
-.timeline-item {
-  position: relative;
+.jv8-playbook-card {
+  background-color: var(--bg-dark-band);
+  border: 1px solid #1E293B;
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
 }
 
-.timeline-dot {
-  position: absolute;
-  left: -30px;
-  top: 5px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background-color: #60A5FA;
-  border: 2px solid var(--bg-dark-band);
+.jv8-pane-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 13px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-.timeline-item.current .timeline-dot {
-  background-color: #34D399;
-  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
+.jv8-pane-head--dark {
+  border-bottom-color: #1E293B;
 }
 
-.timeline-period {
+.jv8-pane-kicker {
   font-family: var(--font-mono);
-  font-size: 0.84rem;
-  color: #60A5FA;
-  margin-bottom: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
-.timeline-item.current .timeline-period {
+.jv8-pane-kicker--em {
   color: #34D399;
 }
 
-.timeline-role {
-  font-size: 1.22rem;
-  font-weight: 700;
-  color: #F8FAFC;
-  margin-bottom: 2px;
+.jv8-pane-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-subtle);
 }
 
-.timeline-org {
-  font-size: 0.96rem;
-  color: #94A3B8;
-  margin-bottom: 8px;
-}
-
-.timeline-summary {
-  font-size: 1.02rem;
-  color: #CBD5E1;
-  line-height: 1.68;
-}
-
-.timeline-summary strong {
-  color: #F8FAFC;
-}
-
-.education-strip {
-  margin-top: 26px;
-  padding-top: 18px;
-  border-top: 1px solid #1E293B;
-  font-size: 0.96rem;
+.jv8-pane-meta--dark {
   color: #94A3B8;
 }
 
-.education-strip strong {
-  color: #F8FAFC;
-}
-
-/* 2x2 Principles Grid (Sravan Style) */
-.principles-grid {
-  display: grid;
-  grid-template-columns: 1fr;
+.jv8-timeline {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
   gap: 14px;
 }
 
-.principle-card {
+.jv8-stage {
+  padding-left: 14px;
+  padding-bottom: 14px;
+  border-left: 2px solid var(--border-medium);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.jv8-stage:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.jv8-stage--current {
+  border-left-color: var(--metric);
+}
+
+.jv8-stage-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 5px;
+}
+
+.jv8-period {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-subtle);
+  margin-bottom: 2px;
+}
+
+.jv8-period--current {
+  color: var(--metric);
+}
+
+.jv8-role {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.jv8-badge {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.jv8-badge--metric {
+  background-color: var(--metric-soft);
+  color: var(--metric);
+  border: 1px solid var(--metric-border);
+}
+
+.jv8-badge--blue {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.jv8-badge--neutral {
+  background-color: var(--bg-surface-alt);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.jv8-desc {
+  font-size: 0.87rem;
+  line-height: 1.54;
+  color: var(--text-muted);
+}
+
+.jv8-pb-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  flex: 1;
+}
+
+.jv8-pb-cell {
   background-color: var(--bg-dark-card);
   border: 1px solid #24324D;
   border-radius: var(--radius-md);
-  padding: 22px 24px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 
-.principle-num {
+.jv8-pb-num {
   font-family: var(--font-mono);
-  font-size: 0.84rem;
-  font-weight: 600;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
   color: #34D399;
-  margin-bottom: 6px;
 }
 
-.principle-title {
-  font-size: 1.16rem;
+.jv8-pb-num--blue {
+  color: #60A5FA;
+}
+
+.jv8-pb-title {
+  font-size: 0.98rem;
   font-weight: 700;
   color: #F8FAFC;
-  margin-bottom: 6px;
+  line-height: 1.3;
 }
 
-.principle-desc {
-  font-size: 0.98rem;
+.jv8-pb-desc {
+  font-size: 0.84rem;
+  line-height: 1.52;
   color: #94A3B8;
-  line-height: 1.62;
 }
 
 /* ===================================================================
@@ -3863,6 +3945,71 @@ section[id] {
   margin-bottom: 10px;
 }
 
+.modal-cap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.modal-cap-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.modal-cap-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.modal-cap-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.modal-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.modal-spec-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.modal-spec-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+
+.modal-spec-val {
+  font-size: 0.90rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .modal-cap-grid,
+  .modal-spec-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .modal-actions {
   display: flex;
   flex-wrap: wrap;
@@ -3902,8 +4049,7 @@ section[id] {
 
   .hero-grid,
   .flagship-body,
-  .td-body-grid,
-  .journey-grid {
+  .td-body-grid {
     grid-template-columns: 1fr;
     gap: 32px;
   }
@@ -3930,7 +4076,8 @@ section[id] {
   .td-shell,
   .td-compact-grid,
   .td-metrics-strip,
-  .td-also-grid {
+  .td-also-grid,
+  .jv8-split {
     grid-template-columns: 1fr;
   }
 
@@ -4043,6 +4190,10 @@ section[id] {
     flex-direction: row;
     justify-content: space-between;
     padding: 10px 14px;
+  }
+
+  .jv8-pb-grid {
+    grid-template-columns: 1fr;
   }
 
   .prod-mod-grid {
