@@ -335,8 +335,7 @@ const SHIPPED_CASES = {
       'In quantitative tools, explainability drives adoption—surfacing the raw option chain behind the score removed black-box skepticism.'
     ],
     links: [
-      { label: 'Open Live App ↗', url: 'https://fno-app-amol.web.app/', primary: true },
-      { label: 'View GitHub Code ↗', url: 'https://github.com/saurabhsawarkarr/fno_ai', primary: false }
+      { label: 'Open Live App ↗', url: 'https://fno-app-amol.web.app/', primary: true }
     ]
   },
 

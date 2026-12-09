@@ -1201,6 +1201,10 @@ section[id] {
   justify-content: flex-end;
 }
 
+#products .milestones-2col .case-card-footer {
+  justify-content: space-between;
+}
+
 .milestones-2col .case-open {
   font-size: var(--text-sm);
 }
