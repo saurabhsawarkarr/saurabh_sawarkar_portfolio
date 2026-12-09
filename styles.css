@@ -4142,7 +4142,7 @@ section[id] {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .nav-links {
     display: none;
     position: absolute;
@@ -4165,6 +4165,9 @@ section[id] {
   .mobile-menu-btn {
     display: inline-flex;
   }
+}
+
+@media (max-width: 760px) {
 
   .reframe-strip,
   .prod-reframe-strip,
@@ -4201,6 +4204,24 @@ section[id] {
     padding: 0 16px;
   }
 
+  .section,
+  section[id] {
+    padding: 48px 0;
+  }
+
+  .hero {
+    padding: 36px 0 32px;
+  }
+
+  .section-head {
+    margin-bottom: 24px;
+    gap: 14px;
+  }
+
+  .experience-company-pill {
+    width: 100%;
+  }
+
   .nav-inner {
     gap: 8px;
   }
@@ -4223,11 +4244,64 @@ section[id] {
   .nav-actions .btn-sm {
     padding: 6px 10px;
     font-size: var(--text-xs);
+    white-space: nowrap;
   }
 
   .nav-actions .icon-btn {
     width: 34px;
     height: 34px;
+  }
+
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .pill {
+    max-width: 100%;
+    line-height: 1.35;
+  }
+
+  .proof-grid {
+    gap: 10px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .proof-card {
+    padding: 16px 14px;
+  }
+
+  .prod-card-wide,
+  .milestone-card,
+  .milestones-2col .milestone-card,
+  .flagship-card,
+  .teardown-panel,
+  .contact-card {
+    padding: 20px 16px;
+  }
+
+  .cred-split-left,
+  .cred-split-right {
+    padding: 16px;
+  }
+
+  .cred-left-card {
+    padding: 18px 16px;
+  }
+
+  .jv8 {
+    padding: 48px 0;
+  }
+
+  .contact-section {
+    padding: 48px 0 40px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
   }
 
   .td-tab {
@@ -4237,11 +4311,91 @@ section[id] {
     padding: 10px 14px;
   }
 
+  .td-kpi-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .jv8-pb-grid {
     grid-template-columns: 1fr;
   }
 
   .prod-mod-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-dialog {
+    max-height: 94vh;
+    border-radius: var(--radius-md);
+  }
+
+  .modal-header {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .modal-body {
+    padding: 18px 16px 24px;
+    gap: 18px;
+  }
+
+  .modal-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-actions,
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn,
+  .contact-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .milestone-metrics-strip,
+  .prod-metrics-strip-wide {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .milestone-metrics-strip > div,
+  .prod-metrics-strip-wide > div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .milestone-metric-lbl,
+  .pmw-lbl {
+    margin-top: 0;
+    text-align: right;
+  }
+
+  .case-card-footer,
+  .prod-card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .case-card-footer > .case-open:only-child,
+  .prod-card-footer > div:only-child {
+    align-self: flex-end;
+    margin-left: 0;
+  }
+
+  .td-kpi-bar,
+  .modal-kpi-grid {
     grid-template-columns: 1fr;
   }
 }
