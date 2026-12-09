@@ -4197,6 +4197,39 @@ section[id] {
 }
 
 @media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .nav-inner {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+
+  .nav-brand {
+    gap: 7px;
+    font-size: var(--text-sm);
+    white-space: nowrap;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .nav-actions .btn-sm {
+    padding: 6px 10px;
+    font-size: var(--text-xs);
+  }
+
+  .nav-actions .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
   .td-tab {
     width: 100%;
     flex-direction: row;
