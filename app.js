@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
    =================================================================== */
 const SHIPPED_CASES = {
   value_investing: {
-    category: 'Featured · EdTech Growth & AI',
+    category: 'FLAGSHIP PRODUCT · EDTECH & AI',
     title: 'Value Investing Program & AI Course Assistant',
     subtitle: 'Scaling a flagship finance program 5× by fixing learner confidence, employer credibility, and mentor bottlenecks.',
     role: 'Product Growth Specialist',
@@ -220,7 +220,7 @@ const SHIPPED_CASES = {
   },
 
   investor_diary: {
-    category: 'Milestone 02 · 0→1 Physical Product',
+    category: '0→1 PRODUCT · PHYSICAL PRODUCT',
     title: 'Investor Diary: Physical Investment System',
     subtitle: 'Proving why retail investors pay for a structured physical system in a digital-first world.',
     role: 'Product Growth Specialist',
@@ -439,7 +439,7 @@ const SHIPPED_CASES = {
   },
 
   typeform_replacement: {
-    category: 'Milestone 03 · Internal Tool · Build vs. Buy',
+    category: 'INTERNAL PRODUCT · AUTOMATION',
     title: 'In-House Typeform Replacement',
     subtitle: 'My first internal product build, cutting 100% of recurring Typeform fees while powering student research.',
     role: 'Product Contributor (Specs & Dev)',
