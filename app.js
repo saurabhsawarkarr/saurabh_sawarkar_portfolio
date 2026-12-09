@@ -81,7 +81,7 @@ const SHIPPED_CASES = {
   },
 
   konvyo: {
-    category: 'Product 01 · 0→1 SaaS Product · Pre-Launch MVP',
+    category: 'B2B SaaS · Pre-Launch MVP',
     title: 'Konvyo — One Platform to Manage Business Communication',
     subtitle: 'Helping Indian businesses and marketing agencies manage customer messages, marketing campaigns, chatbots, voice calls, and WhatsApp orders from one place—with prepaid wallets and white-label reseller accounts.',
     role: 'Product & Systems Architect',
@@ -164,7 +164,7 @@ const SHIPPED_CASES = {
   },
 
   queueflow: {
-    category: 'Product 02 · 0→1 B2B SaaS MVP',
+    category: 'B2B SaaS · Field-Piloted MVP',
     title: 'QueueFlow: Scan-to-Join QR Queue Tool',
     subtitle: 'Turning a mobile-app idea into a 3-tap QR web check-in shipped in 10 weeks across 2 pilot shops.',
     role: 'Freelance Product Consultant (Research → MVP Launch)',
@@ -283,7 +283,7 @@ const SHIPPED_CASES = {
   },
 
   fno_trading: {
-    category: 'Product 03 · Live FinTech Web App',
+    category: 'FinTech · Live Web App',
     title: 'FnO Trading Intelligence Platform',
     subtitle: 'Live NSE options scanner ranking 200+ stocks with a 0–100 Trade Quality Score and strategy backtesting.',
     role: 'Product Builder & Developer',
