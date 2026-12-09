@@ -171,16 +171,16 @@ const SHIPPED_CASES = {
     company: 'Walk-in Local Business SaaS',
     timeline: 'June 2025 – Sept 2025',
     assumed: 'Clinics, salons, and gyms need a native mobile app with booking slots and loyalty points.',
-    real: 'One-time walk-in visitors refuse app downloads, and busy front desks abandon complex software on day one.',
+    real: 'Visitors were reluctant to download another app just to join a queue, and busy front-desk staff needed software they could run without lengthy training.',
     kpis: [
       { value: '200+', label: 'Daily pilot check-ins' },
       { value: '+38%', label: 'Faster queue handling' },
       { value: '−28%', label: 'Walk-in drop-offs' },
-      { value: '5–10 min', label: 'Shop onboarding time' }
+      { value: '< 10 min', label: 'Shop onboarding time' }
     ],
     problemHeading: 'The Real Problem',
     problem: 'Local walk-in businesses like clinics, salons, and gyms had crowded waiting areas and frustrated visitors leaving early. The initial assumption was to build a native mobile app for booking slots and loyalty.',
-    discoveryIntro: '40+ in-person interviews at waiting rooms uncovered the real friction:',
+    discoveryIntro: '15+ user interviews at waiting rooms uncovered the real friction:',
     discovery: [
       'Walk-in visitors visiting a clinic or salon once refused to download an app, create an account, and wait for an OTP just to take a token.',
       'Front-desk staff abandoned complex tools during rush hours and needed quick handling for no-shows, duplicate QR scans, and manually adding older walk-in customers.'
@@ -189,13 +189,13 @@ const SHIPPED_CASES = {
     decisions: [
       {
         title: 'Killed the mobile app and built a 3-tap QR web check-in (Scan → Join → Wait)',
-        why: 'Removing app downloads cleared the biggest adoption barrier for one-time visitors and kept shop setup to 5–10 minutes.',
+        why: 'Removing app downloads cleared the biggest adoption barrier for one-time visitors and kept shop onboarding under 10 minutes.',
         tradeoff: 'Gave up native push notifications, but getting a visitor into the queue in 10 seconds mattered far more than app-store features.'
       },
       {
-        title: 'Built a zero-training receptionist screen around real desk edge cases',
-        why: 'Created focused role views for Shop Owners, Staff, and Customers covering no-show skips, duplicate scan blocks, and manual walk-in entry.',
-        tradeoff: 'Deliberately cut loyalty points, custom themes, and analytics bloat so staff could run it on day one with zero training.'
+        title: 'Built a simple desk screen around real walk-in, duplicate-scan, and no-show handling',
+        why: 'Created focused role views for Shop Owners, Staff, and Customers covering walk-ins, duplicate scans, and no-shows without lengthy staff training.',
+        tradeoff: 'Deliberately removed loyalty points and complex dashboards so shops could onboard in under 10 minutes and run it on day one.'
       },
       {
         title: 'Piloted live in 2 real shops before adding extra features',
@@ -208,9 +208,9 @@ const SHIPPED_CASES = {
       text: 'For one-time walk-in visitors, a 10-second browser check-in always beats a feature-rich app. Removing steps drove adoption on both sides of the counter.'
     },
     outcomes: [
-      'Took QueueFlow from 40+ waiting-room interviews to a working SaaS MVP piloted in real shops.',
+      'Took QueueFlow from 15+ user interviews to a working SaaS MVP piloted across 2 locations.',
       'Reached 200+ daily check-ins during live pilot testing across 2 business locations.',
-      'Improved queue handling speed by 38% and cut walk-in customer drop-offs by 28% with 5–10 minute shop onboarding.'
+      'Improved queue handling speed by 38% and cut walk-in customer drop-offs by 28% with under-10-minute shop onboarding.'
     ],
     learned: [
       'Users know the friction even when they cannot name the solution. Watching waiting rooms disproved the native app assumption immediately.',
