@@ -166,10 +166,10 @@ const SHIPPED_CASES = {
   queueflow: {
     category: 'B2B SaaS · Field-Piloted MVP',
     title: 'QueueFlow: Scan-to-Join QR Queue Tool',
-    subtitle: 'Turning a mobile-app idea into a 3-tap QR web check-in shipped in 10 weeks across 2 pilot shops.',
+    subtitle: 'Turning a mobile-app idea into a 3-tap QR web check-in piloted across 2 local walk-in shops.',
     role: 'Freelance Product Consultant (Research → MVP Launch)',
     company: 'Walk-in Local Business SaaS',
-    timeline: 'June 2025 – Sept 2025 (10 Weeks)',
+    timeline: 'June 2025 – Sept 2025',
     assumed: 'Clinics, salons, and gyms need a native mobile app with booking slots and loyalty points.',
     real: 'One-time walk-in visitors refuse app downloads, and busy front desks abandon complex software on day one.',
     kpis: [
@@ -198,7 +198,7 @@ const SHIPPED_CASES = {
         tradeoff: 'Deliberately cut loyalty points, custom themes, and analytics bloat so staff could run it on day one with zero training.'
       },
       {
-        title: 'Piloted live in 2 real shops inside 10 weeks before adding features',
+        title: 'Piloted live in 2 real shops before adding extra features',
         why: 'Testing in active waiting rooms surfaced real queue bottlenecks immediately instead of guessing in meetings.',
         tradeoff: 'Started narrow across 2 pilot locations, validating real metrics (+38% faster queues, −28% drop-offs) before expanding scope.'
       }
@@ -208,7 +208,7 @@ const SHIPPED_CASES = {
       text: 'For one-time walk-in visitors, a 10-second browser check-in always beats a feature-rich app. Removing steps drove adoption on both sides of the counter.'
     },
     outcomes: [
-      'Took QueueFlow from 40+ user interviews to a working SaaS MVP in 10 weeks.',
+      'Took QueueFlow from 40+ waiting-room interviews to a working SaaS MVP piloted in real shops.',
       'Reached 200+ daily check-ins during live pilot testing across 2 business locations.',
       'Improved queue handling speed by 38% and cut walk-in customer drop-offs by 28% with 5–10 minute shop onboarding.'
     ],
