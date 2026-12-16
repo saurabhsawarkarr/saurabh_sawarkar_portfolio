@@ -839,7 +839,7 @@ section[id] {
   display: inline-block;
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  font-weight: 600;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.09em;
   color: var(--accent);
@@ -1176,7 +1176,7 @@ section[id] {
 }
 
 .milestones-2col .prod-reframe-lbl {
-  font-size: var(--text-2xs);
+  font-size: var(--text-xs);
 }
 
 .milestones-2col .prod-reframe-assumed,
@@ -1245,11 +1245,11 @@ section[id] {
 
 .milestones-2col .milestone-block-lbl {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: var(--text-primary);
 }
 
 .milestones-2col .milestone-decision-callout .milestone-block-lbl {
@@ -1488,10 +1488,10 @@ section[id] {
 .reframe-col-label {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  font-weight: 600;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: var(--text-primary);
   margin-bottom: 5px;
 }
 
@@ -2026,11 +2026,11 @@ section[id] {
 
 .td-block-h {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: var(--text-primary);
   margin-bottom: 8px;
 }
 
@@ -2126,8 +2126,8 @@ section[id] {
 
 .td-sec-eyebrow {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -2668,11 +2668,11 @@ section[id] {
 
 .prod-reframe-lbl {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: var(--text-primary);
 }
 
 .prod-reframe-assumed {
@@ -2720,7 +2720,7 @@ section[id] {
 .prod-narrative-title {
   display: block;
   font-size: var(--text-sm);
-  font-weight: 700;
+  font-weight: 800;
   color: var(--text-primary);
   margin-bottom: 3px;
 }
@@ -2735,8 +2735,8 @@ section[id] {
 
 .prod-narrative-callout .prod-narrative-title {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -2762,11 +2762,11 @@ section[id] {
 
 .prod-steps-title {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--text-muted);
+  color: var(--text-primary);
   margin-bottom: 2px;
 }
 
@@ -2880,7 +2880,7 @@ section[id] {
 .prod-mod-num {
   font-family: var(--font-mono);
   font-size: var(--text-2xs);
-  font-weight: 700;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
@@ -3200,7 +3200,7 @@ section[id] {
 .jv8-pane-kicker {
   font-family: var(--font-mono);
   font-size: var(--text-2xs);
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
@@ -3327,7 +3327,7 @@ section[id] {
 .jv8-pb-num {
   font-family: var(--font-mono);
   font-size: var(--text-2xs);
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.05em;
   color: #34D399;
 }
@@ -3456,7 +3456,7 @@ section[id] {
 .cred-card-kicker {
   font-family: var(--font-mono);
   font-size: var(--text-2xs);
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -3855,7 +3855,7 @@ section[id] {
 .modal-section-h {
   font-family: var(--font-mono);
   font-size: var(--text-sm);
-  font-weight: 700;
+  font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--accent);
