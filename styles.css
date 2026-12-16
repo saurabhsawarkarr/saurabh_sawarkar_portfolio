@@ -4181,6 +4181,18 @@ section[id] {
 
 @media (max-width: 760px) {
 
+  .portrait-frame,
+  .portrait-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .portrait-photo {
+    max-height: 360px;
+    object-fit: cover;
+    object-position: top center;
+  }
+
   .reframe-strip,
   .prod-reframe-strip,
   .prod-card-body,
@@ -4202,8 +4214,16 @@ section[id] {
   }
 
   .hero-contact-strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
     gap: 6px;
+    padding: 8px;
+  }
+
+  .contact-strip-item {
+    justify-content: center;
+    width: 100%;
   }
 
   .contact-strip-sep {
@@ -4217,16 +4237,17 @@ section[id] {
   }
 
   .section,
-  section[id] {
-    padding: 48px 0;
+  section[id],
+  .journey-v8-section {
+    padding: 40px 0;
   }
 
   .hero {
-    padding: 36px 0 32px;
+    padding: 32px 0 28px;
   }
 
   .section-head {
-    margin-bottom: 24px;
+    margin-bottom: 20px;
     gap: 14px;
   }
 
@@ -4281,7 +4302,17 @@ section[id] {
   }
 
   .proof-card {
-    padding: 16px 14px;
+    padding: 14px 12px;
+    gap: 4px;
+  }
+
+  .proof-category {
+    font-size: 0.6875rem;
+    letter-spacing: 0.04em;
+  }
+
+  .proof-num {
+    font-size: 1.625rem;
   }
 
   .prod-card-wide,
@@ -4293,6 +4324,17 @@ section[id] {
     padding: 20px 16px;
   }
 
+  .jv8-journey-card,
+  .jv8-playbook-card {
+    padding: 18px 16px;
+  }
+
+  .jv8-stage-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
   .cred-split-left,
   .cred-split-right {
     padding: 16px;
@@ -4302,18 +4344,22 @@ section[id] {
     padding: 18px 16px;
   }
 
-  .jv8 {
-    padding: 48px 0;
+  .cred-left-head {
+    gap: 6px;
   }
 
   .contact-section {
-    padding: 48px 0 40px;
+    padding: 36px 0 32px;
+  }
+
+  .site-footer {
+    padding: 22px 0 30px;
   }
 
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 8px;
   }
 
   .td-tab {
@@ -4373,6 +4419,13 @@ section[id] {
     justify-content: center;
   }
 
+  .contact-actions [data-copy-email] {
+    padding: 11px 12px;
+    font-size: var(--text-xs);
+    white-space: nowrap;
+    gap: 7px;
+  }
+
   .milestone-metrics-strip,
   .prod-metrics-strip-wide {
     grid-template-columns: 1fr;
@@ -4410,5 +4463,20 @@ section[id] {
   .td-kpi-bar,
   .modal-kpi-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .nav-brand {
+    font-size: var(--text-xs);
+    gap: 6px;
+  }
+
+  .nav-actions .btn-sm {
+    padding: 6px 8px;
   }
 }
