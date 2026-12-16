@@ -82,7 +82,7 @@ const SHIPPED_CASES = {
 
   konvyo: {
     category: 'B2B SaaS · Pre-Launch MVP',
-    title: 'Konvyo — One Platform to Manage Business Communication',
+    title: 'Konvyo: One Platform to Manage Business Communication',
     subtitle: 'Helping Indian businesses and marketing agencies manage customer messages, marketing campaigns, chatbots, voice calls, and WhatsApp orders from one place—with prepaid wallets and white-label reseller accounts.',
     role: 'Product & Systems Architect',
     company: 'Multi-Tenant B2B SaaS · Omni-Channel & Reseller Platform',
