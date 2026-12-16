@@ -465,7 +465,7 @@ button {
 
 .hero-tagline {
   font-family: var(--font-sans);
-  font-size: var(--text-lg);
+  font-size: 1.25rem; /* 20px */
   font-weight: 700;
   line-height: 1.32;
   color: var(--accent);
