@@ -838,7 +838,7 @@ section[id] {
 .eyebrow {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.09em;
@@ -1176,7 +1176,7 @@ section[id] {
 }
 
 .milestones-2col .prod-reframe-lbl {
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
 }
 
 .milestones-2col .prod-reframe-assumed,
@@ -1245,7 +1245,7 @@ section[id] {
 
 .milestones-2col .milestone-block-lbl {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1487,7 +1487,7 @@ section[id] {
 
 .reframe-col-label {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2026,7 +2026,7 @@ section[id] {
 
 .td-block-h {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2126,7 +2126,7 @@ section[id] {
 
 .td-sec-eyebrow {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2668,7 +2668,7 @@ section[id] {
 
 .prod-reframe-lbl {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2735,7 +2735,7 @@ section[id] {
 
 .prod-narrative-callout .prod-narrative-title {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2762,7 +2762,7 @@ section[id] {
 
 .prod-steps-title {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -3199,7 +3199,7 @@ section[id] {
 
 .jv8-pane-kicker {
   font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: var(--text-sm);
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
