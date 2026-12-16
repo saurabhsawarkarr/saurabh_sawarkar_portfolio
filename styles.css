@@ -475,7 +475,7 @@ button {
 
 .hero-bio {
   font-family: var(--font-sans);
-  font-size: var(--text-md);
+  font-size: 1.125rem; /* 18px */
   line-height: 1.68;
   color: var(--text-secondary);
   margin-bottom: 14px;
