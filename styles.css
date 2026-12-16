@@ -2,7 +2,7 @@
    Saurabh Sawarkar · Product Manager Portfolio
    Editorial Modern PM Design System
    Palette: Warm Parchment Light Mode + Deep Midnight Navy Band + Dark Mode
-   Typography: Archivo (Display, UI & Body) · JetBrains Mono (Data, Labels & Metrics)
+   Typography: Inter (Display, UI, Body & Metrics)
    =================================================================== */
 
 :root {
@@ -45,26 +45,37 @@
   --shadow-md: 0 8px 20px -4px rgba(17, 24, 39, 0.07), 0 2px 6px -2px rgba(17, 24, 39, 0.04);
   --shadow-lg: 0 20px 36px -8px rgba(17, 24, 39, 0.14);
 
-  /* Typography · Unified Sans + Mono Architecture */
-  --font-sans: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  /* Typography · Unified Inter Architecture */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-serif: var(--font-sans);
-  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --font-mono: var(--font-sans);
   --font-display: var(--font-sans);
   --font-body: var(--font-sans);
   --bg-card: var(--bg-surface);
 
   /* Unified Type Scale (1rem = 16px) */
-  --text-2xs: 0.75rem;                       /* 12px · micro labels, eyebrows, tags */
-  --text-xs: 0.8125rem;                      /* 13px · pills, dates, compact metadata */
-  --text-sm: 0.875rem;                       /* 14px · secondary card copy, compact boxes */
-  --text-base: 0.9375rem;                    /* 15px · body text, nav links, buttons */
-  --text-md: 1.0625rem;                      /* 17px · lead prose, hero bio, modal prose */
-  --text-lg: 1.1875rem;                      /* 19px · card titles, medium KPIs */
-  --text-xl: 1.375rem;                       /* 22px · major card titles, large KPIs */
-  --text-2xl: clamp(1.45rem, 2.4vw, 1.75rem);/* 23.2px–28px · flagship, teardown & modal titles */
-  --text-3xl: clamp(1.85rem, 3.2vw, 2.4rem); /* 29.6px–38.4px · section & contact headings */
-  --text-hero: clamp(2.3rem, 4.2vw, 3.1rem); /* 36.8px–49.6px · hero H1 */
-  --text-stat: 2rem;                         /* 32px · hero proof metrics */
+  --text-2xs: 0.75rem;
+  /* 12px · micro labels, eyebrows, tags */
+  --text-xs: 0.8125rem;
+  /* 13px · pills, dates, compact metadata */
+  --text-sm: 0.875rem;
+  /* 14px · secondary card copy, compact boxes */
+  --text-base: 0.9375rem;
+  /* 15px · body text, nav links, buttons */
+  --text-md: 1.0625rem;
+  /* 17px · lead prose, hero bio, modal prose */
+  --text-lg: 1.1875rem;
+  /* 19px · card titles, medium KPIs */
+  --text-xl: 1.375rem;
+  /* 22px · major card titles, large KPIs */
+  --text-2xl: clamp(1.45rem, 2.4vw, 1.75rem);
+  /* 23.2px–28px · flagship, teardown & modal titles */
+  --text-3xl: clamp(1.85rem, 3.2vw, 2.4rem);
+  /* 29.6px–38.4px · section & contact headings */
+  --text-hero: clamp(2.3rem, 4.2vw, 3.1rem);
+  /* 36.8px–49.6px · hero H1 */
+  --text-stat: 2rem;
+  /* 32px · hero proof metrics */
 
   /* Layout · Expanded for wider modern screens with less side gutter */
   --container: 1280px;
@@ -4016,6 +4027,7 @@ section[id] {
 }
 
 @media (max-width: 640px) {
+
   .modal-cap-grid,
   .modal-spec-grid {
     grid-template-columns: 1fr;
@@ -4348,6 +4360,7 @@ section[id] {
 }
 
 @media (max-width: 480px) {
+
   .hero-actions,
   .contact-actions {
     flex-direction: column;
@@ -4367,8 +4380,8 @@ section[id] {
     padding: 12px 14px;
   }
 
-  .milestone-metrics-strip > div,
-  .prod-metrics-strip-wide > div {
+  .milestone-metrics-strip>div,
+  .prod-metrics-strip-wide>div {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
@@ -4388,8 +4401,8 @@ section[id] {
     gap: 10px;
   }
 
-  .case-card-footer > .case-open:only-child,
-  .prod-card-footer > div:only-child {
+  .case-card-footer>.case-open:only-child,
+  .prod-card-footer>div:only-child {
     align-self: flex-end;
     margin-left: 0;
   }
