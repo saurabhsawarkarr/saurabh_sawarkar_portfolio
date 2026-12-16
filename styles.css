@@ -1945,10 +1945,10 @@ section[id] {
 }
 
 .td-title {
-  font-size: var(--text-2xl);
+  font-size: var(--text-xl);
   font-weight: 800;
   color: var(--text-primary);
-  line-height: 1.22;
+  line-height: 1.24;
   margin-bottom: 6px;
   letter-spacing: -0.025em;
 }
@@ -2026,7 +2026,7 @@ section[id] {
 
 .td-block-h {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-2xs);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2035,7 +2035,7 @@ section[id] {
 }
 
 .td-prose {
-  font-size: var(--text-base);
+  font-size: var(--text-sm);
   line-height: 1.58;
   color: var(--text-secondary);
   margin: 0;
@@ -2094,7 +2094,7 @@ section[id] {
 }
 
 .td-dec-tradeoff {
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   line-height: 1.48;
   margin: 0;
@@ -2126,7 +2126,7 @@ section[id] {
 
 .td-sec-eyebrow {
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: var(--text-2xs);
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -2180,7 +2180,7 @@ section[id] {
 }
 
 .td-reason-desc {
-  font-size: var(--text-xs);
+  font-size: var(--text-sm);
   color: var(--text-secondary);
   line-height: 1.45;
   margin: 5px 0 0;
