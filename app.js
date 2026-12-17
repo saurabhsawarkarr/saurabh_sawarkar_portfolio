@@ -1616,7 +1616,7 @@ function initTeardownTabs() {
                     <strong>${td.validation.northStarLabel || 'North Star Metric ·'} ${td.validation.northStar}</strong>
                     <span class="td-val-target">${td.validation.target}</span>
                   </div>
-                  <div style="font-size:var(--text-xs); color:var(--text-muted);">${td.validation.targetNote}</div>
+                  <div style="font-size:0.875rem; color:var(--text-muted);">${td.validation.targetNote}</div>
                 </div>
                 ${td.validation.leading ? `<div class="td-val-row"><strong>Leading indicators:</strong> ${td.validation.leading}</div>` : ''}
                 <div class="td-val-row">
