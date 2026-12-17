@@ -416,7 +416,7 @@ button {
   align-items: center;
   gap: 9px;
   font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 0.875rem; /* 14px */
   font-weight: 700;
   color: var(--metric);
   background-color: var(--metric-soft);
@@ -524,6 +524,10 @@ button {
   margin-bottom: 18px;
 }
 
+.hero-actions .btn {
+  font-size: 1rem; /* 16px */
+}
+
 /* Instant Direct Contact Bar */
 .hero-contact-strip {
   display: inline-flex;
@@ -619,7 +623,7 @@ button {
 
 .portrait-name {
   font-family: var(--font-sans);
-  font-size: var(--text-md);
+  font-size: 1.125rem; /* 18px */
   font-weight: 800;
   color: var(--text-primary);
   margin-bottom: 2px;
@@ -628,7 +632,7 @@ button {
 
 .portrait-role {
   font-family: var(--font-sans);
-  font-size: var(--text-xs);
+  font-size: 0.875rem; /* 14px */
   font-weight: 600;
   color: var(--accent);
   margin-bottom: 3px;
@@ -663,7 +667,7 @@ button {
 
 .credential-item {
   font-family: var(--font-sans);
-  font-size: var(--text-xs);
+  font-size: 0.875rem; /* 14px */
   line-height: 1.45;
   color: var(--text-secondary);
   display: flex;
@@ -801,7 +805,7 @@ button {
 
 .proof-label {
   font-family: var(--font-sans);
-  font-size: var(--text-base);
+  font-size: 1rem; /* 16px */
   font-weight: 700;
   color: var(--text-primary);
   margin-bottom: 6px;
@@ -810,7 +814,7 @@ button {
 
 .proof-sub {
   font-family: var(--font-sans);
-  font-size: var(--text-xs);
+  font-size: 0.875rem; /* 14px */
   color: var(--text-secondary);
   line-height: 1.45;
   margin: 0;
@@ -853,12 +857,20 @@ section[id] {
   margin-bottom: 8px;
 }
 
+.section-head > div:only-child {
+  width: 100%;
+}
+
 .section-desc {
   font-family: var(--font-sans);
-  font-size: var(--text-md);
+  font-size: 1.125rem; /* 18px */
   color: var(--text-muted);
   max-width: 720px;
   line-height: 1.65;
+}
+
+.section-head > div:only-child .section-desc {
+  max-width: none;
 }
 
 /* ===================================================================
@@ -1257,7 +1269,7 @@ section[id] {
 }
 
 .milestones-2col .milestone-block-text {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   line-height: 1.48;
   color: var(--text-secondary);
   margin: 0;
@@ -2676,7 +2688,7 @@ section[id] {
 }
 
 .prod-reframe-assumed {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   color: var(--text-muted);
   text-decoration: line-through;
   line-height: 1.38;
@@ -2684,7 +2696,7 @@ section[id] {
 }
 
 .prod-reframe-real {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   font-weight: 600;
   color: var(--text-primary);
   line-height: 1.38;
@@ -2706,7 +2718,7 @@ section[id] {
 }
 
 .prod-narrative-item {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   line-height: 1.54;
   color: var(--text-secondary);
   margin: 0;
@@ -2719,7 +2731,7 @@ section[id] {
 
 .prod-narrative-title {
   display: block;
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   font-weight: 800;
   color: var(--text-primary);
   margin-bottom: 3px;
@@ -2777,6 +2789,10 @@ section[id] {
   font-size: var(--text-sm);
   color: var(--text-secondary);
   line-height: 1.38;
+}
+
+#experience .prod-step-row {
+  font-size: 1rem; /* 16px */
 }
 
 .prod-step-num {
@@ -2854,7 +2870,7 @@ section[id] {
 
 /* Modular Flagship Product Grid & Inline KPIs (Pillar 02) */
 .prod-flagship-hook {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   line-height: 1.55;
   color: var(--text-muted);
   max-width: 860px;
@@ -2887,14 +2903,14 @@ section[id] {
 }
 
 .prod-mod-title {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   font-weight: 700;
   color: var(--text-primary);
   line-height: 1.28;
 }
 
 .prod-mod-desc {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   color: var(--text-muted);
   line-height: 1.44;
   margin: 0;
@@ -2932,7 +2948,7 @@ section[id] {
   border-left: 3px solid var(--accent);
   border-radius: var(--radius-xs);
   padding: 10px 12px;
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   line-height: 1.45;
   color: var(--text-secondary);
   margin-bottom: 12px;
@@ -2948,7 +2964,7 @@ section[id] {
 }
 
 .prod-compact-copy {
-  font-size: var(--text-sm);
+  font-size: 1rem; /* 16px */
   line-height: 1.54;
   color: var(--text-secondary);
   margin: 0 0 14px 0;
